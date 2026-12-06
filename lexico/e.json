@@ -74,11 +74,18 @@
               "label": "verbo atematico"
             }
           ],
-          "semantic_fields": [],
-          "notes": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "Uno de los pocos verbos con futuro (ero < erō).",
+            "1sg sõ < sum, con vocal nasal.",
+            "Romance: esp. ant. so, port. sou, it. sono; futuro sintético heredado como fr. ant. ier, iert < erō, erit."
+          ],
           "paradigmas": [
             {
               "tipo": "conjugación",
+              "titulo": "Presente",
               "columnas": [
                 "singular",
                 "plural"
@@ -87,29 +94,29 @@
                 {
                   "etiqueta": "1",
                   "celdas": [
-                    "so",
-                    "somes"
+                    "sõ",
+                    "sumos"
                   ]
                 },
                 {
                   "etiqueta": "2",
                   "celdas": [
                     "es",
-                    "estes"
+                    "esti"
                   ]
                 },
                 {
                   "etiqueta": "3",
                   "celdas": [
                     "est",
-                    "sont"
+                    "sun"
                   ]
                 }
-              ],
-              "titulo": "Presente"
+              ]
             },
             {
               "tipo": "conjugación",
+              "titulo": "Subjuntivo presente",
               "columnas": [
                 "singular",
                 "plural"
@@ -118,29 +125,29 @@
                 {
                   "etiqueta": "1",
                   "celdas": [
-                    "fui",
-                    "fuimes"
+                    "se",
+                    "semos"
                   ]
                 },
                 {
                   "etiqueta": "2",
                   "celdas": [
-                    "fuisti",
-                    "fuistes"
+                    "ses",
+                    "sedi"
                   ]
                 },
                 {
                   "etiqueta": "3",
                   "celdas": [
-                    "fuith",
-                    "fuer"
+                    "sed",
+                    "sen"
                   ]
                 }
-              ],
-              "titulo": "Preterito"
+              ]
             },
             {
               "tipo": "conjugación",
+              "titulo": "Imperfecto",
               "columnas": [
                 "singular",
                 "plural"
@@ -150,28 +157,28 @@
                   "etiqueta": "1",
                   "celdas": [
                     "era",
-                    "erames"
+                    "eramos"
                   ]
                 },
                 {
                   "etiqueta": "2",
                   "celdas": [
                     "eras",
-                    "erades"
+                    "eradi"
                   ]
                 },
                 {
                   "etiqueta": "3",
                   "celdas": [
-                    "erath",
+                    "era",
                     "eran"
                   ]
                 }
-              ],
-              "titulo": "imperfecto"
+              ]
             },
             {
               "tipo": "conjugación",
+              "titulo": "Futuro",
               "columnas": [
                 "singular",
                 "plural"
@@ -181,25 +188,86 @@
                   "etiqueta": "1",
                   "celdas": [
                     "ero",
-                    "ermes"
+                    "erimos"
                   ]
                 },
                 {
                   "etiqueta": "2",
                   "celdas": [
                     "eris",
-                    "erides"
+                    "eridi"
                   ]
                 },
                 {
                   "etiqueta": "3",
                   "celdas": [
-                    "erth",
+                    "eri",
                     "eron"
                   ]
                 }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Subjuntivo imperfecto",
+              "columnas": [
+                "singular",
+                "plural"
               ],
-              "titulo": "irrealis"
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "esse",
+                    "essemos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "esses",
+                    "essedi"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "esse",
+                    "essen"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "fui",
+                    "fumos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "fusti",
+                    "fustidi"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "fud",
+                    "furun"
+                  ]
+                }
+              ]
             }
           ]
         }

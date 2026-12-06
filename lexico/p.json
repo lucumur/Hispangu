@@ -879,6 +879,237 @@
       ]
     },
     {
+      "id": "root-pot",
+      "form": "*POT-",
+      "gloss": "poder",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "P",
+      "section": "sec-p",
+      "etymology": "< Lat. posse, possum, potuī",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-posdre",
+          "form": "posdre",
+          "gloss": "poder",
+          "analysis_html": "POT-",
+          "analysis_text": "POT-",
+          "refs": [],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "verbo atematico"
+            }
+          ],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< posse, con epéntesis -s'r- > -sdr- como esdre; uno de los pocos verbos con futuro (podero < poterō).",
+            "Romance: esp./it. poder, potere (< *potēre); el infinitivo sobre posse no tiene continuadores. Divergente."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "possu",
+                    "possumos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "pòdes",
+                    "podesti"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "pòdest",
+                    "possun"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Subjuntivo presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "posse",
+                    "possemos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "posses",
+                    "possedi"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "posse",
+                    "possen"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Imperfecto",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "podera",
+                    "poderamos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "poderas",
+                    "poderadi"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "podera",
+                    "poderan"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Subjuntivo imperfecto",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "podesse",
+                    "podessemos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "podesses",
+                    "podessedi"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "podesse",
+                    "podessen"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Futuro",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "podero",
+                    "podermos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "poderis",
+                    "poderidi"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "podert",
+                    "poderon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "podui",
+                    "podumos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "podusti",
+                    "podustidi"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "podud",
+                    "poduron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-prem",
       "form": "*PREM-",
       "gloss": "apretar",

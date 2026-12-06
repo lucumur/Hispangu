@@ -4,6 +4,206 @@
   "key": "v",
   "entries": [
     {
+      "id": "root-vel",
+      "form": "*VEL-",
+      "gloss": "querer",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "V",
+      "section": "sec-v",
+      "etymology": "< Lat. velle, volō",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-veldre",
+          "form": "veldre",
+          "gloss": "querer",
+          "analysis_html": "VEL-",
+          "analysis_text": "VEL-",
+          "refs": [],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "verbo atematico"
+            }
+          ],
+          "semantic_fields": [
+            "percepción y mente"
+          ],
+          "notes": [
+            "< velle, con epéntesis -l'r- > -ldr-; alternancia vòl- (presente, < vol-) / vèl- (subjuntivo, < vel-).",
+            "Romance: fr. vouloir, it. volere, cat. voler (< *volēre); el infinitivo sobre velle no tiene continuadores. Divergente."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "vòljo",
+                    "vòlmos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "vòis",
+                    "vòlti"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "vòlt",
+                    "vòljun"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Subjuntivo presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "vèle",
+                    "vèlemos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "vèles",
+                    "vèledi"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "vèle",
+                    "vèlen"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Imperfecto",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "volea",
+                    "voleumos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "voleas",
+                    "voleudi"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "volea",
+                    "volean"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Subjuntivo imperfecto",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "velle",
+                    "vellemos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "velles",
+                    "velledi"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "velle",
+                    "vellen"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "volui",
+                    "volumos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "volusti",
+                    "volustidi"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "volud",
+                    "volurun"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-ven",
       "form": "*VEN-",
       "gloss": "venir",
