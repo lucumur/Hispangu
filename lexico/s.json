@@ -4,6 +4,109 @@
   "key": "s",
   "entries": [
     {
+      "id": "root-sadurn",
+      "form": "*SADURN-",
+      "gloss": "Saturno",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "S",
+      "section": "sec-s",
+      "etymology": "< Lat. Sāturnus",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-sadurnos",
+          "form": "Sadurnos",
+          "gloss": "Saturno (dios y planeta)",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-sadurn\">SADURN</a>",
+          "analysis_text": "SADURN",
+          "refs": [
+            {
+              "id": "root-sadurn",
+              "label": "SADURN"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "astros",
+            "dioses"
+          ],
+          "notes": [
+            "Sadurnos (nominativo), Sadurno (acusativo).",
+            "< Sāturnus; sonorización -t- > -d-.",
+            "Romance: esp./it. Saturno (cultismo, sin sonorizar); sonorización patrimonial como esp. nadar < natāre."
+          ]
+        },
+        {
+          "id": "lexeme-sadurnidis",
+          "form": "sadúrnidis",
+          "gloss": "sábado",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-sadurn\">SADURN</a> + <a class=\"morph-link\" href=\"#root-di\">DI</a>",
+          "analysis_text": "SADURN + DI",
+          "refs": [
+            {
+              "id": "root-sadurn",
+              "label": "SADURN"
+            },
+            {
+              "id": "root-di",
+              "label": "DI"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "días de la semana"
+          ],
+          "notes": [
+            "< Sāturnī diēs.",
+            "Sin paralelo romance: el romance usa sabbatum (esp. sábado, it. sabato, fr. samedi). Cf. irl. Dé Sathairn, ingl. Saturday. Divergente.",
+            "-dis < diēs átono: el hiato ie se contrae en i antes de formar yod, por eso no hay palatalización; se declina como la clase en -is (cf. nebdis). Cf. fr. ant. dis (caso sujeto) / di (caso régimen)."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "declinación",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "nom",
+                  "celdas": [
+                    "sadúrnidis",
+                    "sadúrnides"
+                  ]
+                },
+                {
+                  "etiqueta": "acc",
+                  "celdas": [
+                    "sadúrnide",
+                    "sadúrnides"
+                  ]
+                },
+                {
+                  "etiqueta": "gen-dat",
+                  "celdas": [
+                    "sadúrnidi",
+                    "sadúrnidus"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-sal",
       "form": "*SAL-",
       "gloss": "sal",

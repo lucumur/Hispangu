@@ -2,5 +2,113 @@
   "schema_version": 1,
   "letter": "J",
   "key": "j",
-  "entries": []
+  "entries": [
+    {
+      "id": "root-jov",
+      "form": "*JOV-",
+      "gloss": "Júpiter",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "J",
+      "section": "sec-j",
+      "etymology": "< Lat. Iuppiter, Iovis",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-juppider",
+          "form": "Juppider",
+          "gloss": "Júpiter (dios y planeta)",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-jov\">JOV</a> + <a class=\"morph-link\" href=\"#root-mat-r-2\">PAT-R</a>",
+          "analysis_text": "JOV + PAT-R",
+          "refs": [
+            {
+              "id": "root-jov",
+              "label": "JOV"
+            },
+            {
+              "id": "root-mat-r-2",
+              "label": "PAT-R"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "astros",
+            "dioses"
+          ],
+          "notes": [
+            "Juppider (nominativo), Juppidre (acusativo), Juppidris (genitivo).",
+            "< Iuppiter, Iovis (*Iou-pater); -t- > -d-; -pp- mantiene la consonante fuerte.",
+            "Romance: it. Giove (< Iovem); esp./it. Júpiter, Giove (cultismo/oblicuo)."
+          ]
+        },
+        {
+          "id": "lexeme-jovidis",
+          "form": "jòvidis",
+          "gloss": "jueves",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-jov\">JOV</a> + <a class=\"morph-link\" href=\"#root-di\">DI</a>",
+          "analysis_text": "JOV + DI",
+          "refs": [
+            {
+              "id": "root-jov",
+              "label": "JOV"
+            },
+            {
+              "id": "root-di",
+              "label": "DI"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "días de la semana"
+          ],
+          "notes": [
+            "< Iŏvis diēs; ŏ en sílaba libre > uo > ò.",
+            "Romance: fr. jeudi, it. giovedì, esp. jueves.",
+            "-dis < diēs átono: el hiato ie se contrae en i antes de formar yod, por eso no hay palatalización; se declina como la clase en -is (cf. nebdis). Cf. fr. ant. dis (caso sujeto) / di (caso régimen)."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "declinación",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "nom",
+                  "celdas": [
+                    "jòvidis",
+                    "jòvides"
+                  ]
+                },
+                {
+                  "etiqueta": "acc",
+                  "celdas": [
+                    "jòvide",
+                    "jòvides"
+                  ]
+                },
+                {
+                  "etiqueta": "gen-dat",
+                  "celdas": [
+                    "jòvidi",
+                    "jòvidus"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

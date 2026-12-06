@@ -148,7 +148,8 @@
             "tiempo"
           ],
           "notes": [
-            "Romance: port./cat. dia."
+            "Romance: port./cat. dia.",
+            "Doblete: dia (tónico, conserva la i) frente a -dis átono en los días de la semana (lundis, mártidis…), como it. dì / -dì."
           ]
         }
       ]
@@ -186,6 +187,154 @@
           ],
           "notes": [
             "Romance: port. dizer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root-donn",
+      "form": "*DONN-",
+      "gloss": "señor",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "D",
+      "section": "sec-d",
+      "etymology": "< Lat. dominus",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-donnos",
+          "form": "dòñños",
+          "gloss": "dueño, señor",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-donn\">DONN</a>",
+          "analysis_text": "DONN",
+          "refs": [
+            {
+              "id": "root-donn",
+              "label": "DONN"
+            }
+          ],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Analógico innovativo"
+            }
+          ],
+          "semantic_fields": [
+            "personas"
+          ],
+          "notes": [
+            "< Dŏminus; ŏ tónica > ò; síncopa temprana. mn ante vocal posterior daría nn: ññ por analogía con el genitivo y plural dòññi (mn + i > ññ).",
+            "Romance: esp. dueño, port. dono, it. donno."
+          ]
+        },
+        {
+          "id": "lexeme-donnio",
+          "form": "doññío",
+          "gloss": "dominio, señorío",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-donn\">DONN</a> + -ío",
+          "analysis_text": "DONN + -ío",
+          "refs": [
+            {
+              "id": "root-donn",
+              "label": "DONN"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "personas"
+          ],
+          "notes": [
+            "Derivado de dòñños con -ío (< -īvum); ò átona > o.",
+            "Romance: esp. señorío, poderío (mismo sufijo); fr. domaine (< dominium)."
+          ]
+        },
+        {
+          "id": "lexeme-donnare",
+          "form": "doññare",
+          "gloss": "dominar, regir",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-donn\">DONN</a> + -are",
+          "analysis_text": "DONN + -are",
+          "refs": [
+            {
+              "id": "root-donn",
+              "label": "DONN"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< dominārī, con ññ analógico sobre dòñños; ò átona > o.",
+            "Romance: esp. adueñar(se) (sobre dueño); it. dominare (cultismo)."
+          ]
+        },
+        {
+          "id": "lexeme-donnidis",
+          "form": "dòññidis",
+          "gloss": "domingo",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-donn\">DONN</a> + <a class=\"morph-link\" href=\"#root-di\">DI</a>",
+          "analysis_text": "DONN + DI",
+          "refs": [
+            {
+              "id": "root-donn",
+              "label": "DONN"
+            },
+            {
+              "id": "root-di",
+              "label": "DI"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "días de la semana"
+          ],
+          "notes": [
+            "< Dŏminī diēs; ŏ > ò; mn + i > ññ (regla condicionada por vocal anterior).",
+            "Evolución: it. ogni < omnī (mn + i > ɲɲ), esp. dueño. Formación: el romance usa dominicus (esp. domingo, it. domenica, fr. dimanche); Dominī diēs sin continuadores. Divergente.",
+            "-dis < diēs átono: el hiato ie se contrae en i antes de formar yod, por eso no hay palatalización; se declina como la clase en -is (cf. nebdis). Cf. fr. ant. dis (caso sujeto) / di (caso régimen)."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "declinación",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "nom",
+                  "celdas": [
+                    "dòññidis",
+                    "dòññides"
+                  ]
+                },
+                {
+                  "etiqueta": "acc",
+                  "celdas": [
+                    "dòññide",
+                    "dòññides"
+                  ]
+                },
+                {
+                  "etiqueta": "gen-dat",
+                  "celdas": [
+                    "dòññidi",
+                    "dòññidus"
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]

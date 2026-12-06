@@ -41,6 +41,109 @@
       ]
     },
     {
+      "id": "root-venr",
+      "form": "*VENR-",
+      "gloss": "Venus",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "V",
+      "section": "sec-v",
+      "etymology": "< Lat. Venus, Veneris",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-vener",
+          "form": "Vèner",
+          "gloss": "Venus (diosa y planeta)",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-venr\">VENR</a>",
+          "analysis_text": "VENR",
+          "refs": [
+            {
+              "id": "root-venr",
+              "label": "VENR"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "astros",
+            "dioses"
+          ],
+          "notes": [
+            "Vèner (nominativo, nivelado sobre el oblicuo Vener-), Vèndre (acusativo).",
+            "< Venus, Veneris; ĕ > è; acusativo Venerem > *ven're > Vèndre, epéntesis -n'r- > -ndr- (cf. tendre, ĝendri).",
+            "Romance: fr. vendredi (misma epéntesis); it. Venere, esp. Venus (cultismo)."
+          ]
+        },
+        {
+          "id": "lexeme-vendridis",
+          "form": "vèndridis",
+          "gloss": "viernes",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-venr\">VENR</a> + <a class=\"morph-link\" href=\"#root-di\">DI</a>",
+          "analysis_text": "VENR + DI",
+          "refs": [
+            {
+              "id": "root-venr",
+              "label": "VENR"
+            },
+            {
+              "id": "root-di",
+              "label": "DI"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "días de la semana"
+          ],
+          "notes": [
+            "< Veneris diēs; ĕ > è; síncopa y epéntesis -n'r- > -ndr-.",
+            "Romance: fr. vendredi, it. venerdì, esp. viernes.",
+            "-dis < diēs átono: el hiato ie se contrae en i antes de formar yod, por eso no hay palatalización; se declina como la clase en -is (cf. nebdis). Cf. fr. ant. dis (caso sujeto) / di (caso régimen)."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "declinación",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "nom",
+                  "celdas": [
+                    "vèndridis",
+                    "vèndrides"
+                  ]
+                },
+                {
+                  "etiqueta": "acc",
+                  "celdas": [
+                    "vèndride",
+                    "vèndrides"
+                  ]
+                },
+                {
+                  "etiqueta": "gen-dat",
+                  "celdas": [
+                    "vèndridi",
+                    "vèndridus"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-vent",
       "form": "*VENT-",
       "gloss": "viento",
