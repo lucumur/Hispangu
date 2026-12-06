@@ -609,6 +609,82 @@
       ]
     },
     {
+      "id": "root-planed",
+      "form": "*PLANED-",
+      "gloss": "planeta",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "griego",
+          "label": "Griego"
+        }
+      ],
+      "letter": "P",
+      "section": "sec-p",
+      "etymology": "< Gr. πλανήτης (Lat. planēta, planētēs)",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-planedas",
+          "form": "planedas",
+          "gloss": "planeta",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-planed\">PLANED</a>",
+          "analysis_text": "PLANED",
+          "refs": [
+            {
+              "id": "root-planed",
+              "label": "PLANED"
+            }
+          ],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Preservado"
+            }
+          ],
+          "semantic_fields": [
+            "astros"
+          ],
+          "notes": [
+            "Nominativo singular en -as: el gr. -ης da -as, conservando la -s del nominativo (cf. lat. Aenēās por gr. Αἰνείας, nominativos masculinos en -ās); -t- > -d-.",
+            "Romance: esp./it. planeta, pianeta (-a sin -s). Divergente en la -s."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "declinación",
+              "columnas": [
+                "singular"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "nom",
+                  "celdas": [
+                    "planedas"
+                  ]
+                },
+                {
+                  "etiqueta": "acc",
+                  "celdas": [
+                    "planeda"
+                  ]
+                },
+                {
+                  "etiqueta": "gen",
+                  "celdas": [
+                    "planedes"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-plen",
       "form": "*PLEN-",
       "gloss": "lleno",
@@ -641,6 +717,89 @@
           ],
           "notes": [
             "Romance: it. pieno, esp. lleno."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root-plud",
+      "form": "*PLUD-",
+      "gloss": "Plutón",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "P",
+      "section": "sec-p",
+      "etymology": "< Lat. Plūtō, Plūtōnis (Gr. Πλούτων)",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-pludon",
+          "form": "Plúdon",
+          "gloss": "Plutón (dios y planeta)",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-plud\">PLUD</a> + -on",
+          "analysis_text": "PLUD + -on",
+          "refs": [
+            {
+              "id": "root-plud",
+              "label": "PLUD"
+            }
+          ],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Analógico innovativo"
+            }
+          ],
+          "semantic_fields": [
+            "astros",
+            "dioses"
+          ],
+          "notes": [
+            "Originalmente Plúdo (< Plūtō); la -n del oblicuo contamina el nominativo por analogía: declinación en -on.",
+            "Romance: it. Plutone, esp. Plutón (sobre el oblicuo Plūtōnem); el gr. Πλούτων da el mismo nominativo."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "declinación",
+              "columnas": [
+                "singular"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "nom",
+                  "celdas": [
+                    "Plúdon"
+                  ]
+                },
+                {
+                  "etiqueta": "acc",
+                  "celdas": [
+                    "Pludóne"
+                  ]
+                },
+                {
+                  "etiqueta": "gen",
+                  "celdas": [
+                    "Pludóns"
+                  ]
+                },
+                {
+                  "etiqueta": "dat",
+                  "celdas": [
+                    "Pludóni"
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]

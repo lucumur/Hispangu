@@ -157,6 +157,50 @@
       ]
     },
     {
+      "id": "root-uran",
+      "form": "*URAN-",
+      "gloss": "Urano",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "griego",
+          "label": "Griego"
+        }
+      ],
+      "letter": "U",
+      "section": "sec-u",
+      "etymology": "< Gr. Οὐρανός (Lat. Ūranus)",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-uranos",
+          "form": "Uranos",
+          "gloss": "Urano (dios y planeta)",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-uran\">URAN</a>",
+          "analysis_text": "URAN",
+          "refs": [
+            {
+              "id": "root-uran",
+              "label": "URAN"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "astros",
+            "dioses"
+          ],
+          "notes": [
+            "Nominativo en -os como Sadurnos, Mercuiros.",
+            "Romance: esp./it. Urano."
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-ux-r",
       "form": "*UX-R",
       "gloss": "esposa",

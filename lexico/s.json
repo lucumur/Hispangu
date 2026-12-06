@@ -368,6 +368,118 @@
       ]
     },
     {
+      "id": "root-sistem",
+      "form": "*SISTEM-",
+      "gloss": "sistema",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "griego",
+          "label": "Griego"
+        }
+      ],
+      "letter": "S",
+      "section": "sec-s",
+      "etymology": "< Gr. σύστημα, -ατος (Lat. systēma)",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-sistema",
+          "form": "sístema",
+          "gloss": "sistema",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-sistem\">SISTEM</a>",
+          "analysis_text": "SISTEM",
+          "refs": [
+            {
+              "id": "root-sistem",
+              "label": "SISTEM"
+            }
+          ],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Neutro -ma"
+            }
+          ],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Neutro en -ma de origen griego, con acento griego (σύστημα).",
+            "Oblicuos sobre -mat-: la t se conserva ante s (sistematz < -mat(o)s) y sonoriza entre vocales (sistemadi, sistemada).",
+            "Romance: esp./it. sistema (masculino, pl. -as/-i); el neutro plural -ada < -ata no tiene paralelo. Divergente."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "declinación",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "nom",
+                  "celdas": [
+                    "sístema",
+                    "sistemada"
+                  ]
+                },
+                {
+                  "etiqueta": "acc",
+                  "celdas": [
+                    "sístema",
+                    "sistemada"
+                  ]
+                },
+                {
+                  "etiqueta": "gen",
+                  "celdas": [
+                    "sistematz",
+                    ""
+                  ]
+                },
+                {
+                  "etiqueta": "dat",
+                  "celdas": [
+                    "sistemadi",
+                    ""
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lexeme-sistema-solar",
+          "form": "sístema solar'",
+          "gloss": "sistema solar",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-sistem\">SISTEM</a> + <a class=\"morph-link\" href=\"#root-sol\">SOL</a>",
+          "analysis_text": "SISTEM + SOL",
+          "refs": [
+            {
+              "id": "root-sistem",
+              "label": "SISTEM"
+            },
+            {
+              "id": "root-sol",
+              "label": "SOL"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "astros"
+          ],
+          "notes": [
+            "Romance: esp. sistema solar, it. sistema solare."
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-soc-r",
       "form": "*SOC-R",
       "gloss": "suegro, suegra",
@@ -448,10 +560,67 @@
           "refs": [],
           "tags": [],
           "semantic_fields": [
-            "naturaleza"
+            "naturaleza",
+            "astros"
           ],
           "notes": [
+            "Con mayúscula, Sol, la estrella del sístema solar'.",
             "Romance: esp./port./cat. sol."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "declinación",
+              "columnas": [
+                "singular"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "nom",
+                  "celdas": [
+                    "sol"
+                  ]
+                },
+                {
+                  "etiqueta": "acc",
+                  "celdas": [
+                    "sole"
+                  ]
+                },
+                {
+                  "etiqueta": "gen",
+                  "celdas": [
+                    "sols"
+                  ]
+                },
+                {
+                  "etiqueta": "dat",
+                  "celdas": [
+                    "soli"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lexeme-solar",
+          "form": "solar'",
+          "gloss": "solar",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-sol\">SOL</a> + -ar'",
+          "analysis_text": "SOL + -ar'",
+          "refs": [
+            {
+              "id": "root-sol",
+              "label": "SOL"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "astros"
+          ],
+          "notes": [
+            "< solāris; solar' es apócope de solare.",
+            "Romance: esp./port./cat. solar, it. solare."
           ]
         }
       ]

@@ -121,16 +121,18 @@
       "words": [
         {
           "id": "lexeme-terra",
-          "form": "terra",
-          "gloss": "tierra",
+          "form": "tèrra",
+          "gloss": "tierra; Tèrra (planeta)",
           "analysis_html": "TERR-",
           "analysis_text": "TERR-",
           "refs": [],
           "tags": [],
           "semantic_fields": [
-            "naturaleza"
+            "naturaleza",
+            "astros"
           ],
           "notes": [
+            "ĕ tónica > ie > è. Con mayúscula, Tèrra, el planeta.",
             "Romance: it./cat./port. terra."
           ]
         }

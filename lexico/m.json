@@ -285,8 +285,8 @@
       "row_class": "",
       "words": [
         {
-          "id": "lexeme-marz",
-          "form": "Marz",
+          "id": "lexeme-martz",
+          "form": "Martz",
           "gloss": "Marte (dios y planeta)",
           "analysis_html": "<a class=\"morph-link\" href=\"#root-mart\">MART</a>",
           "analysis_text": "MART",
@@ -302,7 +302,7 @@
             "dioses"
           ],
           "notes": [
-            "< Mārs, Martis; nominativo sigmático -rts > -rz (z = /ts/), como serpenz.",
+            "< Mārs, Martis; nominativo sigmático Mart-s > Martz (tz = /ts/, grafía etimológica con la t de la base).",
             "Romance: fr. ant. caso sujeto en -z (morz, sainz); it./esp. Marte (< oblicuo)."
           ]
         },

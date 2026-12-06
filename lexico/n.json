@@ -311,6 +311,50 @@
       ]
     },
     {
+      "id": "root-neutun",
+      "form": "*NEUTUN-",
+      "gloss": "Neptuno",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "N",
+      "section": "sec-n",
+      "etymology": "< Lat. Neptūnus",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-neutunos",
+          "form": "Neutunos",
+          "gloss": "Neptuno (dios y planeta)",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-neutun\">NEUTUN</a>",
+          "analysis_text": "NEUTUN",
+          "refs": [
+            {
+              "id": "root-neutun",
+              "label": "NEUTUN"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "astros",
+            "dioses"
+          ],
+          "notes": [
+            "pt > ut como en cautare < captāre.",
+            "Romance: esp. cautivo < captīvum (misma vocalización); esp./it. Neptuno, Nettuno (cultismo)."
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-nigr",
       "form": "*NIG-R",
       "gloss": "negro",
