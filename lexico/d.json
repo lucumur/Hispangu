@@ -79,6 +79,140 @@
       ]
     },
     {
+      "id": "root-deu",
+      "form": "*DEU-",
+      "gloss": "dios",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "D",
+      "section": "sec-d",
+      "etymology": "< Lat. deus, dea",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-dios",
+          "form": "Díos",
+          "gloss": "dios",
+          "analysis_html": "DEU-",
+          "analysis_text": "DEU-",
+          "refs": [],
+          "tags": [],
+          "semantic_fields": [
+            "dioses"
+          ],
+          "paradigmas": [
+            {
+              "tipo": "declinación",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "nom",
+                  "celdas": [
+                    "Díos",
+                    "Dis"
+                  ]
+                },
+                {
+                  "etiqueta": "acc",
+                  "celdas": [
+                    "Dío",
+                    "Díos"
+                  ]
+                },
+                {
+                  "etiqueta": "gen",
+                  "celdas": [
+                    "Dei",
+                    "Dis"
+                  ]
+                },
+                {
+                  "etiqueta": "dat",
+                  "celdas": [
+                    "Dío",
+                    "Dis"
+                  ]
+                }
+              ]
+            }
+          ],
+          "notes": [
+            "< deus, deum, deī, deō; e en hiato tónico > i (Díos, Dío), conservada ante i (Dei).",
+            "Plural Dis < dī, dīs, las formas contractas del latín (nom. dī/diī, dat.-abl. dīs); el genitivo se iguala al dativo.",
+            "Romance: esp. dios (< nominativo deus, con la misma -s), it. dio, port. deus, fr. dieu."
+          ]
+        },
+        {
+          "id": "lexeme-dia-diosa",
+          "form": "Día",
+          "gloss": "diosa",
+          "analysis_html": "DEU-",
+          "analysis_text": "DEU-",
+          "refs": [],
+          "tags": [],
+          "semantic_fields": [
+            "dioses"
+          ],
+          "paradigmas": [
+            {
+              "tipo": "declinación",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "nom",
+                  "celdas": [
+                    "Día",
+                    "Díes"
+                  ]
+                },
+                {
+                  "etiqueta": "acc",
+                  "celdas": [
+                    "Día",
+                    "Días"
+                  ]
+                },
+                {
+                  "etiqueta": "gen",
+                  "celdas": [
+                    "Díe",
+                    "Dis"
+                  ]
+                },
+                {
+                  "etiqueta": "dat",
+                  "celdas": [
+                    "Día",
+                    "Dis"
+                  ]
+                }
+              ]
+            }
+          ],
+          "notes": [
+            "< dea, deam, deae; dativo sobre el ablativo deā (como agua). Plural Díes < deae con -s analógica, Días < deās; gen.-dat. Dis, común con el masculino (cf. lat. dīs frente a deābus).",
+            "Homófona de dia «día»; la grafía con tilde y mayúscula las distingue.",
+            "Romance: it. dea, port. deusa, esp. diosa (sobre dios)."
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-dextr",
       "form": "*DEXT-R",
       "gloss": "derecha",
