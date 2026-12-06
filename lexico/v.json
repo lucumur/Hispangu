@@ -165,16 +165,18 @@
       "words": [
         {
           "id": "lexeme-ventu",
-          "form": "ventu",
+          "form": "vèntos",
           "gloss": "viento",
           "analysis_html": "VENT-",
           "analysis_text": "VENT-",
           "refs": [],
           "tags": [],
           "semantic_fields": [
-            "naturaleza"
+            "naturaleza",
+            "materia natural"
           ],
           "notes": [
+            "< ventus; ĕ tónica > è; nominativo en -os.",
             "Romance: it. vento, esp. viento."
           ]
         }

@@ -84,10 +84,51 @@
           "refs": [],
           "tags": [],
           "semantic_fields": [
-            "naturaleza"
+            "materia natural",
+            "invierno"
           ],
           "notes": [
+            "Neutro de la 4.ª (gelū): nom = acc = dat ĝelu; gen ĝelui por analogía con la 2.ª (-ī); pl. ĝelua < gelua, conserva el neutro en -a. Otra forma plural: ĝeluus.",
             "Romance: it. gelo, esp. hielo."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "declinación",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "nom",
+                  "celdas": [
+                    "ĝelu",
+                    "ĝelua"
+                  ]
+                },
+                {
+                  "etiqueta": "acc",
+                  "celdas": [
+                    "ĝelu",
+                    "ĝelua"
+                  ]
+                },
+                {
+                  "etiqueta": "gen",
+                  "celdas": [
+                    "ĝelui",
+                    ""
+                  ]
+                },
+                {
+                  "etiqueta": "dat",
+                  "celdas": [
+                    "ĝelu",
+                    ""
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]

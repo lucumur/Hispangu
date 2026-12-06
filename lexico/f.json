@@ -237,6 +237,45 @@
       ]
     },
     {
+      "id": "root-foc",
+      "form": "*FOC-",
+      "gloss": "fuego",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "F",
+      "section": "sec-f",
+      "etymology": "< Lat. focus",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-fogos",
+          "form": "fògos",
+          "gloss": "fuego",
+          "analysis_html": "FOC-",
+          "analysis_text": "FOC-",
+          "refs": [],
+          "tags": [],
+          "semantic_fields": [
+            "naturaleza",
+            "materia natural"
+          ],
+          "notes": [
+            "< focus «hogar», que en latín tardío desplaza a ignis; ŏ en sílaba libre > uo > ò; -c- > -g-; nominativo en -os.",
+            "Romance: esp. fuego, it. fuoco, fr. feu, port. fogo."
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-fol",
       "form": "*FOL-",
       "gloss": "hoja",

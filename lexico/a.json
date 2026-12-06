@@ -4,6 +4,62 @@
   "key": "a",
   "entries": [
     {
+      "id": "root-anm",
+      "form": "*AJMM-",
+      "gloss": "animo",
+      "tags": [
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "A",
+      "section": "sec-a",
+      "etymology": "< Lat. animus",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-ajmma",
+          "form": "ajmma",
+          "gloss": "alma",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-anm\">AJMM</a>",
+          "analysis_text": "AJMM",
+          "refs": [
+            {
+              "id": "root-anm",
+              "label": "AJMM"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [],
+          "notes": []
+        },
+        {
+          "id": "lexeme-ajmmu",
+          "form": "ajmmos",
+          "gloss": "animo, buen humor",
+          "analysis_html": "AJMM",
+          "analysis_text": "AJMM",
+          "refs": [],
+          "tags": [],
+          "semantic_fields": [],
+          "notes": []
+        },
+        {
+          "id": "lexeme-ajmmal",
+          "form": "ajmmal",
+          "gloss": "animal",
+          "analysis_html": "AJMM",
+          "analysis_text": "AJMM",
+          "refs": [],
+          "tags": [],
+          "semantic_fields": [],
+          "notes": []
+        }
+      ]
+    },
+    {
       "id": "root-al",
       "form": "*AL-",
       "gloss": "ala",
@@ -375,62 +431,6 @@
       ]
     },
     {
-      "id": "root-anm",
-      "form": "*AJMM-",
-      "gloss": "animo",
-      "tags": [
-        {
-          "class": "latin",
-          "label": "Latin"
-        }
-      ],
-      "letter": "A",
-      "section": "sec-a",
-      "etymology": "< Lat. animus",
-      "notes": [],
-      "row_class": "",
-      "words": [
-        {
-          "id": "lexeme-ajmma",
-          "form": "ajmma",
-          "gloss": "alma",
-          "analysis_html": "<a class=\"morph-link\" href=\"#root-anm\">AJMM</a>",
-          "analysis_text": "AJMM",
-          "refs": [
-            {
-              "id": "root-anm",
-              "label": "AJMM"
-            }
-          ],
-          "tags": [],
-          "semantic_fields": [],
-          "notes": []
-        },
-        {
-          "id": "lexeme-ajmmu",
-          "form": "ajmmos",
-          "gloss": "animo, buen humor",
-          "analysis_html": "AJMM",
-          "analysis_text": "AJMM",
-          "refs": [],
-          "tags": [],
-          "semantic_fields": [],
-          "notes": []
-        },
-        {
-          "id": "lexeme-ajmmal",
-          "form": "ajmmal",
-          "gloss": "animal",
-          "analysis_html": "AJMM",
-          "analysis_text": "AJMM",
-          "refs": [],
-          "tags": [],
-          "semantic_fields": [],
-          "notes": []
-        }
-      ]
-    },
-    {
       "id": "root-ann",
       "form": "*ANN-",
       "gloss": "año",
@@ -533,7 +533,8 @@
           "refs": [],
           "tags": [],
           "semantic_fields": [
-            "naturaleza"
+            "naturaleza",
+            "materia natural"
           ],
           "notes": [
             "Romance: esp. agua, port. água."
