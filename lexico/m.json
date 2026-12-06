@@ -310,16 +310,16 @@
           "id": "lexeme-martidis",
           "form": "mártidis",
           "gloss": "martes",
-          "analysis_html": "<a class=\"morph-link\" href=\"#root-mart\">MART</a> + <a class=\"morph-link\" href=\"#root-di\">DI</a>",
-          "analysis_text": "MART + DI",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-mart\">MART</a> + <a class=\"morph-link\" href=\"#root-diu\">DIU</a>",
+          "analysis_text": "MART + DIU",
           "refs": [
             {
               "id": "root-mart",
               "label": "MART"
             },
             {
-              "id": "root-di",
-              "label": "DI"
+              "id": "root-diu",
+              "label": "DIU"
             }
           ],
           "tags": [],
@@ -584,16 +584,16 @@
           "id": "lexeme-mercridis",
           "form": "mèrcridis",
           "gloss": "miércoles",
-          "analysis_html": "<a class=\"morph-link\" href=\"#root-mercr\">MERCR</a> + <a class=\"morph-link\" href=\"#root-di\">DI</a>",
-          "analysis_text": "MERCR + DI",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-mercr\">MERCR</a> + <a class=\"morph-link\" href=\"#root-diu\">DIU</a>",
+          "analysis_text": "MERCR + DIU",
           "refs": [
             {
               "id": "root-mercr",
               "label": "MERCR"
             },
             {
-              "id": "root-di",
-              "label": "DI"
+              "id": "root-diu",
+              "label": "DIU"
             }
           ],
           "tags": [],

@@ -50,16 +50,16 @@
           "id": "lexeme-sadurnidis",
           "form": "sadúrnidis",
           "gloss": "sábado",
-          "analysis_html": "<a class=\"morph-link\" href=\"#root-sadurn\">SADURN</a> + <a class=\"morph-link\" href=\"#root-di\">DI</a>",
-          "analysis_text": "SADURN + DI",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-sadurn\">SADURN</a> + <a class=\"morph-link\" href=\"#root-diu\">DIU</a>",
+          "analysis_text": "SADURN + DIU",
           "refs": [
             {
               "id": "root-sadurn",
               "label": "SADURN"
             },
             {
-              "id": "root-di",
-              "label": "DI"
+              "id": "root-diu",
+              "label": "DIU"
             }
           ],
           "tags": [],

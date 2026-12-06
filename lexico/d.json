@@ -79,206 +79,6 @@
       ]
     },
     {
-      "id": "root-deu",
-      "form": "*DEU-",
-      "gloss": "dios",
-      "tags": [
-        {
-          "class": "nat-plen",
-          "label": "Original"
-        },
-        {
-          "class": "latin",
-          "label": "Latin"
-        }
-      ],
-      "letter": "D",
-      "section": "sec-d",
-      "etymology": "< Lat. deus, dea",
-      "notes": [],
-      "row_class": "",
-      "words": [
-        {
-          "id": "lexeme-dios",
-          "form": "Díos",
-          "gloss": "dios",
-          "analysis_html": "DEU-",
-          "analysis_text": "DEU-",
-          "refs": [],
-          "tags": [],
-          "semantic_fields": [
-            "dioses"
-          ],
-          "paradigmas": [
-            {
-              "tipo": "declinación",
-              "columnas": [
-                "singular",
-                "plural"
-              ],
-              "filas": [
-                {
-                  "etiqueta": "nom",
-                  "celdas": [
-                    "Díos",
-                    "Dis"
-                  ]
-                },
-                {
-                  "etiqueta": "acc",
-                  "celdas": [
-                    "Dío",
-                    "Díos"
-                  ]
-                },
-                {
-                  "etiqueta": "gen",
-                  "celdas": [
-                    "Dei",
-                    "Dis"
-                  ]
-                },
-                {
-                  "etiqueta": "dat",
-                  "celdas": [
-                    "Dío",
-                    "Dis"
-                  ]
-                }
-              ]
-            }
-          ],
-          "notes": [
-            "< deus, deum, deī, deō; e en hiato tónico > i (Díos, Dío), conservada ante i (Dei).",
-            "Plural Dis < dī, dīs, las formas contractas del latín (nom. dī/diī, dat.-abl. dīs); el genitivo se iguala al dativo.",
-            "Romance: esp. dios (< nominativo deus, con la misma -s), it. dio, port. deus, fr. dieu."
-          ]
-        },
-        {
-          "id": "lexeme-dia-diosa",
-          "form": "Día",
-          "gloss": "diosa",
-          "analysis_html": "DEU-",
-          "analysis_text": "DEU-",
-          "refs": [],
-          "tags": [],
-          "semantic_fields": [
-            "dioses"
-          ],
-          "paradigmas": [
-            {
-              "tipo": "declinación",
-              "columnas": [
-                "singular",
-                "plural"
-              ],
-              "filas": [
-                {
-                  "etiqueta": "nom",
-                  "celdas": [
-                    "Día",
-                    "Díes"
-                  ]
-                },
-                {
-                  "etiqueta": "acc",
-                  "celdas": [
-                    "Día",
-                    "Días"
-                  ]
-                },
-                {
-                  "etiqueta": "gen",
-                  "celdas": [
-                    "Díe",
-                    "Dis"
-                  ]
-                },
-                {
-                  "etiqueta": "dat",
-                  "celdas": [
-                    "Día",
-                    "Dis"
-                  ]
-                }
-              ]
-            }
-          ],
-          "notes": [
-            "Forma heredada; en el uso compite con diva (cultismo) y dissa (popular).",
-            "< dea, deam, deae; dativo sobre el ablativo deā (como agua). Plural Díes < deae con -s analógica, Días < deās; gen.-dat. Dis, común con el masculino (cf. lat. dīs frente a deābus).",
-            "Homófona de dia «día»; la grafía con tilde y mayúscula las distingue.",
-            "Romance: it. dea, port. deusa, esp. diosa (sobre dios)."
-          ]
-        },
-        {
-          "id": "lexeme-dissa",
-          "form": "dissa",
-          "gloss": "diosa (popular)",
-          "analysis_html": "<a class=\"morph-link\" href=\"#root-deu\">DEU</a> + -ssa",
-          "analysis_text": "DEU + -ssa",
-          "refs": [
-            {
-              "id": "root-deu",
-              "label": "DEU"
-            }
-          ],
-          "tags": [
-            {
-              "class": "generic",
-              "label": "Popular"
-            }
-          ],
-          "semantic_fields": [
-            "dioses"
-          ],
-          "paradigmas": [
-            {
-              "tipo": "declinación",
-              "columnas": [
-                "singular",
-                "plural"
-              ],
-              "filas": [
-                {
-                  "etiqueta": "nom",
-                  "celdas": [
-                    "dissa",
-                    "disses"
-                  ]
-                },
-                {
-                  "etiqueta": "acc",
-                  "celdas": [
-                    "dissa",
-                    "dissas"
-                  ]
-                },
-                {
-                  "etiqueta": "gen",
-                  "celdas": [
-                    "disse",
-                    "dissis"
-                  ]
-                },
-                {
-                  "etiqueta": "dat",
-                  "celdas": [
-                    "dissa",
-                    "dissis"
-                  ]
-                }
-              ]
-            }
-          ],
-          "notes": [
-            "Femenino popular de Díos con el sufijo -ssa (< lat. tard. -issa < gr. -ισσα): Dí- + -issa > dissa. Registro popular frente al cultismo diva.",
-            "Romance: fr. déesse (dieu + -esse, misma formación), it. -essa, esp. -esa (abadesa)."
-          ]
-        }
-      ]
-    },
-    {
       "id": "root-dextr",
       "form": "*DEXT-R",
       "gloss": "derecha",
@@ -312,44 +112,6 @@
           "notes": [
             "x = /ʃ/.",
             "Romance: it./port. destra."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "root-di",
-      "form": "*DI-",
-      "gloss": "día",
-      "tags": [
-        {
-          "class": "nat-plen",
-          "label": "Original"
-        },
-        {
-          "class": "latin",
-          "label": "Latin"
-        }
-      ],
-      "letter": "D",
-      "section": "sec-d",
-      "etymology": "< Lat. diēs",
-      "notes": [],
-      "row_class": "",
-      "words": [
-        {
-          "id": "lexeme-dia",
-          "form": "dia",
-          "gloss": "día",
-          "analysis_html": "DI-",
-          "analysis_text": "DI-",
-          "refs": [],
-          "tags": [],
-          "semantic_fields": [
-            "tiempo"
-          ],
-          "notes": [
-            "Romance: port./cat. dia.",
-            "Doblete: dia (tónico, conserva la i) frente a -dis átono en los días de la semana (lundis, mártidis…), como it. dì / -dì."
           ]
         }
       ]
@@ -392,9 +154,9 @@
       ]
     },
     {
-      "id": "root-div",
-      "form": "*DIV-",
-      "gloss": "divino",
+      "id": "root-diu",
+      "form": "*DIU-",
+      "gloss": "cielo, día, dios",
       "tags": [
         {
           "class": "nat-plen",
@@ -407,16 +169,159 @@
       ],
       "letter": "D",
       "section": "sec-d",
-      "etymology": "< Lat. dīvus, dīva",
+      "etymology": "< Lat. diēs, deus, dīvus, Iuppiter / Iovis (IE *dyew- «cielo diurno»)",
       "notes": [],
       "row_class": "",
       "words": [
         {
+          "id": "lexeme-juppider",
+          "form": "Giuppider",
+          "gloss": "Júpiter (dios y planeta)",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-diu\">DIU</a> + <a class=\"morph-link\" href=\"#root-mat-r-2\">PAT-R</a>",
+          "analysis_text": "DIU + PAT-R",
+          "refs": [
+            {
+              "id": "root-diu",
+              "label": "DIU"
+            },
+            {
+              "id": "root-mat-r-2",
+              "label": "PAT-R"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "astros",
+            "dioses"
+          ],
+          "notes": [
+            "Giuppider (nominativo), Giuppidre (acusativo), Giuppidris (genitivo).",
+            "< Iuppiter, Iovis (*Iou-pater, de *dyew-); -t- > -d-; -pp- mantiene la consonante fuerte.",
+            "Romance: it. Giove (< Iovem); esp./it. Júpiter, Giove (cultismo/oblicuo)."
+          ]
+        },
+        {
+          "id": "lexeme-dia",
+          "form": "dias",
+          "gloss": "día",
+          "analysis_html": "DIU-",
+          "analysis_text": "DIU-",
+          "refs": [],
+          "tags": [],
+          "semantic_fields": [
+            "tiempo"
+          ],
+          "notes": [
+            "< diēs, diem, diēī, diē; pl. diēs, diēbus > dius.",
+            "Doblete: dias (tónico, conserva la i) frente a -dis átono en los días de la semana (lundis, mártidis…), como it. dì / -dì.",
+            "Romance: port./cat. dia, esp. día."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "declinación",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "nom",
+                  "celdas": [
+                    "dias",
+                    "dies"
+                  ]
+                },
+                {
+                  "etiqueta": "acc",
+                  "celdas": [
+                    "dia",
+                    "dies"
+                  ]
+                },
+                {
+                  "etiqueta": "gen",
+                  "celdas": [
+                    "dies",
+                    "dius"
+                  ]
+                },
+                {
+                  "etiqueta": "dat",
+                  "celdas": [
+                    "dia",
+                    "dius"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lexeme-divos",
+          "form": "divos",
+          "gloss": "divinidad (semihumana o plenamente divina)",
+          "analysis_html": "DIU-",
+          "analysis_text": "DIU-",
+          "refs": [],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Cultismo"
+            }
+          ],
+          "semantic_fields": [
+            "dioses"
+          ],
+          "paradigmas": [
+            {
+              "tipo": "declinación",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "nom",
+                  "celdas": [
+                    "divos",
+                    "divi"
+                  ]
+                },
+                {
+                  "etiqueta": "acc",
+                  "celdas": [
+                    "divo",
+                    "divos"
+                  ]
+                },
+                {
+                  "etiqueta": "gen",
+                  "celdas": [
+                    "divi",
+                    "divis"
+                  ]
+                },
+                {
+                  "etiqueta": "dat",
+                  "celdas": [
+                    "divo",
+                    "divis"
+                  ]
+                }
+              ]
+            }
+          ],
+          "notes": [
+            "< dīvus; en latín, título de los emperadores divinizados (Dīvus Iūlius, Dīvus Augustus): de ahí el valor de divinidad semihumana. Declinación como Díos.",
+            "Romance: it. il divo, esp. divo (cultismos)."
+          ]
+        },
+        {
           "id": "lexeme-diva",
           "form": "diva",
           "gloss": "diosa (culto)",
-          "analysis_html": "DIV-",
-          "analysis_text": "DIV-",
+          "analysis_html": "DIU-",
+          "analysis_text": "DIU-",
           "refs": [],
           "tags": [
             {
@@ -472,16 +377,134 @@
           ]
         },
         {
-          "id": "lexeme-divos",
-          "form": "divos",
-          "gloss": "divinidad (semihumana o plenamente divina)",
-          "analysis_html": "DIV-",
-          "analysis_text": "DIV-",
+          "id": "lexeme-dios",
+          "form": "Díos",
+          "gloss": "dios",
+          "analysis_html": "DIU-",
+          "analysis_text": "DIU-",
           "refs": [],
+          "tags": [],
+          "semantic_fields": [
+            "dioses"
+          ],
+          "paradigmas": [
+            {
+              "tipo": "declinación",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "nom",
+                  "celdas": [
+                    "Díos",
+                    "Dis"
+                  ]
+                },
+                {
+                  "etiqueta": "acc",
+                  "celdas": [
+                    "Dío",
+                    "Díos"
+                  ]
+                },
+                {
+                  "etiqueta": "gen",
+                  "celdas": [
+                    "Dei",
+                    "Dis"
+                  ]
+                },
+                {
+                  "etiqueta": "dat",
+                  "celdas": [
+                    "Dío",
+                    "Dis"
+                  ]
+                }
+              ]
+            }
+          ],
+          "notes": [
+            "< deus, deum, deī, deō; e en hiato tónico > i (Díos, Dío), conservada ante i (Dei).",
+            "Plural Dis < dī, dīs, las formas contractas del latín (nom. dī/diī, dat.-abl. dīs); el genitivo se iguala al dativo.",
+            "Romance: esp. dios (< nominativo deus, con la misma -s), it. dio, port. deus, fr. dieu."
+          ]
+        },
+        {
+          "id": "lexeme-dia-diosa",
+          "form": "Día",
+          "gloss": "diosa",
+          "analysis_html": "DIU-",
+          "analysis_text": "DIU-",
+          "refs": [],
+          "tags": [],
+          "semantic_fields": [
+            "dioses"
+          ],
+          "paradigmas": [
+            {
+              "tipo": "declinación",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "nom",
+                  "celdas": [
+                    "Día",
+                    "Díes"
+                  ]
+                },
+                {
+                  "etiqueta": "acc",
+                  "celdas": [
+                    "Día",
+                    "Días"
+                  ]
+                },
+                {
+                  "etiqueta": "gen",
+                  "celdas": [
+                    "Díe",
+                    "Dis"
+                  ]
+                },
+                {
+                  "etiqueta": "dat",
+                  "celdas": [
+                    "Día",
+                    "Dis"
+                  ]
+                }
+              ]
+            }
+          ],
+          "notes": [
+            "Forma heredada; en el uso compite con diva (cultismo) y dissa (popular).",
+            "< dea, deam, deae; dativo sobre el ablativo deā (como agua). Plural Díes < deae con -s analógica, Días < deās; gen.-dat. Dis, común con el masculino (cf. lat. dīs frente a deābus).",
+            "Homófona de dia «día»; la grafía con tilde y mayúscula las distingue.",
+            "Romance: it. dea, port. deusa, esp. diosa (sobre dios)."
+          ]
+        },
+        {
+          "id": "lexeme-dissa",
+          "form": "dissa",
+          "gloss": "diosa (popular)",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-diu\">DIU</a> + -ssa",
+          "analysis_text": "DIU + -ssa",
+          "refs": [
+            {
+              "id": "root-diu",
+              "label": "DIU"
+            }
+          ],
           "tags": [
             {
               "class": "generic",
-              "label": "Cultismo"
+              "label": "Popular"
             }
           ],
           "semantic_fields": [
@@ -498,37 +521,224 @@
                 {
                   "etiqueta": "nom",
                   "celdas": [
-                    "divos",
-                    "divi"
+                    "dissa",
+                    "disses"
                   ]
                 },
                 {
                   "etiqueta": "acc",
                   "celdas": [
-                    "divo",
-                    "divos"
+                    "dissa",
+                    "dissas"
                   ]
                 },
                 {
                   "etiqueta": "gen",
                   "celdas": [
-                    "divi",
-                    "divis"
+                    "disse",
+                    "dissis"
                   ]
                 },
                 {
                   "etiqueta": "dat",
                   "celdas": [
-                    "divo",
-                    "divis"
+                    "dissa",
+                    "dissis"
                   ]
                 }
               ]
             }
           ],
           "notes": [
-            "< dīvus; en latín, título de los emperadores divinizados (Dīvus Iūlius, Dīvus Augustus): de ahí el valor de divinidad semihumana. Declinación como Díos.",
-            "Romance: it. il divo, esp. divo (cultismos)."
+            "Femenino popular de Díos con el sufijo -ssa (< lat. tard. -issa < gr. -ισσα): Dí- + -issa > dissa. Registro popular frente al cultismo diva.",
+            "Romance: fr. déesse (dieu + -esse, misma formación), it. -essa, esp. -esa (abadesa)."
+          ]
+        },
+        {
+          "id": "lexeme-divinos",
+          "form": "divinos",
+          "gloss": "divino",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-diu\">DIU</a> + -inos",
+          "analysis_text": "DIU + -inos",
+          "refs": [
+            {
+              "id": "root-diu",
+              "label": "DIU"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "dioses"
+          ],
+          "notes": [
+            "< dīvīnus.",
+            "Romance: esp. divino, it. divino."
+          ]
+        },
+        {
+          "id": "lexeme-deitaz",
+          "form": "deitaz",
+          "gloss": "deidad",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-diu\">DIU</a> + -taz",
+          "analysis_text": "DIU + -taz",
+          "refs": [
+            {
+              "id": "root-diu",
+              "label": "DIU"
+            }
+          ],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Cultismo"
+            }
+          ],
+          "semantic_fields": [
+            "dioses"
+          ],
+          "notes": [
+            "< deitās, deitātem, deitātis; gen. deitátz por síncopa (-tāt(i)s), con la t de la base ante s; -t- > -d- entre vocales (deitade, deitades).",
+            "Romance: esp. deidad, it. deità, fr. déité (cultismos)."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "declinación",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "nom",
+                  "celdas": [
+                    "deitaz",
+                    "deitades"
+                  ]
+                },
+                {
+                  "etiqueta": "acc",
+                  "celdas": [
+                    "deitade",
+                    ""
+                  ]
+                },
+                {
+                  "etiqueta": "gen",
+                  "celdas": [
+                    "deitátz",
+                    ""
+                  ]
+                },
+                {
+                  "etiqueta": "dat",
+                  "celdas": [
+                    "",
+                    ""
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lexeme-divinar",
+          "form": "divinar'",
+          "gloss": "adivinar",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-diu\">DIU</a> + -ar'",
+          "analysis_text": "DIU + -ar'",
+          "refs": [
+            {
+              "id": "root-diu",
+              "label": "DIU"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones",
+            "percepción y mente"
+          ],
+          "notes": [
+            "< dīvīnāre; divinar' es apócope de divinare.",
+            "Romance: esp. adivinar, cat. endevinar, it. indovinare (con prefijo); fr. deviner (sin él)."
+          ]
+        },
+        {
+          "id": "lexeme-divinador",
+          "form": "divinádor",
+          "gloss": "adivino",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-diu\">DIU</a> + -ádor",
+          "analysis_text": "DIU + -ádor",
+          "refs": [
+            {
+              "id": "root-diu",
+              "label": "DIU"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "personas"
+          ],
+          "notes": [
+            "< dīvīnātor; -t- > -d-.",
+            "Romance: esp. adivinador, it. indovinatore."
+          ]
+        },
+        {
+          "id": "lexeme-jovidis",
+          "form": "jòvidis",
+          "gloss": "jueves",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-diu\">DIU</a> + <a class=\"morph-link\" href=\"#root-diu\">DIU</a>",
+          "analysis_text": "DIU + DIU",
+          "refs": [
+            {
+              "id": "root-diu",
+              "label": "DIU"
+            },
+            {
+              "id": "root-diu",
+              "label": "DIU"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "días de la semana"
+          ],
+          "notes": [
+            "< Iŏvis diēs; ŏ en sílaba libre > uo > ò.",
+            "Romance: fr. jeudi, it. giovedì, esp. jueves.",
+            "-dis < diēs átono: el hiato ie se contrae en i antes de formar yod, por eso no hay palatalización; se declina como la clase en -is (cf. nebdis). Cf. fr. ant. dis (caso sujeto) / di (caso régimen)."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "declinación",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "nom",
+                  "celdas": [
+                    "jòvidis",
+                    "jòvides"
+                  ]
+                },
+                {
+                  "etiqueta": "acc",
+                  "celdas": [
+                    "jòvide",
+                    "jòvides"
+                  ]
+                },
+                {
+                  "etiqueta": "gen-dat",
+                  "celdas": [
+                    "jòvidi",
+                    "jòvidus"
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]
@@ -625,16 +835,16 @@
           "id": "lexeme-donnidis",
           "form": "dòññidis",
           "gloss": "domingo",
-          "analysis_html": "<a class=\"morph-link\" href=\"#root-donn\">DONN</a> + <a class=\"morph-link\" href=\"#root-di\">DI</a>",
-          "analysis_text": "DONN + DI",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-donn\">DONN</a> + <a class=\"morph-link\" href=\"#root-diu\">DIU</a>",
+          "analysis_text": "DONN + DIU",
           "refs": [
             {
               "id": "root-donn",
               "label": "DONN"
             },
             {
-              "id": "root-di",
-              "label": "DI"
+              "id": "root-diu",
+              "label": "DIU"
             }
           ],
           "tags": [],
