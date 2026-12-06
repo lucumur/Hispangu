@@ -181,13 +181,13 @@
           "label": "Original"
         },
         {
-          "class": "iberico",
-          "label": "Iberocelta"
+          "class": "celta",
+          "label": "Celta"
         }
       ],
       "letter": "G",
       "section": "sec-g",
-      "etymology": "< prerromano *gevr- / *givr- (iberocelta)",
+      "etymology": "< prerromano *gevr- / *givr- (céltico)",
       "notes": [],
       "row_class": "",
       "words": [
