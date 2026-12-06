@@ -175,7 +175,7 @@
       "words": [
         {
           "id": "lexeme-juppider",
-          "form": "Giuppider",
+          "form": "Ĝuppider",
           "gloss": "Júpiter (dios y planeta)",
           "analysis_html": "<a class=\"morph-link\" href=\"#root-diu\">DIU</a> + <a class=\"morph-link\" href=\"#root-mat-r-2\">PAT-R</a>",
           "analysis_text": "DIU + PAT-R",
@@ -195,8 +195,8 @@
             "dioses"
           ],
           "notes": [
-            "Giuppider (nominativo), Giuppidre (acusativo), Giuppidris (genitivo).",
-            "< Iuppiter, Iovis (*Iou-pater, de *dyew-); -t- > -d-; -pp- mantiene la consonante fuerte.",
+            "Ĝuppider (nominativo), Ĝuppidre (acusativo), Ĝuppidris (genitivo). Grafía informal: giuppider.",
+            "< Iuppiter, Iovis (*Iou-pater, de *dyew-); i- consonántica > ĝ [dʒ] (cf. it. Giove); -t- > -d-; -pp- mantiene la consonante fuerte.",
             "Romance: it. Giove (< Iovem); esp./it. Júpiter, Giove (cultismo/oblicuo)."
           ]
         },
