@@ -172,6 +172,45 @@
       ]
     },
     {
+      "id": "root-gevr",
+      "form": "*GEVR-",
+      "gloss": "escarcha",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "iberico",
+          "label": "Iberocelta"
+        }
+      ],
+      "letter": "G",
+      "section": "sec-g",
+      "etymology": "< prerromano *gevr- / *givr- (iberocelta)",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-gxevros",
+          "form": "ĝevros",
+          "gloss": "escarcha",
+          "analysis_html": "GEVR-",
+          "analysis_text": "GEVR-",
+          "refs": [],
+          "tags": [],
+          "semantic_fields": [
+            "materia natural",
+            "invierno"
+          ],
+          "notes": [
+            "Voz de sustrato prerromano; g + e > ĝ como en ĝelu; nominativo en -os.",
+            "Romance: fr. givre, cat. gebre, occ. gibre (mismo étimo prelatino)."
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-glo-r",
       "form": "*GLO-R",
       "gloss": "cuñada",
