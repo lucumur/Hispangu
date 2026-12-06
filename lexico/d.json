@@ -205,9 +205,75 @@
             }
           ],
           "notes": [
+            "Forma heredada; en el uso compite con diva (cultismo) y dissa (popular).",
             "< dea, deam, deae; dativo sobre el ablativo deā (como agua). Plural Díes < deae con -s analógica, Días < deās; gen.-dat. Dis, común con el masculino (cf. lat. dīs frente a deābus).",
             "Homófona de dia «día»; la grafía con tilde y mayúscula las distingue.",
             "Romance: it. dea, port. deusa, esp. diosa (sobre dios)."
+          ]
+        },
+        {
+          "id": "lexeme-dissa",
+          "form": "dissa",
+          "gloss": "diosa (popular)",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-deu\">DEU</a> + -ssa",
+          "analysis_text": "DEU + -ssa",
+          "refs": [
+            {
+              "id": "root-deu",
+              "label": "DEU"
+            }
+          ],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Popular"
+            }
+          ],
+          "semantic_fields": [
+            "dioses"
+          ],
+          "paradigmas": [
+            {
+              "tipo": "declinación",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "nom",
+                  "celdas": [
+                    "dissa",
+                    "disses"
+                  ]
+                },
+                {
+                  "etiqueta": "acc",
+                  "celdas": [
+                    "dissa",
+                    "dissas"
+                  ]
+                },
+                {
+                  "etiqueta": "gen",
+                  "celdas": [
+                    "disse",
+                    "dissis"
+                  ]
+                },
+                {
+                  "etiqueta": "dat",
+                  "celdas": [
+                    "dissa",
+                    "dissis"
+                  ]
+                }
+              ]
+            }
+          ],
+          "notes": [
+            "Femenino popular de Díos con el sufijo -ssa (< lat. tard. -issa < gr. -ισσα): Dí- + -issa > dissa. Registro popular frente al cultismo diva.",
+            "Romance: fr. déesse (dieu + -esse, misma formación), it. -essa, esp. -esa (abadesa)."
           ]
         }
       ]
@@ -321,6 +387,148 @@
           ],
           "notes": [
             "Romance: port. dizer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root-div",
+      "form": "*DIV-",
+      "gloss": "divino",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "D",
+      "section": "sec-d",
+      "etymology": "< Lat. dīvus, dīva",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-diva",
+          "form": "diva",
+          "gloss": "diosa (culto)",
+          "analysis_html": "DIV-",
+          "analysis_text": "DIV-",
+          "refs": [],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Cultismo"
+            }
+          ],
+          "semantic_fields": [
+            "dioses"
+          ],
+          "paradigmas": [
+            {
+              "tipo": "declinación",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "nom",
+                  "celdas": [
+                    "diva",
+                    "dives"
+                  ]
+                },
+                {
+                  "etiqueta": "acc",
+                  "celdas": [
+                    "diva",
+                    "divas"
+                  ]
+                },
+                {
+                  "etiqueta": "gen",
+                  "celdas": [
+                    "dive",
+                    "divis"
+                  ]
+                },
+                {
+                  "etiqueta": "dat",
+                  "celdas": [
+                    "diva",
+                    "divis"
+                  ]
+                }
+              ]
+            }
+          ],
+          "notes": [
+            "< dīva «diosa» (latín poético); declinación como Día y agua.",
+            "Romance: it./esp. diva (cultismo; «diosa» en lengua poética, luego «cantante célebre»)."
+          ]
+        },
+        {
+          "id": "lexeme-divos",
+          "form": "divos",
+          "gloss": "divinidad (semihumana o plenamente divina)",
+          "analysis_html": "DIV-",
+          "analysis_text": "DIV-",
+          "refs": [],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Cultismo"
+            }
+          ],
+          "semantic_fields": [
+            "dioses"
+          ],
+          "paradigmas": [
+            {
+              "tipo": "declinación",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "nom",
+                  "celdas": [
+                    "divos",
+                    "divi"
+                  ]
+                },
+                {
+                  "etiqueta": "acc",
+                  "celdas": [
+                    "divo",
+                    "divos"
+                  ]
+                },
+                {
+                  "etiqueta": "gen",
+                  "celdas": [
+                    "divi",
+                    "divis"
+                  ]
+                },
+                {
+                  "etiqueta": "dat",
+                  "celdas": [
+                    "divo",
+                    "divis"
+                  ]
+                }
+              ]
+            }
+          ],
+          "notes": [
+            "< dīvus; en latín, título de los emperadores divinizados (Dīvus Iūlius, Dīvus Augustus): de ahí el valor de divinidad semihumana. Declinación como Díos.",
+            "Romance: it. il divo, esp. divo (cultismos)."
           ]
         }
       ]
