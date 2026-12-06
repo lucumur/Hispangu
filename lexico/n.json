@@ -446,7 +446,7 @@
       "words": [
         {
           "id": "lexeme-nivis",
-          "form": "nivis",
+          "form": "nix",
           "gloss": "nieve",
           "analysis_html": "NIV-",
           "analysis_text": "NIV-",
@@ -456,7 +456,60 @@
             "naturaleza"
           ],
           "notes": [
-            "Romance: esp. nieve, it. neve."
+            "x = /ʃ/. Nominativo latino nix conservado; oblicuos sobre niv- con v > u ante consonante o en final.",
+            "Gen nius < niv(i)s, con síncopa de la ĭ y la -s conservada (cf. sols); acc y dat niu < nivem, nivī.",
+            "Romance: esp. nieve, it. neve (sobre el acusativo); cat. neu, occ. nèu (v > u, como niu)."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "declinación",
+              "columnas": [
+                "singular"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "nom",
+                  "celdas": [
+                    "nix"
+                  ]
+                },
+                {
+                  "etiqueta": "acc",
+                  "celdas": [
+                    "niu"
+                  ]
+                },
+                {
+                  "etiqueta": "gen",
+                  "celdas": [
+                    "nius"
+                  ]
+                },
+                {
+                  "etiqueta": "dat",
+                  "celdas": [
+                    "niu"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lexeme-niure",
+          "form": "niure",
+          "gloss": "nevar",
+          "analysis_html": "NIV- + -re",
+          "analysis_text": "NIV- + -re",
+          "refs": [],
+          "tags": [],
+          "semantic_fields": [
+            "naturaleza"
+          ],
+          "notes": [
+            "niut «nieva» (3.ª sg. presente).",
+            "< *nivere (lat. ningere; vulg. *nivāre); niv're > niure con v > u ante consonante. niut < *nivit, con -t final conservada como en est.",
+            "Romance: cat. nevar, esp. nevar, it. nevicare (sobre *nivāre); la vocalización v > u como cat. neu. Formación en -ere sin paralelo. Divergente."
           ]
         }
       ]
