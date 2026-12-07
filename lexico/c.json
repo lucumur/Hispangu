@@ -581,17 +581,56 @@
       "words": [
         {
           "id": "lexeme-comedre",
-          "form": "comedre",
+          "form": "comestre",
           "gloss": "comer",
           "analysis_html": "COMED-",
           "analysis_text": "COMED-",
           "refs": [],
-          "tags": [],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "verbo atematico"
+            }
+          ],
           "semantic_fields": [
             "acciones corporales"
           ],
           "notes": [
-            "Romance: esp./port. comer (< comedere)."
+            "< comesse, comēs, comēst, comēstis: las formas atemáticas de comedere (como esse); 1sg y 3pl con yod (comejo, comejon).",
+            "Romance: esp./port. comer (< comedere, temático); las formas atemáticas no tienen continuadores. Preservado."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "comejo",
+                    "comesmos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "comes",
+                    "comestis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "comest",
+                    "comejon"
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]

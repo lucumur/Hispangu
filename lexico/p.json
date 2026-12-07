@@ -879,6 +879,113 @@
       ]
     },
     {
+      "id": "root-pon",
+      "form": "*PON-",
+      "gloss": "poner",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "P",
+      "section": "sec-p",
+      "etymology": "< Lat. pōnere, posuī",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-pondre",
+          "form": "pondre",
+          "gloss": "poner",
+          "analysis_html": "PON-",
+          "analysis_text": "PON-",
+          "refs": [],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "verbo atematico"
+            }
+          ],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< pōnere: pon're > pondre (epéntesis -n'r- > -ndr-); presente con yod analógica en 1sg y 3pl (ponjo, ponjon); pretérito posui < posuī.",
+            "Romance: fr. pondre, cat. pondre (misma epéntesis); esp. puse, port. pus < posuī."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "ponjo",
+                    "ponmos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "pons",
+                    "pontz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "pont",
+                    "ponjon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "posui",
+                    "posumos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "posusti",
+                    "posustis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "posud",
+                    "posuron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-pot",
       "form": "*POT-",
       "gloss": "poder",

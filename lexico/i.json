@@ -4,6 +4,113 @@
   "key": "i",
   "entries": [
     {
+      "id": "root-i",
+      "form": "*I-",
+      "gloss": "ir",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "I",
+      "section": "sec-i",
+      "etymology": "< Lat. īre, eō",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-ire",
+          "form": "ire",
+          "gloss": "ir",
+          "analysis_html": "I-",
+          "analysis_text": "I-",
+          "refs": [],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "verbo atematico"
+            }
+          ],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< eō, īs, it, īmus, ītis, eunt; subjuntivo < eam, eās, eat…, con e en hiato > i (ie, ies, ied).",
+            "Romance: esp. ir, port. ir (infinitivo); fr. ir- en el futuro (irai). Formas personales del presente sin continuadores fuera de restos (esp. ant. imos, ides). Preservado."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "eu",
+                    "imos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "is",
+                    "itz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "id",
+                    "eun"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Subjuntivo presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "ie",
+                    "iemos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "ies",
+                    "ietz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "ied",
+                    "ien"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-iact",
       "form": "*IACT-",
       "gloss": "tumbarse",

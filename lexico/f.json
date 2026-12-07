@@ -4,6 +4,175 @@
   "key": "f",
   "entries": [
     {
+      "id": "root-fer",
+      "form": "*FER-",
+      "gloss": "llevar",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "F",
+      "section": "sec-f",
+      "etymology": "< Lat. ferre, ferō",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-ferre",
+          "form": "fèrre",
+          "gloss": "llevar, portar",
+          "analysis_html": "FER-",
+          "analysis_text": "FER-",
+          "refs": [],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "verbo atematico"
+            }
+          ],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "Atemático: 2sg fèrs < fers, 3sg fèr < fert, 2pl fèrtz < fertis. Pretérito ferui analógico sobre el tipo -uī, en lugar del supletivo tulī.",
+            "Romance: el simple ferre no deja continuadores verbales; solo compuestos cultos (esp. ofrecer, sufrir, referir). Preservado / divergente."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "fèro",
+                    "fèrmos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "fèrs",
+                    "fèrtz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "fèr",
+                    "fèron"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Subjuntivo presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "fèra",
+                    "fèramos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "fèra",
+                    "fèratz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "fèra",
+                    "fèran"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Imperfecto",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "firea",
+                    "fireamos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "fireas",
+                    "fireatz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "firea",
+                    "firean"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "ferui",
+                    "ferumos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "ferusti",
+                    "ferustis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "ferud",
+                    "feruron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-fil",
       "form": "*FIL-",
       "gloss": "hijo, hija",
