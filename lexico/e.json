@@ -78,9 +78,12 @@
             "acciones"
           ],
           "notes": [
-            "Uno de los pocos verbos con futuro (ero < erō).",
-            "1sg sõ < sum, con vocal nasal.",
-            "Romance: esp. ant. so, port. sou, it. sono; futuro sintético heredado como fr. ant. ier, iert < erō, erit."
+            "De los más conservadores: mantiene casi intacta la flexión latina de esse (sum, sim, eram, erō, essem, fuī).",
+            "Uno de los pocos verbos con futuro sintético (ero < erō).",
+            "1sg su < sum; subjuntivo sei, seis, seit… < sim, sīs, sit (cf. lat. arc. siem).",
+            "2pl en -tz en todos los tiempos (setz, seitz, eratz, ertz, essetz) salvo el pretérito fuistis.",
+            "Regla de la -t: los verbos con 3.ª sg. monosílaba conservan la -t latina: est, dit (dice), post (puede), volt (quiere), fert (trae), ert (será), fuit (fue), saut (sabe), pont (pone), vait (va), viet (ve), leit (lee), reit (rige), plait (gusta), plut (llueve), cait (cae), eit (come), fait (hace), fit (se hace), rit (se ríe), scriut (escribe), vent (viene). En polisílabos no se conserva: era < erat, essed < esset.",
+            "Romance: esp. ant. so, port. sou, it. sono; futuro sintético heredado como fr. ant. ier, iert < erō, erit; it. fui, fu."
           ],
           "paradigmas": [
             {
@@ -94,15 +97,15 @@
                 {
                   "etiqueta": "1",
                   "celdas": [
-                    "sõ",
-                    "sumos"
+                    "su",
+                    "semos"
                   ]
                 },
                 {
                   "etiqueta": "2",
                   "celdas": [
                     "es",
-                    "esti"
+                    "setz"
                   ]
                 },
                 {
@@ -125,22 +128,22 @@
                 {
                   "etiqueta": "1",
                   "celdas": [
-                    "se",
-                    "semos"
+                    "sei",
+                    "seimos"
                   ]
                 },
                 {
                   "etiqueta": "2",
                   "celdas": [
-                    "ses",
-                    "sedi"
+                    "seis",
+                    "seitz"
                   ]
                 },
                 {
                   "etiqueta": "3",
                   "celdas": [
-                    "sed",
-                    "sen"
+                    "seit",
+                    "sein"
                   ]
                 }
               ]
@@ -164,7 +167,7 @@
                   "etiqueta": "2",
                   "celdas": [
                     "eras",
-                    "eradi"
+                    "eratz"
                   ]
                 },
                 {
@@ -188,21 +191,21 @@
                   "etiqueta": "1",
                   "celdas": [
                     "ero",
-                    "erimos"
+                    "ermos"
                   ]
                 },
                 {
                   "etiqueta": "2",
                   "celdas": [
-                    "eris",
-                    "eridi"
+                    "eres",
+                    "ertz"
                   ]
                 },
                 {
                   "etiqueta": "3",
                   "celdas": [
-                    "eri",
-                    "eron"
+                    "ert",
+                    "erun"
                   ]
                 }
               ]
@@ -226,13 +229,13 @@
                   "etiqueta": "2",
                   "celdas": [
                     "esses",
-                    "essedi"
+                    "essetz"
                   ]
                 },
                 {
                   "etiqueta": "3",
                   "celdas": [
-                    "esse",
+                    "essed",
                     "essen"
                   ]
                 }
@@ -250,20 +253,20 @@
                   "etiqueta": "1",
                   "celdas": [
                     "fui",
-                    "fumos"
+                    "fuimos"
                   ]
                 },
                 {
                   "etiqueta": "2",
                   "celdas": [
-                    "fusti",
-                    "fustidi"
+                    "fuisti",
+                    "fuistis"
                   ]
                 },
                 {
                   "etiqueta": "3",
                   "celdas": [
-                    "fud",
+                    "fuit",
                     "furun"
                   ]
                 }
