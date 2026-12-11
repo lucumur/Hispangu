@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4338ca">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=h1">
+  <title>Listas · Hispangu</title>
+  <meta name="description" content="Listas temáticas de palabras para traducir al hispangu">
+  <link rel="stylesheet" href="styles.css?v=20261031indigena">
+  <script src="refresh.js?v=20261103cache"></script>
+  <script src="editor.js?v=20261116flex"></script>
+</head>
+<body>
+<header class="page-header">
+  <div class="wrap">
+    <div class="brand"><a href="index.html">HISPANGU</a></div>
+    <nav class="site-nav" aria-label="Navegación principal">
+  <a href="index.html">Inicio</a>
+  <a href="lexico.html">Raíces</a>
+  <a href="vocablos.html">Vocablos</a>
+  <a href="textos.html">Textos</a>
+  <a href="morfemas.html">Morfemas</a>
+  <a href="semantica.html">Semántica</a>
+  <a href="swadesh.html">Swadesh</a>
+  <a href="listas.html">Listas</a>
+  <a href="pronombres.html">Pronombres</a>
+  <a href="gramatica.html">Gramática</a>
+  <a href="fonologia.html">Fonología</a>
+  <a href="historia.html">Historia</a>
+</nav>
+  </div>
+</header>
+<main class="wrap">
+<section class="hero compact"><p class="eyebrow">Guía de traducción</p><h1>Listas de palabras</h1><p>Listas temáticas de conceptos (español e inglés) para ir traduciendo vocabulario al hispangu. Cada concepto enlaza con su vocablo; los que aún no tienen traducción quedan en blanco.</p></section>
+<nav id="ls-tabs" aria-label="Listas" style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px"></nav>
+<p id="ls-desc" class="meta-extra" style="margin:0 0 14px"></p>
+<div class="ls-tools" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 18px">
+<input id="ls-search" type="search" placeholder="Buscar concepto, inglés o vocablo" style="flex:1;min-width:200px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);font:inherit">
+<select id="ls-filter" style="padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);font:inherit"><option value="all">Todos</option><option value="done">Traducidos</option><option value="pend">Pendientes</option></select>
+<button id="ls-copy" type="button" style="padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);font:inherit;cursor:pointer">Copiar pendientes</button>
+<span id="ls-count" class="meta-extra"></span></div>
+<div class="table-wrap"><table class="lex-table"><thead><tr><th style="width:60px">N.º</th><th>Concepto</th><th>Inglés</th><th>Hispangu</th><th>Raíz</th></tr></thead><tbody id="ls-body"><tr><td colspan="5" class="loading-note">Cargando…</td></tr></tbody></table></div>
+<p class="meta-extra" style="margin-top:14px">Véase también la <a href="swadesh.html">lista Swadesh</a> (207 conceptos).</p>
+</main>
+<footer class="page-footer"><div class="wrap">Datos en listas/index.json y lexico/index.json</div></footer>
+<script>
+(()=>{
+  const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+  const $=id=>document.getElementById(id);
+  const body=$('ls-body'),search=$('ls-search'),filter=$('ls-filter'),count=$('ls-count'),tabs=$('ls-tabs'),desc=$('ls-desc'),copy=$('ls-copy');
+  let lists=[],cur=null;
+  const tabStyle=on=>'padding:6px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:.92em;'+(on?'background:var(--ink,#1f2937);color:var(--paper,#fff);border-color:transparent':'background:var(--paper);color:inherit');
+  Promise.all([fetch('listas/index.json').then(r=>r.json()),fetch('lexico/index.json').then(r=>r.json())]).then(([ls,idx])=>{
+    const byId=new Map(idx.words.map(w=>[w.id,w]));
+    const byGloss=new Map();
+    idx.words.forEach(w=>String(w.gloss||'').split(/[,;]/).forEach(g=>{const k=norm(g);if(!k)return;if(!byGloss.has(k))byGloss.set(k,[]);byGloss.get(k).push(w)}));
+    lists=ls.listas.map(l=>({...l,rows:l.items.map(it=>{let ws=[];if(it.vocablo_id&&byId.has(it.vocablo_id))ws=[byId.get(it.vocablo_id)];else ws=byGloss.get(norm(it.concepto))||[];return{...it,ws}})}));
+    select();
+  }).catch(()=>{body.innerHTML='<tr><td colspan="5">No se pudieron cargar las listas.</td></tr>'});
+  function select(){
+    const h=decodeURIComponent(location.hash.slice(1));
+    cur=lists.find(l=>l.id===h)||lists[0];
+    tabs.innerHTML=lists.map(l=>{const d=l.rows.filter(r=>r.ws.length).length;return '<a href="#'+esc(l.id)+'" style="'+tabStyle(l===cur)+'">'+esc(l.titulo)+' <span style="opacity:.7">'+d+'/'+l.rows.length+'</span></a>'}).join('');
+    desc.textContent=cur.descripcion||'';
+    draw();
+  }
+  function draw(){
+    if(!cur)return;
+    const q=norm(search.value),f=filter.value,rows=cur.rows;
+    const vis=rows.filter(r=>{if(f==='done'&&!r.ws.length)return false;if(f==='pend'&&r.ws.length)return false;return !q||norm(r.concepto).includes(q)||norm(r.en).includes(q)||String(r.n)===q||r.ws.some(w=>norm(w.form).includes(q))});
+    count.textContent=rows.filter(r=>r.ws.length).length+' de '+rows.length+' traducidos';
+    body.innerHTML=vis.map(r=>'<tr><td class="meta-extra">'+r.n+'</td><td>'+esc(r.concepto)+'</td><td class="meta-extra">'+esc(r.en)+'</td><td>'+r.ws.map(w=>'<a href="vocablo.html?id='+encodeURIComponent(w.id)+'"><code>'+esc(w.form)+'</code></a>').join(', ')+'</td><td>'+r.ws.map(w=>'<a href="raiz.html?id='+encodeURIComponent(w.root_id)+'"><code>'+esc(w.root_form)+'</code></a>').join(', ')+'</td></tr>').join('')||'<tr><td colspan="5" class="meta-extra">Sin resultados.</td></tr>';
+  }
+  copy.addEventListener('click',()=>{if(!cur)return;const t=cur.rows.filter(r=>!r.ws.length).map(r=>r.concepto+' ('+r.en+')').join('\n');navigator.clipboard.writeText(t).then(()=>{copy.textContent='Copiado';setTimeout(()=>copy.textContent='Copiar pendientes',1500)})});
+  window.addEventListener('hashchange',select);
+  search.addEventListener('input',draw);filter.addEventListener('change',draw);
+})();
+</script>
+</body>
+</html>
