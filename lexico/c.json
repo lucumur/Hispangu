@@ -120,6 +120,75 @@
               ]
             }
           ]
+        },
+        {
+          "id": "lexeme-celestis",
+          "form": "celestis",
+          "gloss": "celeste",
+          "analysis_html": "CAEL",
+          "analysis_text": "CAEL",
+          "refs": [],
+          "tags": [],
+          "semantic_fields": [],
+          "notes": [],
+          "paradigmas": [
+            {
+              "tipo": "declinación",
+              "columnas": [
+                "singular",
+                "plural",
+                "neutro",
+                "neut. pl."
+              ],
+              "filas": [
+                {
+                  "etiqueta": "nom",
+                  "celdas": [
+                    "celestis",
+                    "celestes",
+                    "celeste",
+                    "celestia"
+                  ]
+                },
+                {
+                  "etiqueta": "acc",
+                  "celdas": [
+                    "celeste",
+                    "celestes",
+                    "celeste",
+                    "celestia"
+                  ]
+                },
+                {
+                  "etiqueta": "gen",
+                  "celdas": [
+                    "celestis",
+                    "celestus",
+                    "celestis",
+                    "celestius"
+                  ]
+                },
+                {
+                  "etiqueta": "dat",
+                  "celdas": [
+                    "celesti",
+                    "celestus",
+                    "celesti",
+                    "celestius"
+                  ]
+                },
+                {
+                  "etiqueta": "abl",
+                  "celdas": [
+                    "celesti",
+                    "celestus",
+                    "celesti",
+                    "celestius"
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     },
