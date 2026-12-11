@@ -62,7 +62,7 @@
       "words": [
         {
           "id": "lexeme-celu",
-          "form": "celu",
+          "form": "cèlo",
           "gloss": "cielo",
           "analysis_html": "CAEL-",
           "analysis_text": "CAEL-",
@@ -73,6 +73,52 @@
           ],
           "notes": [
             "Romance: it./esp. cielo."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "declinación",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "nom",
+                  "celdas": [
+                    "hoc cèlo",
+                    "hec cèla"
+                  ]
+                },
+                {
+                  "etiqueta": "acc",
+                  "celdas": [
+                    "hoc cèlo",
+                    "hec cèla"
+                  ]
+                },
+                {
+                  "etiqueta": "gen",
+                  "celdas": [
+                    "hus cèli",
+                    "hor cèlus"
+                  ]
+                },
+                {
+                  "etiqueta": "dat",
+                  "celdas": [
+                    "hui cèlo",
+                    "his cèlus"
+                  ]
+                },
+                {
+                  "etiqueta": "abl",
+                  "celdas": [
+                    "hoc cèlo",
+                    "his cèlus"
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]
