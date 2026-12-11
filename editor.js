@@ -112,7 +112,7 @@
     return h;
   }
 
-  /* En modo edición, lexico/*.json y textos/*.json se leen desde la API (fresco); si falla, cae a la copia publicada. */
+  /* En modo edición, lexico/*.json, textos/*.json y listas/*.json se leen desde la API (fresco); si falla, cae a la copia publicada. */
   /* El contenido de un archivo en un commit concreto (ref = SHA) nunca cambia: se guarda en Cache Storage
      y al navegar se reutiliza sin volver a pedirlo a la API. Solo se conserva la copia del commit actual. */
   var CACHE_NAME = 'hispangu-api-v1';
@@ -137,7 +137,7 @@
   if (editOn()) {
     window.fetch = function (input, init) {
       if (typeof input === 'string') {
-        var m = input.match(/^(?:\.\/)?(lexico|textos)\/([^?#\/]+\.json)/);
+        var m = input.match(/^(?:\.\/)?(lexico|textos|listas)\/([^?#\/]+\.json)/);
         if (m) {
           return currentRef().then(function (ref) { return cachedApiFetch(contentsURL(m[1] + '/' + m[2], ref), ref); })
             .then(function (r) { return r.ok ? r : baseFetch(input, init); }, function () { return baseFetch(input, init); });
@@ -1399,6 +1399,116 @@
     });
   }
 
+  /* ---------- Listas de palabras (listas/index.json) ---------- */
+  function listItemIds(it) { return (it.vocablo_ids || (it.vocablo_id ? [it.vocablo_id] : [])).filter(Boolean); }
+  function setItemIds(it, ids) { delete it.vocablo_id; it.vocablo_ids = ids; }
+  function renumber(l) { l.items.forEach(function (it, i) { it.n = i + 1; }); }
+  function readListas() { return readJSON('listas/index.json', currentRef()); }
+  function listItemDialog(listId, n) {
+    var isNew = n == null;
+    return Promise.all([loadIndex(), readListas()]).then(function (r) {
+      var idx = r[0], data = r[1], l = (data.listas || []).find(function (x) { return x.id === listId; });
+      if (!l) throw Error('Lista no encontrada: ' + listId);
+      var it = isNew ? { concepto: '', en: '' } : l.items.find(function (x) { return x.n === n; });
+      if (!it) throw Error('Concepto no encontrado: ' + n);
+      var byId = {}; idx.words.forEach(function (w) { byId[w.id] = w; });
+      var opt = function (w) { return w.form + '  ·  ' + w.gloss + '  [' + w.id + ']'; };
+      var dl = datalist(idx.words.map(opt));
+      var fC = textInput(it.concepto, { required: true }), fE = textInput(it.en);
+      var rowsBox = el('div', { style: 'display:grid;gap:6px' });
+      function addRow(id) {
+        var inp = textInput(id && byId[id] ? opt(byId[id]) : (id || ''), { list: dl, placeholder: 'Escribe la forma o la glosa y elige de la lista', class: 'ce-mono' });
+        var row = el('div', { style: 'display:flex;gap:6px;align-items:center' }, [inp, el('button', { type: 'button', class: 'ce-btn small', title: 'Quitar', text: '×', onclick: function () { row.remove(); } })]);
+        inp.style.flex = '1'; rowsBox.appendChild(row); return inp;
+      }
+      var ids = listItemIds(it); ids.forEach(addRow); if (!ids.length) addRow('');
+      var nk = function (s) { return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim(); };
+      var auto = idx.words.filter(function (w) { return String(w.gloss || '').split(/[,;]/).some(function (g) { return nk(g) && nk(g) === nk(it.concepto); }); });
+      var body = [
+        el('div', { class: 'ce-row' }, [field('Concepto (español)', fC), field('Inglés', fE)]),
+        el('div', { class: 'ce-field' }, [el('span', { text: 'Traducción: vocablos enlazados' }), rowsBox,
+          el('div', {}, [btn('+ Otro vocablo', function () { addRow('').focus(); })]),
+          el('small', { text: 'Solo vocablos que ya existen en el léxico. Déjalo vacío si aún no hay traducción.' + (auto.length && !ids.length ? ' Ahora se muestra por coincidencia de glosa: ' + auto.map(function (w) { return w.form; }).join(', ') + '. Enlázalo para fijarlo.' : '') })])
+      ];
+      dialog(isNew ? 'Nuevo concepto en «' + l.titulo + '»' : 'Editar concepto ' + n + ' de «' + l.titulo + '»', body, {
+        onDelete: isNew ? null : function () {
+          if (!confirm('¿Quitar «' + it.concepto + '» de la lista?')) return false;
+          return transact(function (ctx) {
+            return ctx.read('listas/index.json').then(function (cur) {
+              var cl = cur.listas.find(function (x) { return x.id === listId; }); if (!cl) fail('La lista ya no existe.');
+              var i = cl.items.findIndex(function (x) { return x.n === n && x.concepto === it.concepto; }); if (i < 0) fail('La lista cambió mientras editabas. Recarga la página.');
+              cl.items.splice(i, 1); renumber(cl);
+              return { files: { 'listas/index.json': cur }, message: 'Listas: quitar ' + it.concepto + ' de ' + cl.titulo, after: reload };
+            });
+          });
+        },
+        onSave: function () {
+          var c = fC.value.trim(); if (!c) fail('Escribe el concepto.');
+          var out = [];
+          rowsBox.querySelectorAll('input').forEach(function (inp) {
+            var v = inp.value.trim(); if (!v) return;
+            var m = v.match(/\[([^\]]+)\]\s*$/), id = m ? m[1] : null;
+            if (!id) { var hits = idx.words.filter(function (w) { return w.form === v || w.id === v; }); if (hits.length === 1) id = hits[0].id; }
+            if (!id || !byId[id]) fail('«' + v + '» no es un vocablo existente. Elígelo de la lista desplegable.');
+            if (out.indexOf(id) < 0) out.push(id);
+          });
+          var en = fE.value.trim();
+          return transact(function (ctx) {
+            return ctx.read('listas/index.json').then(function (cur) {
+              var cl = cur.listas.find(function (x) { return x.id === listId; }); if (!cl) fail('La lista ya no existe.');
+              var x;
+              if (isNew) { x = { n: cl.items.length + 1 }; cl.items.push(x); }
+              else { x = cl.items.find(function (y) { return y.n === n && y.concepto === it.concepto; }); if (!x) fail('La lista cambió mientras editabas. Recarga la página.'); }
+              var before = JSON.stringify(x);
+              x.concepto = c; x.en = en; setItemIds(x, out);
+              if (!isNew && JSON.stringify(x) === before) fail('No hay cambios que guardar.');
+              return { files: { 'listas/index.json': cur }, message: 'Listas: ' + (isNew ? 'añadir ' : 'editar ') + c + ' (' + cl.titulo + ')', after: reload };
+            });
+          });
+        }
+      });
+      fC.focus();
+    });
+  }
+  function listDialog(listId) {
+    var isNew = !listId;
+    return readListas().then(function (data) {
+      var l = isNew ? { titulo: '', descripcion: '' } : (data.listas || []).find(function (x) { return x.id === listId; });
+      if (!l) throw Error('Lista no encontrada: ' + listId);
+      var fT = textInput(l.titulo, { required: true }), fD = textArea(l.descripcion, { rows: 2 });
+      var fBulk = isNew ? textArea('', { rows: 8, placeholder: 'Opcional. Un concepto por línea; inglés tras «=», p. ej.\nperro=dog\ngato=cat' }) : null;
+      var body = [field('Título', fT), field('Descripción', fD)];
+      if (fBulk) body.push(field('Conceptos', fBulk, 'Luego puedes enlazar cada uno con su vocablo.'));
+      dialog(isNew ? 'Nueva lista' : 'Editar lista «' + l.titulo + '»', body, {
+        onDelete: isNew ? null : function () {
+          if (!confirm('¿Eliminar la lista «' + l.titulo + '» con sus ' + l.items.length + ' conceptos?')) return false;
+          return transact(function (ctx) {
+            return ctx.read('listas/index.json').then(function (cur) {
+              var i = cur.listas.findIndex(function (x) { return x.id === listId; }); if (i < 0) fail('La lista ya no existe.');
+              cur.listas.splice(i, 1);
+              return { files: { 'listas/index.json': cur }, message: 'Listas: eliminar lista ' + l.titulo, after: function () { location.hash = ''; reload(); } };
+            });
+          });
+        },
+        onSave: function () {
+          var t = fT.value.trim(); if (!t) fail('Escribe el título.');
+          var d = fD.value.trim();
+          var items = fBulk ? lines(fBulk.value).map(function (s, i) { var p = s.split('='); return { n: i + 1, concepto: p[0].trim(), en: (p.slice(1).join('=') || '').trim(), vocablo_ids: [] }; }).filter(function (x) { return x.concepto; }) : null;
+          var newId;
+          return transact(function (ctx) {
+            return ctx.read('listas/index.json').then(function (cur) {
+              var x;
+              if (isNew) { newId = uniqueId(slug(t), new Set(cur.listas.map(function (y) { return y.id; }))); x = { id: newId, titulo: t, descripcion: d, items: items }; renumber(x); cur.listas.push(x); }
+              else { x = cur.listas.find(function (y) { return y.id === listId; }); if (!x) fail('La lista ya no existe.'); if (x.titulo === t && (x.descripcion || '') === d) fail('No hay cambios que guardar.'); x.titulo = t; x.descripcion = d; }
+              return { files: { 'listas/index.json': cur }, message: 'Listas: ' + (isNew ? 'nueva lista ' : 'editar lista ') + t, after: function () { if (newId) location.hash = newId; reload(); } };
+            });
+          });
+        }
+      });
+      fT.focus();
+    });
+  }
+
   /* ---------- Vocablos de una raíz en tabla (edición en bloque) ----------
      Todas las modificaciones se guardan en UN commit. Solo se escriben los campos que cambiaste,
      así que una edición hecha por otro lado en otro campo del mismo vocablo no se pisa. */
@@ -1744,6 +1854,20 @@
           art.dataset.ce = '1';
           var h = art.querySelector('.text-header'); if (!h) return;
           h.appendChild(el('div', { class: 'ce-card-actions' }, [el('button', { type: 'button', class: 'ce-btn small', text: '✎ Editar texto', onclick: guard(function () { return textDialog(art.id); }) })]));
+        });
+      });
+    } else if (page === 'listas') {
+      var lb = document.getElementById('ls-body'), lt = document.getElementById('ls-tabs');
+      var curList = function () { return lb.dataset.list; };
+      if (lt) lt.parentNode.insertBefore(bar([
+        btn('+ Nuevo concepto', guard(function () { return listItemDialog(curList(), null); }), 'primary'),
+        btn('✎ Editar esta lista', guard(function () { return listDialog(curList()); })),
+        btn('+ Nueva lista', guard(function () { return listDialog(null); }))]), lt);
+      observe(lb, function () {
+        lb.querySelectorAll('tr[data-n]:not([data-ce])').forEach(function (tr) {
+          tr.dataset.ce = '1';
+          var td = tr.children[1]; if (!td) return;
+          td.appendChild(el('button', { type: 'button', class: 'ce-btn small ce-inline', title: 'Editar concepto y enlazar vocablos', text: '✎', onclick: guard(function () { return listItemDialog(curList(), Number(tr.dataset.n)); }) }));
         });
       });
     } else if (page === 'semantica') {

@@ -9,7 +9,7 @@
   <meta name="description" content="Listas temáticas de palabras para traducir al hispangu">
   <link rel="stylesheet" href="styles.css?v=20261031indigena">
   <script src="refresh.js?v=20261103cache"></script>
-  <script src="editor.js?v=20261116flex"></script>
+  <script src="editor.js?v=20261211listas"></script>
 </head>
 <body>
 <header class="page-header">
@@ -56,14 +56,14 @@
     const byId=new Map(idx.words.map(w=>[w.id,w]));
     const byGloss=new Map();
     idx.words.forEach(w=>String(w.gloss||'').split(/[,;]/).forEach(g=>{const k=norm(g);if(!k)return;if(!byGloss.has(k))byGloss.set(k,[]);byGloss.get(k).push(w)}));
-    lists=ls.listas.map(l=>({...l,rows:l.items.map(it=>{let ws=[];if(it.vocablo_id&&byId.has(it.vocablo_id))ws=[byId.get(it.vocablo_id)];else ws=byGloss.get(norm(it.concepto))||[];return{...it,ws}})}));
+    lists=ls.listas.map(l=>({...l,rows:l.items.map(it=>{const ids=(it.vocablo_ids||(it.vocablo_id?[it.vocablo_id]:[])).filter(id=>byId.has(id));const ws=ids.length?ids.map(id=>byId.get(id)):(byGloss.get(norm(it.concepto))||[]);return{...it,ws,auto:!ids.length&&ws.length>0}})}));
     select();
   }).catch(()=>{body.innerHTML='<tr><td colspan="5">No se pudieron cargar las listas.</td></tr>'});
   function select(){
     const h=decodeURIComponent(location.hash.slice(1));
     cur=lists.find(l=>l.id===h)||lists[0];
     tabs.innerHTML=lists.map(l=>{const d=l.rows.filter(r=>r.ws.length).length;return '<a href="#'+esc(l.id)+'" style="'+tabStyle(l===cur)+'">'+esc(l.titulo)+' <span style="opacity:.7">'+d+'/'+l.rows.length+'</span></a>'}).join('');
-    desc.textContent=cur.descripcion||'';
+    desc.textContent=cur.descripcion||'';body.dataset.list=cur.id;
     draw();
   }
   function draw(){
@@ -71,7 +71,7 @@
     const q=norm(search.value),f=filter.value,rows=cur.rows;
     const vis=rows.filter(r=>{if(f==='done'&&!r.ws.length)return false;if(f==='pend'&&r.ws.length)return false;return !q||norm(r.concepto).includes(q)||norm(r.en).includes(q)||String(r.n)===q||r.ws.some(w=>norm(w.form).includes(q))});
     count.textContent=rows.filter(r=>r.ws.length).length+' de '+rows.length+' traducidos';
-    body.innerHTML=vis.map(r=>'<tr><td class="meta-extra">'+r.n+'</td><td>'+esc(r.concepto)+'</td><td class="meta-extra">'+esc(r.en)+'</td><td>'+r.ws.map(w=>'<a href="vocablo.html?id='+encodeURIComponent(w.id)+'"><code>'+esc(w.form)+'</code></a>').join(', ')+'</td><td>'+r.ws.map(w=>'<a href="raiz.html?id='+encodeURIComponent(w.root_id)+'"><code>'+esc(w.root_form)+'</code></a>').join(', ')+'</td></tr>').join('')||'<tr><td colspan="5" class="meta-extra">Sin resultados.</td></tr>';
+    body.innerHTML=vis.map(r=>'<tr data-n="'+r.n+'"><td class="meta-extra">'+r.n+'</td><td>'+esc(r.concepto)+'</td><td class="meta-extra">'+esc(r.en)+'</td><td>'+r.ws.map(w=>'<a href="vocablo.html?id='+encodeURIComponent(w.id)+'"><code>'+esc(w.form)+'</code></a>').join(', ')+(r.auto?' <span class="meta-extra" title="Coincidencia automática por glosa; sin enlace fijo">(auto)</span>':'')+'</td><td>'+r.ws.map(w=>'<a href="raiz.html?id='+encodeURIComponent(w.root_id)+'"><code>'+esc(w.root_form)+'</code></a>').join(', ')+'</td></tr>').join('')||'<tr><td colspan="5" class="meta-extra">Sin resultados.</td></tr>';
   }
   copy.addEventListener('click',()=>{if(!cur)return;const t=cur.rows.filter(r=>!r.ws.length).map(r=>r.concepto+' ('+r.en+')').join('\n');navigator.clipboard.writeText(t).then(()=>{copy.textContent='Copiado';setTimeout(()=>copy.textContent='Copiar pendientes',1500)})});
   window.addEventListener('hashchange',select);

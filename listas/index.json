@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "_nota": "Listas temáticas de palabras para traducir. vocablo_id enlaza con lexico/index.json; null = sin traducir (la página también busca vocablos cuya glosa coincida exactamente con el concepto). Los ids se conservan al renombrar vocablos.",
+  "_nota": "Listas temáticas de palabras para traducir. vocablo_ids enlaza con lexico/index.json (uno o varios vocablos por concepto); vacío = sin traducir (la página también busca vocablos cuya glosa coincida exactamente con el concepto). Editable desde el modo edición de listas.html.",
   "listas": [
     {
       "id": "leipzig-jakarta",
@@ -11,601 +11,757 @@
           "n": 1,
           "concepto": "fuego",
           "en": "fire",
-          "vocablo_id": "lexeme-fogos"
+          "vocablo_ids": [
+            "lexeme-fogos"
+          ]
         },
         {
           "n": 2,
           "concepto": "nariz",
           "en": "nose",
-          "vocablo_id": "lexeme-nar"
+          "vocablo_ids": [
+            "lexeme-nar"
+          ]
         },
         {
           "n": 3,
           "concepto": "ir",
           "en": "to go",
-          "vocablo_id": "lexeme-ire"
+          "vocablo_ids": [
+            "lexeme-ire"
+          ]
         },
         {
           "n": 4,
           "concepto": "agua",
           "en": "water",
-          "vocablo_id": "lexeme-agua"
+          "vocablo_ids": [
+            "lexeme-agua"
+          ]
         },
         {
           "n": 5,
           "concepto": "boca",
           "en": "mouth",
-          "vocablo_id": "lexeme-or"
+          "vocablo_ids": [
+            "lexeme-or"
+          ]
         },
         {
           "n": 6,
           "concepto": "lengua",
           "en": "tongue",
-          "vocablo_id": "lexeme-lingua"
+          "vocablo_ids": [
+            "lexeme-lingua"
+          ]
         },
         {
           "n": 7,
           "concepto": "sangre",
           "en": "blood",
-          "vocablo_id": "lexeme-sanguen"
+          "vocablo_ids": [
+            "lexeme-sanguen"
+          ]
         },
         {
           "n": 8,
           "concepto": "hueso",
           "en": "bone",
-          "vocablo_id": "lexeme-os"
+          "vocablo_ids": [
+            "lexeme-os"
+          ]
         },
         {
           "n": 9,
           "concepto": "tú",
           "en": "you (sg.)",
-          "vocablo_id": "lexeme-tu"
+          "vocablo_ids": [
+            "lexeme-tu"
+          ]
         },
         {
           "n": 10,
           "concepto": "raíz",
           "en": "root",
-          "vocablo_id": "lexeme-raix"
+          "vocablo_ids": [
+            "lexeme-raix"
+          ]
         },
         {
           "n": 11,
           "concepto": "venir",
           "en": "to come",
-          "vocablo_id": "lexeme-venire"
+          "vocablo_ids": [
+            "lexeme-venire"
+          ]
         },
         {
           "n": 12,
           "concepto": "pecho",
           "en": "breast",
-          "vocablo_id": "lexeme-peitu"
+          "vocablo_ids": [
+            "lexeme-peitu"
+          ]
         },
         {
           "n": 13,
           "concepto": "lluvia",
           "en": "rain",
-          "vocablo_id": "lexeme-pluja"
+          "vocablo_ids": [
+            "lexeme-pluja"
+          ]
         },
         {
           "n": 14,
           "concepto": "yo",
           "en": "I",
-          "vocablo_id": "lexeme-eu"
+          "vocablo_ids": [
+            "lexeme-eu"
+          ]
         },
         {
           "n": 15,
           "concepto": "nombre",
           "en": "name",
-          "vocablo_id": "lexeme-nomen"
+          "vocablo_ids": [
+            "lexeme-nomen"
+          ]
         },
         {
           "n": 16,
           "concepto": "piojo",
           "en": "louse",
-          "vocablo_id": "lexeme-pechu"
+          "vocablo_ids": [
+            "lexeme-pechu"
+          ]
         },
         {
           "n": 17,
           "concepto": "ala",
           "en": "wing",
-          "vocablo_id": "lexeme-ala"
+          "vocablo_ids": [
+            "lexeme-ala"
+          ]
         },
         {
           "n": 18,
           "concepto": "carne",
           "en": "flesh, meat",
-          "vocablo_id": "lexeme-carne"
+          "vocablo_ids": [
+            "lexeme-carne"
+          ]
         },
         {
           "n": 19,
           "concepto": "brazo, mano",
           "en": "arm, hand",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 20,
           "concepto": "mosca",
           "en": "fly",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 21,
           "concepto": "noche",
           "en": "night",
-          "vocablo_id": "lexeme-nox"
+          "vocablo_ids": [
+            "lexeme-nox"
+          ]
         },
         {
           "n": 22,
           "concepto": "oreja",
           "en": "ear",
-          "vocablo_id": "lexeme-aur"
+          "vocablo_ids": [
+            "lexeme-aur"
+          ]
         },
         {
           "n": 23,
           "concepto": "cuello",
           "en": "neck",
-          "vocablo_id": "lexeme-collu"
+          "vocablo_ids": [
+            "lexeme-collu"
+          ]
         },
         {
           "n": 24,
           "concepto": "lejos",
           "en": "far",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 25,
           "concepto": "hacer",
           "en": "to do, make",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 26,
           "concepto": "casa",
           "en": "house",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 27,
           "concepto": "piedra",
           "en": "stone, rock",
-          "vocablo_id": "lexeme-perra"
+          "vocablo_ids": [
+            "lexeme-perra"
+          ]
         },
         {
           "n": 28,
           "concepto": "amargo",
           "en": "bitter",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 29,
           "concepto": "decir",
           "en": "to say",
-          "vocablo_id": "lexeme-dizere"
+          "vocablo_ids": [
+            "lexeme-dizere"
+          ]
         },
         {
           "n": 30,
           "concepto": "diente",
           "en": "tooth",
-          "vocablo_id": "lexeme-den"
+          "vocablo_ids": [
+            "lexeme-den"
+          ]
         },
         {
           "n": 31,
           "concepto": "pelo",
           "en": "hair",
-          "vocablo_id": "lexeme-pilu"
+          "vocablo_ids": [
+            "lexeme-pilu"
+          ]
         },
         {
           "n": 32,
           "concepto": "grande",
           "en": "big",
-          "vocablo_id": "lexeme-grandis"
+          "vocablo_ids": [
+            "lexeme-grandis"
+          ]
         },
         {
           "n": 33,
           "concepto": "uno",
           "en": "one",
-          "vocablo_id": "lexeme-unu"
+          "vocablo_ids": [
+            "lexeme-unu"
+          ]
         },
         {
           "n": 34,
           "concepto": "quién",
           "en": "who",
-          "vocablo_id": "lexeme-qui"
+          "vocablo_ids": [
+            "lexeme-qui"
+          ]
         },
         {
           "n": 35,
           "concepto": "él, ella",
           "en": "he, she",
-          "vocablo_id": "lexeme-ill"
+          "vocablo_ids": [
+            "lexeme-ill"
+          ]
         },
         {
           "n": 36,
           "concepto": "golpear",
           "en": "to hit, beat",
-          "vocablo_id": "lexeme-culp"
+          "vocablo_ids": [
+            "lexeme-culp"
+          ]
         },
         {
           "n": 37,
           "concepto": "pierna, pie",
           "en": "leg, foot",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 38,
           "concepto": "cuerno",
           "en": "horn",
-          "vocablo_id": "lexeme-cornu"
+          "vocablo_ids": [
+            "lexeme-cornu"
+          ]
         },
         {
           "n": 39,
           "concepto": "este",
           "en": "this",
-          "vocablo_id": "lexeme-isse"
+          "vocablo_ids": [
+            "lexeme-isse"
+          ]
         },
         {
           "n": 40,
           "concepto": "pez",
           "en": "fish",
-          "vocablo_id": "lexeme-pix"
+          "vocablo_ids": [
+            "lexeme-pix"
+          ]
         },
         {
           "n": 41,
           "concepto": "ayer",
           "en": "yesterday",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 42,
           "concepto": "beber",
           "en": "to drink",
-          "vocablo_id": "lexeme-bibre"
+          "vocablo_ids": [
+            "lexeme-bibre"
+          ]
         },
         {
           "n": 43,
           "concepto": "negro",
           "en": "black",
-          "vocablo_id": "lexeme-nir"
+          "vocablo_ids": [
+            "lexeme-nir"
+          ]
         },
         {
           "n": 44,
           "concepto": "ombligo",
           "en": "navel",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 45,
           "concepto": "estar de pie",
           "en": "to stand",
-          "vocablo_id": "lexeme-stare"
+          "vocablo_ids": [
+            "lexeme-stare"
+          ]
         },
         {
           "n": 46,
           "concepto": "morder",
           "en": "to bite",
-          "vocablo_id": "lexeme-mordere"
+          "vocablo_ids": [
+            "lexeme-mordere"
+          ]
         },
         {
           "n": 47,
           "concepto": "espalda",
           "en": "back",
-          "vocablo_id": "lexeme-spallar"
+          "vocablo_ids": [
+            "lexeme-spallar"
+          ]
         },
         {
           "n": 48,
           "concepto": "viento",
           "en": "wind",
-          "vocablo_id": "lexeme-ventu"
+          "vocablo_ids": [
+            "lexeme-ventu"
+          ]
         },
         {
           "n": 49,
           "concepto": "humo",
           "en": "smoke",
-          "vocablo_id": "lexeme-fumu"
+          "vocablo_ids": [
+            "lexeme-fumu"
+          ]
         },
         {
           "n": 50,
           "concepto": "qué",
           "en": "what",
-          "vocablo_id": "lexeme-qui"
+          "vocablo_ids": [
+            "lexeme-qui"
+          ]
         },
         {
           "n": 51,
           "concepto": "niño",
           "en": "child",
-          "vocablo_id": "lexeme-ninnu"
+          "vocablo_ids": [
+            "lexeme-ninnu"
+          ]
         },
         {
           "n": 52,
           "concepto": "huevo",
           "en": "egg",
-          "vocablo_id": "lexeme-o"
+          "vocablo_ids": [
+            "lexeme-o"
+          ]
         },
         {
           "n": 53,
           "concepto": "dar",
           "en": "to give",
-          "vocablo_id": "lexeme-dare"
+          "vocablo_ids": [
+            "lexeme-dare"
+          ]
         },
         {
           "n": 54,
           "concepto": "nuevo",
           "en": "new",
-          "vocablo_id": "lexeme-novu"
+          "vocablo_ids": [
+            "lexeme-novu"
+          ]
         },
         {
           "n": 55,
           "concepto": "quemar",
           "en": "to burn",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 56,
           "concepto": "no",
           "en": "not",
-          "vocablo_id": "lexeme-non"
+          "vocablo_ids": [
+            "lexeme-non"
+          ]
         },
         {
           "n": 57,
           "concepto": "bueno",
           "en": "good",
-          "vocablo_id": "lexeme-bonu"
+          "vocablo_ids": [
+            "lexeme-bonu"
+          ]
         },
         {
           "n": 58,
           "concepto": "saber",
           "en": "to know",
-          "vocablo_id": "lexeme-noscere"
+          "vocablo_ids": [
+            "lexeme-noscere"
+          ]
         },
         {
           "n": 59,
           "concepto": "rodilla",
           "en": "knee",
-          "vocablo_id": "lexeme-rolla"
+          "vocablo_ids": [
+            "lexeme-rolla"
+          ]
         },
         {
           "n": 60,
           "concepto": "arena",
           "en": "sand",
-          "vocablo_id": "lexeme-arena"
+          "vocablo_ids": [
+            "lexeme-arena"
+          ]
         },
         {
           "n": 61,
           "concepto": "reír",
           "en": "to laugh",
-          "vocablo_id": "lexeme-rire"
+          "vocablo_ids": [
+            "lexeme-rire"
+          ]
         },
         {
           "n": 62,
           "concepto": "oír",
           "en": "to hear",
-          "vocablo_id": "lexeme-aure"
+          "vocablo_ids": [
+            "lexeme-aure"
+          ]
         },
         {
           "n": 63,
           "concepto": "tierra",
           "en": "soil",
-          "vocablo_id": "lexeme-terra"
+          "vocablo_ids": [
+            "lexeme-terra"
+          ]
         },
         {
           "n": 64,
           "concepto": "hoja",
           "en": "leaf",
-          "vocablo_id": "lexeme-foila"
+          "vocablo_ids": [
+            "lexeme-foila"
+          ]
         },
         {
           "n": 65,
           "concepto": "rojo",
           "en": "red",
-          "vocablo_id": "lexeme-ruffu"
+          "vocablo_ids": [
+            "lexeme-ruffu"
+          ]
         },
         {
           "n": 66,
           "concepto": "hígado",
           "en": "liver",
-          "vocablo_id": "lexeme-jegur"
+          "vocablo_ids": [
+            "lexeme-jegur"
+          ]
         },
         {
           "n": 67,
           "concepto": "esconder",
           "en": "to hide",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 68,
           "concepto": "piel",
           "en": "skin, hide",
-          "vocablo_id": "lexeme-pell"
+          "vocablo_ids": [
+            "lexeme-pell"
+          ]
         },
         {
           "n": 69,
           "concepto": "chupar",
           "en": "to suck",
-          "vocablo_id": "lexeme-sorbere"
+          "vocablo_ids": [
+            "lexeme-sorbere"
+          ]
         },
         {
           "n": 70,
           "concepto": "llevar",
           "en": "to carry",
-          "vocablo_id": "lexeme-ferre"
+          "vocablo_ids": [
+            "lexeme-ferre"
+          ]
         },
         {
           "n": 71,
           "concepto": "hormiga",
           "en": "ant",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 72,
           "concepto": "pesado",
           "en": "heavy",
-          "vocablo_id": "lexeme-gravosu"
+          "vocablo_ids": [
+            "lexeme-gravosu"
+          ]
         },
         {
           "n": 73,
           "concepto": "tomar",
           "en": "to take",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 74,
           "concepto": "viejo",
           "en": "old",
-          "vocablo_id": "lexeme-vechu"
+          "vocablo_ids": [
+            "lexeme-vechu"
+          ]
         },
         {
           "n": 75,
           "concepto": "comer",
           "en": "to eat",
-          "vocablo_id": "lexeme-comedre"
+          "vocablo_ids": [
+            "lexeme-comedre"
+          ]
         },
         {
           "n": 76,
           "concepto": "muslo",
           "en": "thigh",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 77,
           "concepto": "grueso",
           "en": "thick",
-          "vocablo_id": "lexeme-grossu"
+          "vocablo_ids": [
+            "lexeme-grossu"
+          ]
         },
         {
           "n": 78,
           "concepto": "largo",
           "en": "long",
-          "vocablo_id": "lexeme-longu"
+          "vocablo_ids": [
+            "lexeme-longu"
+          ]
         },
         {
           "n": 79,
           "concepto": "soplar",
           "en": "to blow",
-          "vocablo_id": "lexeme-infjare"
+          "vocablo_ids": [
+            "lexeme-infjare"
+          ]
         },
         {
           "n": 80,
           "concepto": "madera",
           "en": "wood",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 81,
           "concepto": "correr",
           "en": "to run",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 82,
           "concepto": "caer",
           "en": "to fall",
-          "vocablo_id": "lexeme-caire"
+          "vocablo_ids": [
+            "lexeme-caire"
+          ]
         },
         {
           "n": 83,
           "concepto": "ojo",
           "en": "eye",
-          "vocablo_id": "lexeme-och"
+          "vocablo_ids": [
+            "lexeme-och"
+          ]
         },
         {
           "n": 84,
           "concepto": "ceniza",
           "en": "ash",
-          "vocablo_id": "lexeme-ciner"
+          "vocablo_ids": [
+            "lexeme-ciner"
+          ]
         },
         {
           "n": 85,
           "concepto": "cola",
           "en": "tail",
-          "vocablo_id": "lexeme-coa"
+          "vocablo_ids": [
+            "lexeme-coa"
+          ]
         },
         {
           "n": 86,
           "concepto": "perro",
           "en": "dog",
-          "vocablo_id": "lexeme-can"
+          "vocablo_ids": [
+            "lexeme-can"
+          ]
         },
         {
           "n": 87,
           "concepto": "llorar",
           "en": "to cry, weep",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 88,
           "concepto": "atar",
           "en": "to tie",
-          "vocablo_id": "lexeme-attare"
+          "vocablo_ids": [
+            "lexeme-attare"
+          ]
         },
         {
           "n": 89,
           "concepto": "ver",
           "en": "to see",
-          "vocablo_id": "lexeme-viere"
+          "vocablo_ids": [
+            "lexeme-viere"
+          ]
         },
         {
           "n": 90,
           "concepto": "dulce",
           "en": "sweet",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 91,
           "concepto": "cuerda",
           "en": "rope",
-          "vocablo_id": "lexeme-corda"
+          "vocablo_ids": [
+            "lexeme-corda"
+          ]
         },
         {
           "n": 92,
           "concepto": "sombra",
           "en": "shade, shadow",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 93,
           "concepto": "pájaro",
           "en": "bird",
-          "vocablo_id": "lexeme-passer"
+          "vocablo_ids": [
+            "lexeme-passer"
+          ]
         },
         {
           "n": 94,
           "concepto": "sal",
           "en": "salt",
-          "vocablo_id": "lexeme-sale"
+          "vocablo_ids": [
+            "lexeme-sale"
+          ]
         },
         {
           "n": 95,
           "concepto": "pequeño",
           "en": "small",
-          "vocablo_id": "lexeme-pettinu"
+          "vocablo_ids": [
+            "lexeme-pettinu"
+          ]
         },
         {
           "n": 96,
           "concepto": "ancho",
           "en": "wide",
-          "vocablo_id": "lexeme-ampliu"
+          "vocablo_ids": [
+            "lexeme-ampliu"
+          ]
         },
         {
           "n": 97,
           "concepto": "estrella",
           "en": "star",
-          "vocablo_id": "lexeme-stella"
+          "vocablo_ids": [
+            "lexeme-stella"
+          ]
         },
         {
           "n": 98,
           "concepto": "en",
           "en": "in",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 99,
           "concepto": "duro",
           "en": "hard",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 100,
           "concepto": "moler",
           "en": "to crush, grind",
-          "vocablo_id": null
+          "vocablo_ids": []
         }
       ]
     },
@@ -618,223 +774,265 @@
           "n": 1,
           "concepto": "cabeza",
           "en": "head",
-          "vocablo_id": "lexeme-cabud"
+          "vocablo_ids": [
+            "lexeme-cabud"
+          ]
         },
         {
           "n": 2,
           "concepto": "cara",
           "en": "face",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 3,
           "concepto": "frente",
           "en": "forehead",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 4,
           "concepto": "ojo",
           "en": "eye",
-          "vocablo_id": "lexeme-och"
+          "vocablo_ids": [
+            "lexeme-och"
+          ]
         },
         {
           "n": 5,
           "concepto": "oreja",
           "en": "ear",
-          "vocablo_id": "lexeme-aur"
+          "vocablo_ids": [
+            "lexeme-aur"
+          ]
         },
         {
           "n": 6,
           "concepto": "nariz",
           "en": "nose",
-          "vocablo_id": "lexeme-nar"
+          "vocablo_ids": [
+            "lexeme-nar"
+          ]
         },
         {
           "n": 7,
           "concepto": "boca",
           "en": "mouth",
-          "vocablo_id": "lexeme-or"
+          "vocablo_ids": [
+            "lexeme-or"
+          ]
         },
         {
           "n": 8,
           "concepto": "labio",
           "en": "lip",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 9,
           "concepto": "diente",
           "en": "tooth",
-          "vocablo_id": "lexeme-den"
+          "vocablo_ids": [
+            "lexeme-den"
+          ]
         },
         {
           "n": 10,
           "concepto": "lengua",
           "en": "tongue",
-          "vocablo_id": "lexeme-lingua"
+          "vocablo_ids": [
+            "lexeme-lingua"
+          ]
         },
         {
           "n": 11,
           "concepto": "garganta",
           "en": "throat",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 12,
           "concepto": "cuello",
           "en": "neck",
-          "vocablo_id": "lexeme-collu"
+          "vocablo_ids": [
+            "lexeme-collu"
+          ]
         },
         {
           "n": 13,
           "concepto": "hombro",
           "en": "shoulder",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 14,
           "concepto": "brazo",
           "en": "arm",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 15,
           "concepto": "codo",
           "en": "elbow",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 16,
           "concepto": "mano",
           "en": "hand",
-          "vocablo_id": "lexeme-manu"
+          "vocablo_ids": [
+            "lexeme-manu"
+          ]
         },
         {
           "n": 17,
           "concepto": "dedo",
           "en": "finger",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 18,
           "concepto": "uña",
           "en": "nail",
-          "vocablo_id": "lexeme-ungla"
+          "vocablo_ids": [
+            "lexeme-ungla"
+          ]
         },
         {
           "n": 19,
           "concepto": "pecho",
           "en": "chest",
-          "vocablo_id": "lexeme-peitu"
+          "vocablo_ids": [
+            "lexeme-peitu"
+          ]
         },
         {
           "n": 20,
           "concepto": "corazón",
           "en": "heart",
-          "vocablo_id": "lexeme-cor"
+          "vocablo_ids": [
+            "lexeme-cor"
+          ]
         },
         {
           "n": 21,
           "concepto": "pulmón",
           "en": "lung",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 22,
           "concepto": "vientre",
           "en": "belly",
-          "vocablo_id": "lexeme-venter"
+          "vocablo_ids": [
+            "lexeme-venter"
+          ]
         },
         {
           "n": 23,
           "concepto": "espalda",
           "en": "back",
-          "vocablo_id": "lexeme-spallar"
+          "vocablo_ids": [
+            "lexeme-spallar"
+          ]
         },
         {
           "n": 24,
           "concepto": "pierna",
           "en": "leg",
-          "vocablo_id": "lexeme-gamba"
+          "vocablo_ids": [
+            "lexeme-gamba"
+          ]
         },
         {
           "n": 25,
           "concepto": "rodilla",
           "en": "knee",
-          "vocablo_id": "lexeme-rolla"
+          "vocablo_ids": [
+            "lexeme-rolla"
+          ]
         },
         {
           "n": 26,
           "concepto": "pie",
           "en": "foot",
-          "vocablo_id": "lexeme-peis"
+          "vocablo_ids": [
+            "lexeme-peis"
+          ]
         },
         {
           "n": 27,
           "concepto": "hueso",
           "en": "bone",
-          "vocablo_id": "lexeme-os"
+          "vocablo_ids": [
+            "lexeme-os"
+          ]
         },
         {
           "n": 28,
           "concepto": "sangre",
           "en": "blood",
-          "vocablo_id": "lexeme-sanguen"
+          "vocablo_ids": [
+            "lexeme-sanguen"
+          ]
         },
         {
           "n": 29,
           "concepto": "piel",
           "en": "skin",
-          "vocablo_id": "lexeme-pell"
+          "vocablo_ids": [
+            "lexeme-pell"
+          ]
         },
         {
           "n": 30,
           "concepto": "pelo",
           "en": "hair",
-          "vocablo_id": "lexeme-pilu"
+          "vocablo_ids": [
+            "lexeme-pilu"
+          ]
         },
         {
           "n": 31,
           "concepto": "barba",
           "en": "beard",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 32,
           "concepto": "salud",
           "en": "health",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 33,
           "concepto": "enfermedad",
           "en": "illness",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 34,
           "concepto": "herida",
           "en": "wound",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 35,
           "concepto": "dolor",
           "en": "pain",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 36,
           "concepto": "médico",
           "en": "doctor",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 37,
           "concepto": "medicina",
           "en": "medicine",
-          "vocablo_id": null
+          "vocablo_ids": []
         }
       ]
     },
@@ -847,175 +1045,201 @@
           "n": 1,
           "concepto": "persona",
           "en": "person",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 2,
           "concepto": "hombre",
           "en": "man",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 3,
           "concepto": "mujer",
           "en": "woman",
-          "vocablo_id": "lexeme-mugxer"
+          "vocablo_ids": [
+            "lexeme-mugxer"
+          ]
         },
         {
           "n": 4,
           "concepto": "niño",
           "en": "child",
-          "vocablo_id": "lexeme-ninnu"
+          "vocablo_ids": [
+            "lexeme-ninnu"
+          ]
         },
         {
           "n": 5,
           "concepto": "niña",
           "en": "girl",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 6,
           "concepto": "chico",
           "en": "boy",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 7,
           "concepto": "padre",
           "en": "father",
-          "vocablo_id": "lexeme-pair"
+          "vocablo_ids": [
+            "lexeme-pair"
+          ]
         },
         {
           "n": 8,
           "concepto": "madre",
           "en": "mother",
-          "vocablo_id": "lexeme-mar"
+          "vocablo_ids": [
+            "lexeme-mar"
+          ]
         },
         {
           "n": 9,
           "concepto": "hijo",
           "en": "son",
-          "vocablo_id": "lexeme-fichu"
+          "vocablo_ids": [
+            "lexeme-fichu"
+          ]
         },
         {
           "n": 10,
           "concepto": "hija",
           "en": "daughter",
-          "vocablo_id": "lexeme-ficha"
+          "vocablo_ids": [
+            "lexeme-ficha"
+          ]
         },
         {
           "n": 11,
           "concepto": "hermano",
           "en": "brother",
-          "vocablo_id": "lexeme-frair"
+          "vocablo_ids": [
+            "lexeme-frair"
+          ]
         },
         {
           "n": 12,
           "concepto": "hermana",
           "en": "sister",
-          "vocablo_id": "lexeme-sor"
+          "vocablo_ids": [
+            "lexeme-sor"
+          ]
         },
         {
           "n": 13,
           "concepto": "abuelo",
           "en": "grandfather",
-          "vocablo_id": "lexeme-avu"
+          "vocablo_ids": [
+            "lexeme-avu"
+          ]
         },
         {
           "n": 14,
           "concepto": "abuela",
           "en": "grandmother",
-          "vocablo_id": "lexeme-aiva"
+          "vocablo_ids": [
+            "lexeme-aiva"
+          ]
         },
         {
           "n": 15,
           "concepto": "tío",
           "en": "uncle",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 16,
           "concepto": "tía",
           "en": "aunt",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 17,
           "concepto": "primo",
           "en": "cousin",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 18,
           "concepto": "marido",
           "en": "husband",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 19,
           "concepto": "esposa",
           "en": "wife",
-          "vocablo_id": "lexeme-mairona"
+          "vocablo_ids": [
+            "lexeme-mairona"
+          ]
         },
         {
           "n": 20,
           "concepto": "familia",
           "en": "family",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 21,
           "concepto": "amigo",
           "en": "friend",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 22,
           "concepto": "enemigo",
           "en": "enemy",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 23,
           "concepto": "vecino",
           "en": "neighbour",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 24,
           "concepto": "huésped",
           "en": "guest",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 25,
           "concepto": "joven",
           "en": "young person",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 26,
           "concepto": "viejo",
           "en": "old man",
-          "vocablo_id": "lexeme-vechu"
+          "vocablo_ids": [
+            "lexeme-vechu"
+          ]
         },
         {
           "n": 27,
           "concepto": "nombre",
           "en": "name",
-          "vocablo_id": "lexeme-nomen"
+          "vocablo_ids": [
+            "lexeme-nomen"
+          ]
         },
         {
           "n": 28,
           "concepto": "gente",
           "en": "people",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 29,
           "concepto": "pueblo",
           "en": "people, nation",
-          "vocablo_id": null
+          "vocablo_ids": []
         }
       ]
     },
@@ -1028,253 +1252,277 @@
           "n": 1,
           "concepto": "animal",
           "en": "animal",
-          "vocablo_id": "lexeme-almale"
+          "vocablo_ids": [
+            "lexeme-almale"
+          ]
         },
         {
           "n": 2,
           "concepto": "perro",
           "en": "dog",
-          "vocablo_id": "lexeme-can"
+          "vocablo_ids": [
+            "lexeme-can"
+          ]
         },
         {
           "n": 3,
           "concepto": "gato",
           "en": "cat",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 4,
           "concepto": "caballo",
           "en": "horse",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 5,
           "concepto": "vaca",
           "en": "cow",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 6,
           "concepto": "toro",
           "en": "bull",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 7,
           "concepto": "buey",
           "en": "ox",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 8,
           "concepto": "oveja",
           "en": "sheep",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 9,
           "concepto": "cordero",
           "en": "lamb",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 10,
           "concepto": "cabra",
           "en": "goat",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 11,
           "concepto": "cerdo",
           "en": "pig",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 12,
           "concepto": "gallina",
           "en": "hen",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 13,
           "concepto": "gallo",
           "en": "rooster",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 14,
           "concepto": "pato",
           "en": "duck",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 15,
           "concepto": "burro",
           "en": "donkey",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 16,
           "concepto": "lobo",
           "en": "wolf",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 17,
           "concepto": "zorro",
           "en": "fox",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 18,
           "concepto": "oso",
           "en": "bear",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 19,
           "concepto": "ciervo",
           "en": "deer",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 20,
           "concepto": "jabalí",
           "en": "boar",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 21,
           "concepto": "conejo",
           "en": "rabbit",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 22,
           "concepto": "liebre",
           "en": "hare",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 23,
           "concepto": "ratón",
           "en": "mouse",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 24,
           "concepto": "pájaro",
           "en": "bird",
-          "vocablo_id": "lexeme-passer"
+          "vocablo_ids": [
+            "lexeme-passer"
+          ]
         },
         {
           "n": 25,
           "concepto": "águila",
           "en": "eagle",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 26,
           "concepto": "cuervo",
           "en": "raven",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 27,
           "concepto": "paloma",
           "en": "dove",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 28,
           "concepto": "pez",
           "en": "fish",
-          "vocablo_id": "lexeme-pix"
+          "vocablo_ids": [
+            "lexeme-pix"
+          ]
         },
         {
           "n": 29,
           "concepto": "serpiente",
           "en": "snake",
-          "vocablo_id": "lexeme-serpenz"
+          "vocablo_ids": [
+            "lexeme-serpenz"
+          ]
         },
         {
           "n": 30,
           "concepto": "rana",
           "en": "frog",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 31,
           "concepto": "abeja",
           "en": "bee",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 32,
           "concepto": "mosca",
           "en": "fly",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 33,
           "concepto": "hormiga",
           "en": "ant",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 34,
           "concepto": "araña",
           "en": "spider",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 35,
           "concepto": "gusano",
           "en": "worm",
-          "vocablo_id": "lexeme-lumbrix"
+          "vocablo_ids": [
+            "lexeme-lumbrix"
+          ]
         },
         {
           "n": 36,
           "concepto": "piojo",
           "en": "louse",
-          "vocablo_id": "lexeme-pechu"
+          "vocablo_ids": [
+            "lexeme-pechu"
+          ]
         },
         {
           "n": 37,
           "concepto": "pluma",
           "en": "feather",
-          "vocablo_id": "lexeme-plumba"
+          "vocablo_ids": [
+            "lexeme-plumba"
+          ]
         },
         {
           "n": 38,
           "concepto": "ala",
           "en": "wing",
-          "vocablo_id": "lexeme-ala"
+          "vocablo_ids": [
+            "lexeme-ala"
+          ]
         },
         {
           "n": 39,
           "concepto": "cuerno",
           "en": "horn",
-          "vocablo_id": "lexeme-cornu"
+          "vocablo_ids": [
+            "lexeme-cornu"
+          ]
         },
         {
           "n": 40,
           "concepto": "cola",
           "en": "tail",
-          "vocablo_id": "lexeme-coa"
+          "vocablo_ids": [
+            "lexeme-coa"
+          ]
         },
         {
           "n": 41,
           "concepto": "huevo",
           "en": "egg",
-          "vocablo_id": "lexeme-o"
+          "vocablo_ids": [
+            "lexeme-o"
+          ]
         },
         {
           "n": 42,
           "concepto": "nido",
           "en": "nest",
-          "vocablo_id": null
+          "vocablo_ids": []
         }
       ]
     },
@@ -1287,283 +1535,341 @@
           "n": 1,
           "concepto": "tierra",
           "en": "earth",
-          "vocablo_id": "lexeme-terra"
+          "vocablo_ids": [
+            "lexeme-terra"
+          ]
         },
         {
           "n": 2,
           "concepto": "mundo",
           "en": "world",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 3,
           "concepto": "cielo",
           "en": "sky",
-          "vocablo_id": "lexeme-celu"
+          "vocablo_ids": [
+            "lexeme-celu"
+          ]
         },
         {
           "n": 4,
           "concepto": "sol",
           "en": "sun",
-          "vocablo_id": "lexeme-sol"
+          "vocablo_ids": [
+            "lexeme-sol"
+          ]
         },
         {
           "n": 5,
           "concepto": "luna",
           "en": "moon",
-          "vocablo_id": "lexeme-luna"
+          "vocablo_ids": [
+            "lexeme-luna"
+          ]
         },
         {
           "n": 6,
           "concepto": "estrella",
           "en": "star",
-          "vocablo_id": "lexeme-stella"
+          "vocablo_ids": [
+            "lexeme-stella"
+          ]
         },
         {
           "n": 7,
           "concepto": "nube",
           "en": "cloud",
-          "vocablo_id": "lexeme-nubis"
+          "vocablo_ids": [
+            "lexeme-nubis"
+          ]
         },
         {
           "n": 8,
           "concepto": "lluvia",
           "en": "rain",
-          "vocablo_id": "lexeme-pluja"
+          "vocablo_ids": [
+            "lexeme-pluja"
+          ]
         },
         {
           "n": 9,
           "concepto": "nieve",
           "en": "snow",
-          "vocablo_id": "lexeme-nivis"
+          "vocablo_ids": [
+            "lexeme-nivis"
+          ]
         },
         {
           "n": 10,
           "concepto": "hielo",
           "en": "ice",
-          "vocablo_id": "lexeme-gxelu"
+          "vocablo_ids": [
+            "lexeme-gxelu"
+          ]
         },
         {
           "n": 11,
           "concepto": "viento",
           "en": "wind",
-          "vocablo_id": "lexeme-ventu"
+          "vocablo_ids": [
+            "lexeme-ventu"
+          ]
         },
         {
           "n": 12,
           "concepto": "tormenta",
           "en": "storm",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 13,
           "concepto": "trueno",
           "en": "thunder",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 14,
           "concepto": "rayo",
           "en": "lightning",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 15,
           "concepto": "niebla",
           "en": "fog",
-          "vocablo_id": "lexeme-nebla"
+          "vocablo_ids": [
+            "lexeme-nebla"
+          ]
         },
         {
           "n": 16,
           "concepto": "agua",
           "en": "water",
-          "vocablo_id": "lexeme-agua"
+          "vocablo_ids": [
+            "lexeme-agua"
+          ]
         },
         {
           "n": 17,
           "concepto": "mar",
           "en": "sea",
-          "vocablo_id": "lexeme-mare"
+          "vocablo_ids": [
+            "lexeme-mare"
+          ]
         },
         {
           "n": 18,
           "concepto": "río",
           "en": "river",
-          "vocablo_id": "lexeme-riu"
+          "vocablo_ids": [
+            "lexeme-riu"
+          ]
         },
         {
           "n": 19,
           "concepto": "lago",
           "en": "lake",
-          "vocablo_id": "lexeme-lagu"
+          "vocablo_ids": [
+            "lexeme-lagu"
+          ]
         },
         {
           "n": 20,
           "concepto": "fuente",
           "en": "spring",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 21,
           "concepto": "ola",
           "en": "wave",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 22,
           "concepto": "isla",
           "en": "island",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 23,
           "concepto": "orilla",
           "en": "shore",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 24,
           "concepto": "montaña",
           "en": "mountain",
-          "vocablo_id": "lexeme-mon"
+          "vocablo_ids": [
+            "lexeme-mon"
+          ]
         },
         {
           "n": 25,
           "concepto": "colina",
           "en": "hill",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 26,
           "concepto": "valle",
           "en": "valley",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 27,
           "concepto": "campo",
           "en": "field",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 28,
           "concepto": "bosque",
           "en": "forest",
-          "vocablo_id": "lexeme-bosc"
+          "vocablo_ids": [
+            "lexeme-bosc"
+          ]
         },
         {
           "n": 29,
           "concepto": "árbol",
           "en": "tree",
-          "vocablo_id": "lexeme-arbor"
+          "vocablo_ids": [
+            "lexeme-arbor"
+          ]
         },
         {
           "n": 30,
           "concepto": "rama",
           "en": "branch",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 31,
           "concepto": "hoja",
           "en": "leaf",
-          "vocablo_id": "lexeme-foila"
+          "vocablo_ids": [
+            "lexeme-foila"
+          ]
         },
         {
           "n": 32,
           "concepto": "flor",
           "en": "flower",
-          "vocablo_id": "lexeme-flor"
+          "vocablo_ids": [
+            "lexeme-flor"
+          ]
         },
         {
           "n": 33,
           "concepto": "hierba",
           "en": "grass",
-          "vocablo_id": "lexeme-herba"
+          "vocablo_ids": [
+            "lexeme-herba"
+          ]
         },
         {
           "n": 34,
           "concepto": "raíz",
           "en": "root",
-          "vocablo_id": "lexeme-raix"
+          "vocablo_ids": [
+            "lexeme-raix"
+          ]
         },
         {
           "n": 35,
           "concepto": "semilla",
           "en": "seed",
-          "vocablo_id": "lexeme-semella"
+          "vocablo_ids": [
+            "lexeme-semella"
+          ]
         },
         {
           "n": 36,
           "concepto": "fruto",
           "en": "fruit",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 37,
           "concepto": "piedra",
           "en": "stone",
-          "vocablo_id": "lexeme-perra"
+          "vocablo_ids": [
+            "lexeme-perra"
+          ]
         },
         {
           "n": 38,
           "concepto": "arena",
           "en": "sand",
-          "vocablo_id": "lexeme-arena"
+          "vocablo_ids": [
+            "lexeme-arena"
+          ]
         },
         {
           "n": 39,
           "concepto": "polvo",
           "en": "dust",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 40,
           "concepto": "barro",
           "en": "mud",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 41,
           "concepto": "fuego",
           "en": "fire",
-          "vocablo_id": "lexeme-fogos"
+          "vocablo_ids": [
+            "lexeme-fogos"
+          ]
         },
         {
           "n": 42,
           "concepto": "humo",
           "en": "smoke",
-          "vocablo_id": "lexeme-fumu"
+          "vocablo_ids": [
+            "lexeme-fumu"
+          ]
         },
         {
           "n": 43,
           "concepto": "ceniza",
           "en": "ash",
-          "vocablo_id": "lexeme-ciner"
+          "vocablo_ids": [
+            "lexeme-ciner"
+          ]
         },
         {
           "n": 44,
           "concepto": "luz",
           "en": "light",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 45,
           "concepto": "sombra",
           "en": "shadow",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 46,
           "concepto": "calor",
           "en": "heat",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 47,
           "concepto": "frío",
           "en": "cold",
-          "vocablo_id": "lexeme-friddu"
+          "vocablo_ids": [
+            "lexeme-friddu"
+          ]
         }
       ]
     },
@@ -1576,223 +1882,237 @@
           "n": 1,
           "concepto": "comida",
           "en": "food",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 2,
           "concepto": "pan",
           "en": "bread",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 3,
           "concepto": "harina",
           "en": "flour",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 4,
           "concepto": "trigo",
           "en": "wheat",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 5,
           "concepto": "carne",
           "en": "meat",
-          "vocablo_id": "lexeme-carne"
+          "vocablo_ids": [
+            "lexeme-carne"
+          ]
         },
         {
           "n": 6,
           "concepto": "pescado",
           "en": "fish (food)",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 7,
           "concepto": "huevo",
           "en": "egg",
-          "vocablo_id": "lexeme-o"
+          "vocablo_ids": [
+            "lexeme-o"
+          ]
         },
         {
           "n": 8,
           "concepto": "leche",
           "en": "milk",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 9,
           "concepto": "queso",
           "en": "cheese",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 10,
           "concepto": "mantequilla",
           "en": "butter",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 11,
           "concepto": "aceite",
           "en": "oil",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 12,
           "concepto": "aceituna",
           "en": "olive",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 13,
           "concepto": "sal",
           "en": "salt",
-          "vocablo_id": "lexeme-sale"
+          "vocablo_ids": [
+            "lexeme-sale"
+          ]
         },
         {
           "n": 14,
           "concepto": "miel",
           "en": "honey",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 15,
           "concepto": "azúcar",
           "en": "sugar",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 16,
           "concepto": "fruta",
           "en": "fruit",
-          "vocablo_id": "lexeme-fruchtu"
+          "vocablo_ids": [
+            "lexeme-fruchtu"
+          ]
         },
         {
           "n": 17,
           "concepto": "manzana",
           "en": "apple",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 18,
           "concepto": "uva",
           "en": "grape",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 19,
           "concepto": "higo",
           "en": "fig",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 20,
           "concepto": "ajo",
           "en": "garlic",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 21,
           "concepto": "cebolla",
           "en": "onion",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 22,
           "concepto": "haba",
           "en": "broad bean",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 23,
           "concepto": "sopa",
           "en": "soup",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 24,
           "concepto": "agua",
           "en": "water",
-          "vocablo_id": "lexeme-agua"
+          "vocablo_ids": [
+            "lexeme-agua"
+          ]
         },
         {
           "n": 25,
           "concepto": "vino",
           "en": "wine",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 26,
           "concepto": "cerveza",
           "en": "beer",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 27,
           "concepto": "vinagre",
           "en": "vinegar",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 28,
           "concepto": "comer",
           "en": "to eat",
-          "vocablo_id": "lexeme-comedre"
+          "vocablo_ids": [
+            "lexeme-comedre"
+          ]
         },
         {
           "n": 29,
           "concepto": "beber",
           "en": "to drink",
-          "vocablo_id": "lexeme-bibre"
+          "vocablo_ids": [
+            "lexeme-bibre"
+          ]
         },
         {
           "n": 30,
           "concepto": "cocinar",
           "en": "to cook",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 31,
           "concepto": "hambre",
           "en": "hunger",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 32,
           "concepto": "sed",
           "en": "thirst",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 33,
           "concepto": "mesa",
           "en": "table",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 34,
           "concepto": "plato",
           "en": "plate",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 35,
           "concepto": "vaso",
           "en": "glass",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 36,
           "concepto": "cuchillo",
           "en": "knife",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 37,
           "concepto": "cuchara",
           "en": "spoon",
-          "vocablo_id": null
+          "vocablo_ids": []
         }
       ]
     },
@@ -1805,187 +2125,191 @@
           "n": 1,
           "concepto": "casa",
           "en": "house",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 2,
           "concepto": "hogar",
           "en": "home",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 3,
           "concepto": "puerta",
           "en": "door",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 4,
           "concepto": "ventana",
           "en": "window",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 5,
           "concepto": "pared",
           "en": "wall",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 6,
           "concepto": "techo",
           "en": "roof",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 7,
           "concepto": "suelo",
           "en": "floor",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 8,
           "concepto": "habitación",
           "en": "room",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 9,
           "concepto": "cocina",
           "en": "kitchen",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 10,
           "concepto": "escalera",
           "en": "stairs",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 11,
           "concepto": "cama",
           "en": "bed",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 12,
           "concepto": "silla",
           "en": "chair",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 13,
           "concepto": "mesa",
           "en": "table",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 14,
           "concepto": "fuego",
           "en": "fire",
-          "vocablo_id": "lexeme-fogos"
+          "vocablo_ids": [
+            "lexeme-fogos"
+          ]
         },
         {
           "n": 15,
           "concepto": "horno",
           "en": "oven",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 16,
           "concepto": "llave",
           "en": "key",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 17,
           "concepto": "caja",
           "en": "box",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 18,
           "concepto": "olla",
           "en": "pot",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 19,
           "concepto": "cesta",
           "en": "basket",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 20,
           "concepto": "cuerda",
           "en": "rope",
-          "vocablo_id": "lexeme-corda"
+          "vocablo_ids": [
+            "lexeme-corda"
+          ]
         },
         {
           "n": 21,
           "concepto": "vela",
           "en": "candle",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 22,
           "concepto": "lámpara",
           "en": "lamp",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 23,
           "concepto": "espejo",
           "en": "mirror",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 24,
           "concepto": "ropa",
           "en": "clothes",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 25,
           "concepto": "camisa",
           "en": "shirt",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 26,
           "concepto": "zapato",
           "en": "shoe",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 27,
           "concepto": "sombrero",
           "en": "hat",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 28,
           "concepto": "libro",
           "en": "book",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 29,
           "concepto": "papel",
           "en": "paper",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 30,
           "concepto": "carta",
           "en": "letter",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 31,
           "concepto": "dinero",
           "en": "money",
-          "vocablo_id": null
+          "vocablo_ids": []
         }
       ]
     },
@@ -1998,241 +2322,261 @@
           "n": 1,
           "concepto": "tiempo",
           "en": "time",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 2,
           "concepto": "día",
           "en": "day",
-          "vocablo_id": "lexeme-dia"
+          "vocablo_ids": [
+            "lexeme-dia"
+          ]
         },
         {
           "n": 3,
           "concepto": "noche",
           "en": "night",
-          "vocablo_id": "lexeme-nox"
+          "vocablo_ids": [
+            "lexeme-nox"
+          ]
         },
         {
           "n": 4,
           "concepto": "mañana (parte del día)",
           "en": "morning",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 5,
           "concepto": "tarde",
           "en": "afternoon, evening",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 6,
           "concepto": "hora",
           "en": "hour",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 7,
           "concepto": "semana",
           "en": "week",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 8,
           "concepto": "mes",
           "en": "month",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 9,
           "concepto": "año",
           "en": "year",
-          "vocablo_id": "lexeme-annu"
+          "vocablo_ids": [
+            "lexeme-annu"
+          ]
         },
         {
           "n": 10,
           "concepto": "hoy",
           "en": "today",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 11,
           "concepto": "ayer",
           "en": "yesterday",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 12,
           "concepto": "mañana",
           "en": "tomorrow",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 13,
           "concepto": "ahora",
           "en": "now",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 14,
           "concepto": "siempre",
           "en": "always",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 15,
           "concepto": "nunca",
           "en": "never",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 16,
           "concepto": "antes",
           "en": "before",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 17,
           "concepto": "después",
           "en": "after",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 18,
           "concepto": "lunes",
           "en": "Monday",
-          "vocablo_id": "lexeme-lundis"
+          "vocablo_ids": [
+            "lexeme-lundis"
+          ]
         },
         {
           "n": 19,
           "concepto": "martes",
           "en": "Tuesday",
-          "vocablo_id": "lexeme-martidis"
+          "vocablo_ids": [
+            "lexeme-martidis"
+          ]
         },
         {
           "n": 20,
           "concepto": "miércoles",
           "en": "Wednesday",
-          "vocablo_id": "lexeme-mercridis"
+          "vocablo_ids": [
+            "lexeme-mercridis"
+          ]
         },
         {
           "n": 21,
           "concepto": "jueves",
           "en": "Thursday",
-          "vocablo_id": "lexeme-jovidis"
+          "vocablo_ids": [
+            "lexeme-jovidis"
+          ]
         },
         {
           "n": 22,
           "concepto": "viernes",
           "en": "Friday",
-          "vocablo_id": "lexeme-vendridis"
+          "vocablo_ids": [
+            "lexeme-vendridis"
+          ]
         },
         {
           "n": 23,
           "concepto": "sábado",
           "en": "Saturday",
-          "vocablo_id": "lexeme-sadurnidis"
+          "vocablo_ids": [
+            "lexeme-sadurnidis"
+          ]
         },
         {
           "n": 24,
           "concepto": "domingo",
           "en": "Sunday",
-          "vocablo_id": "lexeme-donnidis"
+          "vocablo_ids": [
+            "lexeme-donnidis"
+          ]
         },
         {
           "n": 25,
           "concepto": "enero",
           "en": "January",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 26,
           "concepto": "febrero",
           "en": "February",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 27,
           "concepto": "marzo",
           "en": "March",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 28,
           "concepto": "abril",
           "en": "April",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 29,
           "concepto": "mayo",
           "en": "May",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 30,
           "concepto": "junio",
           "en": "June",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 31,
           "concepto": "julio",
           "en": "July",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 32,
           "concepto": "agosto",
           "en": "August",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 33,
           "concepto": "septiembre",
           "en": "September",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 34,
           "concepto": "octubre",
           "en": "October",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 35,
           "concepto": "noviembre",
           "en": "November",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 36,
           "concepto": "diciembre",
           "en": "December",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 37,
           "concepto": "primavera",
           "en": "spring",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 38,
           "concepto": "verano",
           "en": "summer",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 39,
           "concepto": "otoño",
           "en": "autumn",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 40,
           "concepto": "invierno",
           "en": "winter",
-          "vocablo_id": null
+          "vocablo_ids": []
         }
       ]
     },
@@ -2245,193 +2589,219 @@
           "n": 1,
           "concepto": "uno",
           "en": "one",
-          "vocablo_id": "lexeme-unu"
+          "vocablo_ids": [
+            "lexeme-unu"
+          ]
         },
         {
           "n": 2,
           "concepto": "dos",
           "en": "two",
-          "vocablo_id": "lexeme-dues"
+          "vocablo_ids": [
+            "lexeme-dues"
+          ]
         },
         {
           "n": 3,
           "concepto": "tres",
           "en": "three",
-          "vocablo_id": "lexeme-tres"
+          "vocablo_ids": [
+            "lexeme-tres"
+          ]
         },
         {
           "n": 4,
           "concepto": "cuatro",
           "en": "four",
-          "vocablo_id": "lexeme-quattur"
+          "vocablo_ids": [
+            "lexeme-quattur"
+          ]
         },
         {
           "n": 5,
           "concepto": "cinco",
           "en": "five",
-          "vocablo_id": "lexeme-cinque"
+          "vocablo_ids": [
+            "lexeme-cinque"
+          ]
         },
         {
           "n": 6,
           "concepto": "seis",
           "en": "six",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 7,
           "concepto": "siete",
           "en": "seven",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 8,
           "concepto": "ocho",
           "en": "eight",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 9,
           "concepto": "nueve",
           "en": "nine",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 10,
           "concepto": "diez",
           "en": "ten",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 11,
           "concepto": "once",
           "en": "eleven",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 12,
           "concepto": "doce",
           "en": "twelve",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 13,
           "concepto": "veinte",
           "en": "twenty",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 14,
           "concepto": "treinta",
           "en": "thirty",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 15,
           "concepto": "cien",
           "en": "hundred",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 16,
           "concepto": "mil",
           "en": "thousand",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 17,
           "concepto": "primero",
           "en": "first",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 18,
           "concepto": "segundo",
           "en": "second",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 19,
           "concepto": "tercero",
           "en": "third",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 20,
           "concepto": "mitad",
           "en": "half",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 21,
           "concepto": "todo",
           "en": "all",
-          "vocablo_id": "lexeme-tottu"
+          "vocablo_ids": [
+            "lexeme-tottu"
+          ]
         },
         {
           "n": 22,
           "concepto": "mucho",
           "en": "many",
-          "vocablo_id": "lexeme-multu"
+          "vocablo_ids": [
+            "lexeme-multu"
+          ]
         },
         {
           "n": 23,
           "concepto": "poco",
           "en": "few",
-          "vocablo_id": "lexeme-paucu"
+          "vocablo_ids": [
+            "lexeme-paucu"
+          ]
         },
         {
           "n": 24,
           "concepto": "color",
           "en": "colour",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 25,
           "concepto": "blanco",
           "en": "white",
-          "vocablo_id": "lexeme-candru"
+          "vocablo_ids": [
+            "lexeme-candru"
+          ]
         },
         {
           "n": 26,
           "concepto": "negro",
           "en": "black",
-          "vocablo_id": "lexeme-nir"
+          "vocablo_ids": [
+            "lexeme-nir"
+          ]
         },
         {
           "n": 27,
           "concepto": "rojo",
           "en": "red",
-          "vocablo_id": "lexeme-ruffu"
+          "vocablo_ids": [
+            "lexeme-ruffu"
+          ]
         },
         {
           "n": 28,
           "concepto": "verde",
           "en": "green",
-          "vocablo_id": "lexeme-virdis"
+          "vocablo_ids": [
+            "lexeme-virdis"
+          ]
         },
         {
           "n": 29,
           "concepto": "amarillo",
           "en": "yellow",
-          "vocablo_id": "lexeme-ambru"
+          "vocablo_ids": [
+            "lexeme-ambru"
+          ]
         },
         {
           "n": 30,
           "concepto": "azul",
           "en": "blue",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 31,
           "concepto": "gris",
           "en": "grey",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 32,
           "concepto": "marrón",
           "en": "brown",
-          "vocablo_id": null
+          "vocablo_ids": []
         }
       ]
     },
@@ -2444,289 +2814,337 @@
           "n": 1,
           "concepto": "ser",
           "en": "to be",
-          "vocablo_id": "lexeme-esdre"
+          "vocablo_ids": [
+            "lexeme-esdre"
+          ]
         },
         {
           "n": 2,
           "concepto": "estar",
           "en": "to be (state)",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 3,
           "concepto": "tener",
           "en": "to have",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 4,
           "concepto": "hacer",
           "en": "to do, make",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 5,
           "concepto": "ir",
           "en": "to go",
-          "vocablo_id": "lexeme-ire"
+          "vocablo_ids": [
+            "lexeme-ire"
+          ]
         },
         {
           "n": 6,
           "concepto": "venir",
           "en": "to come",
-          "vocablo_id": "lexeme-venire"
+          "vocablo_ids": [
+            "lexeme-venire"
+          ]
         },
         {
           "n": 7,
           "concepto": "poder",
           "en": "can",
-          "vocablo_id": "lexeme-posdre"
+          "vocablo_ids": [
+            "lexeme-posdre"
+          ]
         },
         {
           "n": 8,
           "concepto": "querer",
           "en": "to want",
-          "vocablo_id": "lexeme-veldre"
+          "vocablo_ids": [
+            "lexeme-veldre"
+          ]
         },
         {
           "n": 9,
           "concepto": "deber",
           "en": "must",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 10,
           "concepto": "saber",
           "en": "to know",
-          "vocablo_id": "lexeme-noscere"
+          "vocablo_ids": [
+            "lexeme-noscere"
+          ]
         },
         {
           "n": 11,
           "concepto": "ver",
           "en": "to see",
-          "vocablo_id": "lexeme-viere"
+          "vocablo_ids": [
+            "lexeme-viere"
+          ]
         },
         {
           "n": 12,
           "concepto": "oír",
           "en": "to hear",
-          "vocablo_id": "lexeme-aure"
+          "vocablo_ids": [
+            "lexeme-aure"
+          ]
         },
         {
           "n": 13,
           "concepto": "decir",
           "en": "to say",
-          "vocablo_id": "lexeme-dizere"
+          "vocablo_ids": [
+            "lexeme-dizere"
+          ]
         },
         {
           "n": 14,
           "concepto": "hablar",
           "en": "to speak",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 15,
           "concepto": "llamar",
           "en": "to call",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 16,
           "concepto": "preguntar",
           "en": "to ask",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 17,
           "concepto": "responder",
           "en": "to answer",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 18,
           "concepto": "dar",
           "en": "to give",
-          "vocablo_id": "lexeme-dare"
+          "vocablo_ids": [
+            "lexeme-dare"
+          ]
         },
         {
           "n": 19,
           "concepto": "tomar",
           "en": "to take",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 20,
           "concepto": "poner",
           "en": "to put",
-          "vocablo_id": "lexeme-pondre"
+          "vocablo_ids": [
+            "lexeme-pondre"
+          ]
         },
         {
           "n": 21,
           "concepto": "llevar",
           "en": "to carry",
-          "vocablo_id": "lexeme-ferre"
+          "vocablo_ids": [
+            "lexeme-ferre"
+          ]
         },
         {
           "n": 22,
           "concepto": "traer",
           "en": "to bring",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 23,
           "concepto": "comer",
           "en": "to eat",
-          "vocablo_id": "lexeme-comedre"
+          "vocablo_ids": [
+            "lexeme-comedre"
+          ]
         },
         {
           "n": 24,
           "concepto": "beber",
           "en": "to drink",
-          "vocablo_id": "lexeme-bibre"
+          "vocablo_ids": [
+            "lexeme-bibre"
+          ]
         },
         {
           "n": 25,
           "concepto": "dormir",
           "en": "to sleep",
-          "vocablo_id": "lexeme-dormire"
+          "vocablo_ids": [
+            "lexeme-dormire"
+          ]
         },
         {
           "n": 26,
           "concepto": "vivir",
           "en": "to live",
-          "vocablo_id": "lexeme-vivre"
+          "vocablo_ids": [
+            "lexeme-vivre"
+          ]
         },
         {
           "n": 27,
           "concepto": "morir",
           "en": "to die",
-          "vocablo_id": "lexeme-morire"
+          "vocablo_ids": [
+            "lexeme-morire"
+          ]
         },
         {
           "n": 28,
           "concepto": "matar",
           "en": "to kill",
-          "vocablo_id": "lexeme-maitare"
+          "vocablo_ids": [
+            "lexeme-maitare"
+          ]
         },
         {
           "n": 29,
           "concepto": "nacer",
           "en": "to be born",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 30,
           "concepto": "amar",
           "en": "to love",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 31,
           "concepto": "temer",
           "en": "to fear",
-          "vocablo_id": "lexeme-timbre"
+          "vocablo_ids": [
+            "lexeme-timbre"
+          ]
         },
         {
           "n": 32,
           "concepto": "pensar",
           "en": "to think",
-          "vocablo_id": "lexeme-meidare"
+          "vocablo_ids": [
+            "lexeme-meidare"
+          ]
         },
         {
           "n": 33,
           "concepto": "creer",
           "en": "to believe",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 34,
           "concepto": "leer",
           "en": "to read",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 35,
           "concepto": "escribir",
           "en": "to write",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 36,
           "concepto": "trabajar",
           "en": "to work",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 37,
           "concepto": "andar",
           "en": "to walk",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 38,
           "concepto": "correr",
           "en": "to run",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 39,
           "concepto": "sentarse",
           "en": "to sit",
-          "vocablo_id": "lexeme-seire"
+          "vocablo_ids": [
+            "lexeme-seire"
+          ]
         },
         {
           "n": 40,
           "concepto": "caer",
           "en": "to fall",
-          "vocablo_id": "lexeme-caire"
+          "vocablo_ids": [
+            "lexeme-caire"
+          ]
         },
         {
           "n": 41,
           "concepto": "abrir",
           "en": "to open",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 42,
           "concepto": "cerrar",
           "en": "to close",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 43,
           "concepto": "buscar",
           "en": "to look for",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 44,
           "concepto": "encontrar",
           "en": "to find",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 45,
           "concepto": "comprar",
           "en": "to buy",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 46,
           "concepto": "vender",
           "en": "to sell",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 47,
           "concepto": "cantar",
           "en": "to sing",
-          "vocablo_id": "lexeme-cantare"
+          "vocablo_ids": [
+            "lexeme-cantare"
+          ]
         },
         {
           "n": 48,
           "concepto": "jugar",
           "en": "to play",
-          "vocablo_id": "lexeme-lure"
+          "vocablo_ids": [
+            "lexeme-lure"
+          ]
         }
       ]
     },
@@ -2739,247 +3157,281 @@
           "n": 1,
           "concepto": "bueno",
           "en": "good",
-          "vocablo_id": "lexeme-bonu"
+          "vocablo_ids": [
+            "lexeme-bonu"
+          ]
         },
         {
           "n": 2,
           "concepto": "malo",
           "en": "bad",
-          "vocablo_id": "lexeme-malu"
+          "vocablo_ids": [
+            "lexeme-malu"
+          ]
         },
         {
           "n": 3,
           "concepto": "grande",
           "en": "big",
-          "vocablo_id": "lexeme-grandis"
+          "vocablo_ids": [
+            "lexeme-grandis"
+          ]
         },
         {
           "n": 4,
           "concepto": "pequeño",
           "en": "small",
-          "vocablo_id": "lexeme-pettinu"
+          "vocablo_ids": [
+            "lexeme-pettinu"
+          ]
         },
         {
           "n": 5,
           "concepto": "largo",
           "en": "long",
-          "vocablo_id": "lexeme-longu"
+          "vocablo_ids": [
+            "lexeme-longu"
+          ]
         },
         {
           "n": 6,
           "concepto": "corto",
           "en": "short",
-          "vocablo_id": "lexeme-curtu"
+          "vocablo_ids": [
+            "lexeme-curtu"
+          ]
         },
         {
           "n": 7,
           "concepto": "alto",
           "en": "tall, high",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 8,
           "concepto": "bajo",
           "en": "low",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 9,
           "concepto": "ancho",
           "en": "wide",
-          "vocablo_id": "lexeme-ampliu"
+          "vocablo_ids": [
+            "lexeme-ampliu"
+          ]
         },
         {
           "n": 10,
           "concepto": "estrecho",
           "en": "narrow",
-          "vocablo_id": "lexeme-streitu"
+          "vocablo_ids": [
+            "lexeme-streitu"
+          ]
         },
         {
           "n": 11,
           "concepto": "grueso",
           "en": "thick",
-          "vocablo_id": "lexeme-grossu"
+          "vocablo_ids": [
+            "lexeme-grossu"
+          ]
         },
         {
           "n": 12,
           "concepto": "delgado",
           "en": "thin",
-          "vocablo_id": "lexeme-magru"
+          "vocablo_ids": [
+            "lexeme-magru"
+          ]
         },
         {
           "n": 13,
           "concepto": "pesado",
           "en": "heavy",
-          "vocablo_id": "lexeme-gravosu"
+          "vocablo_ids": [
+            "lexeme-gravosu"
+          ]
         },
         {
           "n": 14,
           "concepto": "ligero",
           "en": "light",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 15,
           "concepto": "nuevo",
           "en": "new",
-          "vocablo_id": "lexeme-novu"
+          "vocablo_ids": [
+            "lexeme-novu"
+          ]
         },
         {
           "n": 16,
           "concepto": "viejo",
           "en": "old",
-          "vocablo_id": "lexeme-vechu"
+          "vocablo_ids": [
+            "lexeme-vechu"
+          ]
         },
         {
           "n": 17,
           "concepto": "joven",
           "en": "young",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 18,
           "concepto": "caliente",
           "en": "hot",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 19,
           "concepto": "frío",
           "en": "cold",
-          "vocablo_id": "lexeme-friddu"
+          "vocablo_ids": [
+            "lexeme-friddu"
+          ]
         },
         {
           "n": 20,
           "concepto": "seco",
           "en": "dry",
-          "vocablo_id": "lexeme-siccu"
+          "vocablo_ids": [
+            "lexeme-siccu"
+          ]
         },
         {
           "n": 21,
           "concepto": "mojado",
           "en": "wet",
-          "vocablo_id": "lexeme-undu"
+          "vocablo_ids": [
+            "lexeme-undu"
+          ]
         },
         {
           "n": 22,
           "concepto": "lleno",
           "en": "full",
-          "vocablo_id": "lexeme-plenu"
+          "vocablo_ids": [
+            "lexeme-plenu"
+          ]
         },
         {
           "n": 23,
           "concepto": "vacío",
           "en": "empty",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 24,
           "concepto": "duro",
           "en": "hard",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 25,
           "concepto": "blando",
           "en": "soft",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 26,
           "concepto": "dulce",
           "en": "sweet",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 27,
           "concepto": "amargo",
           "en": "bitter",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 28,
           "concepto": "limpio",
           "en": "clean",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 29,
           "concepto": "sucio",
           "en": "dirty",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 30,
           "concepto": "bello",
           "en": "beautiful",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 31,
           "concepto": "feo",
           "en": "ugly",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 32,
           "concepto": "fuerte",
           "en": "strong",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 33,
           "concepto": "débil",
           "en": "weak",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 34,
           "concepto": "rico",
           "en": "rich",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 35,
           "concepto": "pobre",
           "en": "poor",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 36,
           "concepto": "fácil",
           "en": "easy",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 37,
           "concepto": "difícil",
           "en": "difficult",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 38,
           "concepto": "verdadero",
           "en": "true",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 39,
           "concepto": "falso",
           "en": "false",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 40,
           "concepto": "vivo",
           "en": "alive",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 41,
           "concepto": "muerto",
           "en": "dead",
-          "vocablo_id": null
+          "vocablo_ids": []
         }
       ]
     },
@@ -2992,151 +3444,169 @@
           "n": 1,
           "concepto": "dios",
           "en": "god",
-          "vocablo_id": "lexeme-dios"
+          "vocablo_ids": [
+            "lexeme-dios"
+          ]
         },
         {
           "n": 2,
           "concepto": "diosa",
           "en": "goddess",
-          "vocablo_id": "lexeme-dia-diosa"
+          "vocablo_ids": [
+            "lexeme-dia-diosa"
+          ]
         },
         {
           "n": 3,
           "concepto": "divino",
           "en": "divine",
-          "vocablo_id": "lexeme-divinos"
+          "vocablo_ids": [
+            "lexeme-divinos"
+          ]
         },
         {
           "n": 4,
           "concepto": "cielo",
           "en": "heaven, sky",
-          "vocablo_id": "lexeme-celu"
+          "vocablo_ids": [
+            "lexeme-celu"
+          ]
         },
         {
           "n": 5,
           "concepto": "infierno",
           "en": "hell",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 6,
           "concepto": "alma",
           "en": "soul",
-          "vocablo_id": "lexeme-ajmma"
+          "vocablo_ids": [
+            "lexeme-ajmma"
+          ]
         },
         {
           "n": 7,
           "concepto": "espíritu",
           "en": "spirit",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 8,
           "concepto": "templo",
           "en": "temple",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 9,
           "concepto": "iglesia",
           "en": "church",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 10,
           "concepto": "sacerdote",
           "en": "priest",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 11,
           "concepto": "oración",
           "en": "prayer",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 12,
           "concepto": "rezar",
           "en": "to pray",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 13,
           "concepto": "sagrado",
           "en": "holy",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 14,
           "concepto": "fiesta",
           "en": "feast",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 15,
           "concepto": "sol",
           "en": "sun",
-          "vocablo_id": "lexeme-sol"
+          "vocablo_ids": [
+            "lexeme-sol"
+          ]
         },
         {
           "n": 16,
           "concepto": "luna",
           "en": "moon",
-          "vocablo_id": "lexeme-luna"
+          "vocablo_ids": [
+            "lexeme-luna"
+          ]
         },
         {
           "n": 17,
           "concepto": "estrella",
           "en": "star",
-          "vocablo_id": "lexeme-stella"
+          "vocablo_ids": [
+            "lexeme-stella"
+          ]
         },
         {
           "n": 18,
           "concepto": "planeta",
           "en": "planet",
-          "vocablo_id": "lexeme-planedas"
+          "vocablo_ids": [
+            "lexeme-planedas"
+          ]
         },
         {
           "n": 19,
           "concepto": "Júpiter",
           "en": "Jupiter",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 20,
           "concepto": "Marte",
           "en": "Mars",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 21,
           "concepto": "Mercurio",
           "en": "Mercury",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 22,
           "concepto": "Venus",
           "en": "Venus",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 23,
           "concepto": "Saturno",
           "en": "Saturn",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 24,
           "concepto": "Plutón",
           "en": "Pluto",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 25,
           "concepto": "Neptuno",
           "en": "Neptune",
-          "vocablo_id": null
+          "vocablo_ids": []
         }
       ]
     },
@@ -3149,187 +3619,191 @@
           "n": 1,
           "concepto": "ciudad",
           "en": "city",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 2,
           "concepto": "aldea",
           "en": "village",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 3,
           "concepto": "camino",
           "en": "road",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 4,
           "concepto": "calle",
           "en": "street",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 5,
           "concepto": "mercado",
           "en": "market",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 6,
           "concepto": "rey",
           "en": "king",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 7,
           "concepto": "reina",
           "en": "queen",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 8,
           "concepto": "señor",
           "en": "lord",
-          "vocablo_id": "lexeme-donnos"
+          "vocablo_ids": [
+            "lexeme-donnos"
+          ]
         },
         {
           "n": 9,
           "concepto": "esclavo",
           "en": "slave",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 10,
           "concepto": "ley",
           "en": "law",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 11,
           "concepto": "guerra",
           "en": "war",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 12,
           "concepto": "paz",
           "en": "peace",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 13,
           "concepto": "ejército",
           "en": "army",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 14,
           "concepto": "soldado",
           "en": "soldier",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 15,
           "concepto": "arma",
           "en": "weapon",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 16,
           "concepto": "espada",
           "en": "sword",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 17,
           "concepto": "trabajo",
           "en": "work",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 18,
           "concepto": "campesino",
           "en": "farmer",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 19,
           "concepto": "pastor",
           "en": "shepherd",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 20,
           "concepto": "herrero",
           "en": "smith",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 21,
           "concepto": "maestro",
           "en": "teacher",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 22,
           "concepto": "escuela",
           "en": "school",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 23,
           "concepto": "lengua (idioma)",
           "en": "language",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 24,
           "concepto": "palabra",
           "en": "word",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 25,
           "concepto": "nombre",
           "en": "name",
-          "vocablo_id": "lexeme-nomen"
+          "vocablo_ids": [
+            "lexeme-nomen"
+          ]
         },
         {
           "n": 26,
           "concepto": "verdad",
           "en": "truth",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 27,
           "concepto": "libertad",
           "en": "freedom",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 28,
           "concepto": "amor",
           "en": "love",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 29,
           "concepto": "miedo",
           "en": "fear",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 30,
           "concepto": "vida",
           "en": "life",
-          "vocablo_id": null
+          "vocablo_ids": []
         },
         {
           "n": 31,
           "concepto": "muerte",
           "en": "death",
-          "vocablo_id": null
+          "vocablo_ids": []
         }
       ]
     }
