@@ -3919,7 +3919,7 @@
             "vait",
             "vaimos",
             "vaitz",
-            "vaun"
+            "vaon"
           ]
         },
         {
@@ -3980,7 +3980,7 @@
             "plait",
             "plaimos",
             "plaitz",
-            "plazen"
+            "placen"
           ]
         },
         {
@@ -3990,12 +3990,12 @@
           "vocablo_ids": [],
           "forma": "plure",
           "presente": [
-            "plu",
-            "plus",
+            "",
+            "",
             "plut",
-            "plumos",
-            "plutz",
-            "plun"
+            "",
+            "",
+            ""
           ]
         },
         {
@@ -4011,7 +4011,7 @@
             "cait",
             "caimos",
             "caitz",
-            "caun"
+            "caon"
           ]
         },
         {
@@ -4026,7 +4026,7 @@
             "eit",
             "eimos",
             "eitz",
-            ""
+            "eon"
           ]
         },
         {
@@ -4102,7 +4102,7 @@
             "tait",
             "taimos",
             "taitz",
-            "tazen"
+            "tacen"
           ]
         },
         {
@@ -4117,7 +4117,7 @@
             "luit",
             "luimos",
             "luitz",
-            "luzen"
+            "lucen"
           ]
         },
         {
@@ -4132,7 +4132,7 @@
             "noit",
             "noimos",
             "noitz",
-            "nozen"
+            "nocen"
           ]
         },
         {
@@ -4177,117 +4177,117 @@
             "jait",
             "jaimos",
             "jaitz",
-            "jazen"
+            "jacen"
           ]
         },
         {
           "n": 25,
-          "concepto": "creer (-děre)",
+          "concepto": "creer",
           "en": "to believe",
           "vocablo_ids": [],
           "forma": "creire",
           "presente": [
             "creu",
-            "",
+            "creis",
             "creit",
-            "",
-            "",
-            ""
+            "creimos",
+            "creitz",
+            "creon"
           ]
         },
         {
           "n": 26,
-          "concepto": "raer (-děre)",
+          "concepto": "raer",
           "en": "to scrape",
           "vocablo_ids": [],
           "forma": "raire",
           "presente": [
             "rau",
-            "",
+            "rais",
             "rait",
-            "",
-            "",
-            ""
+            "raimos",
+            "raitz",
+            "raon"
           ]
         },
         {
           "n": 27,
-          "concepto": "roer (-děre)",
+          "concepto": "roer",
           "en": "to gnaw",
           "vocablo_ids": [],
           "forma": "roire",
           "presente": [
             "rou",
-            "",
+            "rois",
             "roit",
-            "",
-            "",
-            ""
+            "roimos",
+            "roitz",
+            "roon"
           ]
         },
         {
           "n": 28,
-          "concepto": "cerrar (-děre)",
+          "concepto": "cerrar",
           "en": "to close",
           "vocablo_ids": [],
           "forma": "claure",
           "presente": [
             "clao",
-            "",
+            "clòis",
             "clòit",
-            "",
-            "",
-            ""
+            "clòimos",
+            "clòitz",
+            "claon"
           ]
         },
         {
           "n": 29,
-          "concepto": "ceder, irse (-děre)",
+          "concepto": "ceder, irse",
           "en": "to yield, to go away",
           "vocablo_ids": [],
           "forma": "ceire",
           "presente": [
             "ceu",
-            "",
+            "ceis",
             "ceit",
-            "",
-            "",
-            ""
+            "ceimos",
+            "ceitz",
+            "ceon"
           ]
         },
         {
           "n": 30,
-          "concepto": "aplaudir (-děre)",
+          "concepto": "aplaudir",
           "en": "to applaud",
           "vocablo_ids": [],
           "forma": "plaure",
           "presente": [
             "plao",
-            "",
+            "plòis",
             "plòit",
-            "",
-            "",
-            ""
+            "plòimos",
+            "plòitz",
+            "plaon"
           ]
         },
         {
           "n": 31,
-          "concepto": "jugar (-děre)",
+          "concepto": "jugar",
           "en": "to play",
           "vocablo_ids": [],
           "forma": "lùre",
           "presente": [
             "luo",
-            "",
+            "luis",
             "luit",
-            "",
-            "",
-            ""
+            "luimos",
+            "luitz",
+            "luon"
           ]
         },
         {
           "n": 32,
-          "concepto": "confiar (-děre)",
+          "concepto": "confiar",
           "en": "to trust",
           "vocablo_ids": [],
           "forma": "fìre",
@@ -4302,244 +4302,244 @@
         },
         {
           "n": 33,
-          "concepto": "ver (-dēre)",
+          "concepto": "ver",
           "en": "to see",
           "vocablo_ids": [
             "lexeme-viere"
           ],
           "presente": [
             "vijo",
-            "",
+            "víes",
             "víed",
-            "",
-            "",
-            ""
+            "viemos",
+            "vietz",
+            "víen"
           ]
         },
         {
           "n": 34,
-          "concepto": "estar sentado (-dēre)",
+          "concepto": "estar sentado",
           "en": "to sit",
           "vocablo_ids": [],
           "forma": "sêre",
           "presente": [
             "sejo",
-            "",
+            "sês",
             "set",
-            "",
-            "",
-            ""
+            "sêmos",
+            "sêtz",
+            "sêen"
           ]
         },
         {
           "n": 35,
-          "concepto": "reír (-dēre)",
+          "concepto": "reír",
           "en": "to laugh",
           "vocablo_ids": [
             "lexeme-rire"
           ],
           "presente": [
             "rijo",
-            "",
+            "ríes",
             "ríed",
-            "",
-            "",
-            ""
+            "riemos",
+            "rietz",
+            "ríen"
           ]
         },
         {
           "n": 36,
-          "concepto": "alegrarse (-dēre)",
+          "concepto": "alegrarse",
           "en": "to rejoice",
           "vocablo_ids": [],
           "forma": "gaure",
           "presente": [
             "gao",
-            "",
+            "gòis",
             "gòit",
-            "",
-            "",
-            ""
+            "gòimos",
+            "gòitz",
+            "gauen"
           ]
         },
         {
           "n": 37,
-          "concepto": "aplicarse, estudiar (-dēre)",
+          "concepto": "aplicarse, estudiar",
           "en": "to strive, to study",
           "vocablo_ids": [],
           "forma": "stùre",
           "presente": [
             "stujo",
-            "",
+            "stúes",
             "stúed",
-            "",
-            "",
-            ""
+            "stuemos",
+            "stuetz",
+            "stúen"
           ]
         },
         {
           "n": 38,
-          "concepto": "morder (-dēre)",
+          "concepto": "morder",
           "en": "to bite",
           "vocablo_ids": [],
           "forma": "mórdere",
           "presente": [
             "mordo",
-            "",
+            "mordes",
             "morded",
-            "",
-            "",
-            ""
+            "mordemos",
+            "mordetz",
+            "morden"
           ]
         },
         {
           "n": 39,
-          "concepto": "colgar (-dēre)",
+          "concepto": "colgar",
           "en": "to hang",
           "vocablo_ids": [],
           "forma": "péndere",
           "presente": [
             "pendo",
-            "",
+            "pendes",
             "pended",
-            "",
-            "",
-            ""
+            "pendemos",
+            "pendetz",
+            "penden"
           ]
         },
         {
           "n": 40,
-          "concepto": "hacer, conducir (-gěre)",
+          "concepto": "hacer, conducir",
           "en": "to do, to drive",
           "vocablo_ids": [],
           "forma": "aire",
           "presente": [
             "ao",
-            "",
+            "ais",
             "ait",
-            "",
-            "",
-            ""
+            "aimos",
+            "aitz",
+            "agon"
           ]
         },
         {
           "n": 41,
-          "concepto": "freír (-gěre)",
+          "concepto": "freír",
           "en": "to fry",
           "vocablo_ids": [],
           "forma": "frìre",
           "presente": [
             "frio",
-            "",
+            "fris",
             "frit",
-            "",
-            "",
-            ""
+            "frimos",
+            "fritz",
+            "frigon"
           ]
         },
         {
           "n": 42,
-          "concepto": "chupar (-gěre)",
+          "concepto": "chupar",
           "en": "to suck",
           "vocablo_ids": [],
           "forma": "súire",
           "presente": [
             "súo",
-            "",
+            "suis",
             "suit",
-            "",
-            "",
-            ""
+            "suimos",
+            "suitz",
+            "sugon"
           ]
         },
         {
           "n": 43,
-          "concepto": "llorar, lamentar (-ngere)",
+          "concepto": "llorar, lamentar",
           "en": "to lament",
           "vocablo_ids": [],
           "forma": "plangre",
           "presente": [
             "planjo",
-            "",
+            "plains",
             "plaint",
-            "",
-            "",
-            ""
+            "plainmos",
+            "plaintz",
+            "plangon"
           ]
         },
         {
           "n": 44,
-          "concepto": "ceñir (-ngere)",
+          "concepto": "ceñir",
           "en": "to gird",
           "vocablo_ids": [],
           "forma": "cingre",
           "presente": [
             "cinjo",
-            "",
+            "cîns",
             "cînt",
-            "",
-            "",
-            ""
+            "cînmos",
+            "cîntz",
+            "cingon"
           ]
         },
         {
           "n": 45,
-          "concepto": "ungir (-ngere)",
+          "concepto": "ungir",
           "en": "to anoint",
           "vocablo_ids": [],
           "forma": "ungre",
           "presente": [
             "unjo",
-            "",
+            "uns",
             "unt",
-            "",
-            "",
-            ""
+            "unmos",
+            "untz",
+            "ungon"
           ]
         },
         {
           "n": 46,
-          "concepto": "surgir, levantarse (-ngere)",
+          "concepto": "surgir, levantarse",
           "en": "to rise",
           "vocablo_ids": [],
           "forma": "surgre",
           "presente": [
             "surjo",
-            "",
+            "surs",
             "surt",
-            "",
-            "",
-            ""
+            "surmos",
+            "surtz",
+            "surgon"
           ]
         },
         {
           "n": 47,
-          "concepto": "sumergir (-ngere)",
+          "concepto": "sumergir",
           "en": "to dip, to sink",
           "vocablo_ids": [],
           "forma": "mergre",
           "presente": [
             "merjo",
-            "",
+            "meirs",
             "meirt",
-            "",
-            "",
-            ""
+            "meirmos",
+            "meirtz",
+            "mergon"
           ]
         },
         {
           "n": 48,
-          "concepto": "tocar (-ngere)",
+          "concepto": "tocar",
           "en": "to touch",
           "vocablo_ids": [],
           "forma": "tangre",
           "presente": [
             "tanjo",
-            "",
+            "tains",
             "taint",
-            "",
-            "",
-            ""
+            "tainmos",
+            "taintz",
+            "tangon"
           ]
         }
       ]
