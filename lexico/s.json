@@ -203,7 +203,7 @@
       "words": [
         {
           "id": "lexeme-saure",
-          "form": "saure",
+          "form": "sabre",
           "gloss": "saber",
           "analysis_html": "<a class=\"morph-link\" href=\"#root-sap\">SAP</a>",
           "analysis_text": "SAP",
@@ -218,6 +218,7 @@
             "acciones"
           ],
           "notes": [
+            "Forma anterior: saure.",
             "< sapere > *sap're, con síncopa y b > u ante consonante (saut). Pret. saupi < sapuī, con metátesis de la u.",
             "Romance: occ. saupre; esp. ant. sope (< sapuī)."
           ],
@@ -318,7 +319,7 @@
             "personas"
           ],
           "notes": [
-            "Derivado de saure (< *sapius).",
+            "Derivado de sabre (< *sapius).",
             "Romance: esp. sabio, port. sábio."
           ]
         },
@@ -344,7 +345,7 @@
             "personas"
           ],
           "notes": [
-            "Derivado de saure (< sapiens, -entis).",
+            "Derivado de sabre (< sapiens, -entis).",
             "Romance: esp. sapiente, it. sapiente."
           ]
         }
@@ -372,7 +373,7 @@
       "words": [
         {
           "id": "lexeme-scriure",
-          "form": "scriure",
+          "form": "scrivre",
           "gloss": "escribir",
           "analysis_html": "<a class=\"morph-link\" href=\"#root-scrib\">SCRIB</a>",
           "analysis_text": "SCRIB",
@@ -387,6 +388,7 @@
             "acciones"
           ],
           "notes": [
+            "Forma anterior: scriure.",
             "< scrībere > *scriv're, v > u ante consonante. Pret. scrixi, sobre dixi.",
             "Romance: cat. escriure; pret. it. scrissi."
           ],
@@ -487,7 +489,7 @@
             "personas"
           ],
           "notes": [
-            "Derivado de scriure (< scrīptor).",
+            "Derivado de scrivre (< scrīptor).",
             "Romance: it. scrittore, esp. escritor."
           ]
         },
@@ -508,7 +510,7 @@
             "conceptos"
           ],
           "notes": [
-            "Derivado de scriure (< scrīptūra).",
+            "Derivado de scrivre (< scrīptūra).",
             "Romance: it. scrittura, esp. escritura."
           ]
         },
@@ -534,7 +536,7 @@
             "conceptos"
           ],
           "notes": [
-            "Derivado de scriure (< scrīptio).",
+            "Derivado de scrivre (< scrīptio).",
             "Romance: esp. inscripción (culto)."
           ]
         }
