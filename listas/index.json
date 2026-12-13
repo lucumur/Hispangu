@@ -3830,7 +3830,7 @@
           "preterito": [
             "fui",
             "fuisti",
-            "fuit",
+            "fuid",
             "fuimos",
             "fuistis",
             "fuiron"
@@ -4991,7 +4991,7 @@
             "ôis",
             "ôit",
             "ôimos",
-            "ôvitz",
+            "ôitz",
             "ôvon"
           ],
           "preterito": [
@@ -5001,7 +5001,8 @@
             "ôímos",
             "ôistis",
             "ôiron"
-          ]
+          ],
+          "participio": "ôido"
         },
         {
           "n": 50,
@@ -5071,7 +5072,7 @@
           "preterito": [
             "ôvi",
             "ôsti",
-            "ôud",
+            "ôd",
             "ômos",
             "ôstis",
             "ôron"

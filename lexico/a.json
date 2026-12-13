@@ -879,7 +879,7 @@
                   "etiqueta": "2",
                   "celdas": [
                     "ôis",
-                    "ôvitz"
+                    "ôitz"
                   ]
                 },
                 {
@@ -918,6 +918,21 @@
                   "celdas": [
                     "ôid",
                     "ôiron"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "ôido"
                   ]
                 }
               ]
