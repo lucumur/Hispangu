@@ -4686,12 +4686,20 @@
           "vocablo_ids": [],
           "forma": "aire",
           "presente": [
-            "ajo",
+            "aĝo",
             "ais",
             "ait",
             "aimos",
             "aitz",
-            "ajon"
+            "aĝon"
+          ],
+          "preterito": [
+            "eĝi",
+            "eĝisti",
+            "eĝid",
+            "eĝimos",
+            "eĝistis",
+            "eĝeron"
           ]
         },
         {
