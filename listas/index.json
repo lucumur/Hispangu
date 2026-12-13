@@ -4645,13 +4645,14 @@
             "gôjon"
           ],
           "preterito": [
-            "gauẑi",
-            "gauẑisti",
-            "gauẑid",
-            "gauẑimos",
-            "gauẑistis",
-            "gauẑiron"
-          ]
+            "gauvi",
+            "gauvisti",
+            "gauvid",
+            "gauvimos",
+            "gauvistis",
+            "gauviron"
+          ],
+          "participio": "gausto"
         },
         {
           "n": 36,
