@@ -62,7 +62,7 @@
       "words": [
         {
           "id": "lexeme-leva",
-          "form": "leva",
+          "form": "lea",
           "gloss": "izquierda",
           "analysis_html": "LAEV-",
           "analysis_text": "LAEV-",
@@ -72,7 +72,8 @@
             "relaciones espaciales"
           ],
           "notes": [
-            "Sin paralelo romance: laevus se perdió (esp. izquierda, it. sinistra). Divergente."
+            "Sin paralelo romance: laevus se perdió (esp. izquierda, it. sinistra). Divergente.",
+            "v intervocálica perdida: laeva > lea."
           ]
         }
       ]
@@ -173,7 +174,7 @@
       "words": [
         {
           "id": "lexeme-collevir",
-          "form": "collevir",
+          "form": "colleir",
           "gloss": "cuñado (esposo de la hermana, hermano de la esposa)",
           "analysis_html": "CON + LEVIR",
           "analysis_text": "CON + LEVIR",
@@ -183,7 +184,8 @@
             "relaciones familiares"
           ],
           "notes": [
-            "Sin paralelo romance: lēvir no tiene continuadores. Divergente."
+            "Sin paralelo romance: lēvir no tiene continuadores. Divergente.",
+            "v intervocálica perdida: lēvir > -leir, con diptongo ei."
           ]
         }
       ]

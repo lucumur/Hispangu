@@ -190,7 +190,7 @@
       "words": [
         {
           "id": "lexeme-riu",
-          "form": "riu",
+          "form": "rio",
           "gloss": "río",
           "analysis_html": "RIV-",
           "analysis_text": "RIV-",
@@ -200,6 +200,7 @@
             "naturaleza"
           ],
           "notes": [
+            "v intervocálica perdida: rīvum > rio (véase fonología, v intervocálica).",
             "Romance: cat. riu, esp. río."
           ]
         }

@@ -347,6 +347,7 @@
             }
           ],
           "notes": [
+            "Cultismo: conserva la v intervocálica.",
             "< dīvus; en latín, título de los emperadores divinizados (Dīvus Iūlius, Dīvus Augustus): de ahí el valor de divinidad semihumana. Declinación como Díos.",
             "Romance: it. il divo, esp. divo (cultismos)."
           ]
@@ -407,6 +408,7 @@
             }
           ],
           "notes": [
+            "Cultismo: conserva la v intervocálica.",
             "< dīva «diosa» (latín poético); declinación como Día y agua.",
             "Romance: it./esp. diva (cultismo; «diosa» en lengua poética, luego «cantante célebre»)."
           ]
@@ -601,11 +603,17 @@
               "label": "DIU"
             }
           ],
-          "tags": [],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Cultismo"
+            }
+          ],
           "semantic_fields": [
             "dioses"
           ],
           "notes": [
+            "Cultismo: conserva la v intervocálica.",
             "< dīvīnus.",
             "Romance: esp. divino, it. divino."
           ]
@@ -687,12 +695,18 @@
               "label": "DIU"
             }
           ],
-          "tags": [],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Cultismo"
+            }
+          ],
           "semantic_fields": [
             "acciones",
             "percepción y mente"
           ],
           "notes": [
+            "Cultismo: conserva la v intervocálica.",
             "< dīvīnāre; divinar' es apócope de divinare.",
             "Romance: esp. adivinar, cat. endevinar, it. indovinare (con prefijo); fr. deviner (sin él)."
           ]
@@ -709,18 +723,24 @@
               "label": "DIU"
             }
           ],
-          "tags": [],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Cultismo"
+            }
+          ],
           "semantic_fields": [
             "personas"
           ],
           "notes": [
+            "Cultismo: conserva la v intervocálica.",
             "< dīvīnātor; -t- > -d-.",
             "Romance: esp. adivinador, it. indovinatore."
           ]
         },
         {
           "id": "lexeme-jovidis",
-          "form": "jòvidis",
+          "form": "jòidis",
           "gloss": "jueves",
           "analysis_html": "<a class=\"morph-link\" href=\"#root-diu\">DIU</a> + <a class=\"morph-link\" href=\"#root-diu\">DIU</a>",
           "analysis_text": "DIU + DIU",
@@ -741,6 +761,7 @@
           "notes": [
             "< Iŏvis diēs; ŏ en sílaba libre > uo > ò.",
             "Romance: fr. jeudi, it. giovedì, esp. jueves.",
+            "v intervocálica perdida: Jovis > jòi-, con diptongo òi (cf. fr. jeudi).",
             "-dis < diēs átono: el hiato ie se contrae en i antes de formar yod, por eso no hay palatalización; se declina como la clase en -is (cf. nebdis). Cf. fr. ant. dis (caso sujeto) / di (caso régimen)."
           ],
           "paradigmas": [
@@ -754,22 +775,22 @@
                 {
                   "etiqueta": "nom",
                   "celdas": [
-                    "jòvidis",
-                    "jòvides"
+                    "jòidis",
+                    "jòides"
                   ]
                 },
                 {
                   "etiqueta": "acc",
                   "celdas": [
-                    "jòvide",
-                    "jòvides"
+                    "jòide",
+                    "jòides"
                   ]
                 },
                 {
                   "etiqueta": "gen-dat",
                   "celdas": [
-                    "jòvidi",
-                    "jòvidus"
+                    "jòidi",
+                    "jòidus"
                   ]
                 }
               ]

@@ -306,7 +306,7 @@
       "words": [
         {
           "id": "lexeme-gravosu",
-          "form": "gravoso",
+          "form": "graoso",
           "gloss": "pesado",
           "analysis_html": "GRAV-",
           "analysis_text": "GRAV-",
@@ -316,6 +316,7 @@
             "dimensiones"
           ],
           "notes": [
+            "v intervocálica perdida: grav- > gra-.",
             "Romance: it./esp. gravoso «oneroso»."
           ]
         }
