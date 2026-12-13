@@ -3854,7 +3854,7 @@
           "preterito": [
             "dixi",
             "dixisti",
-            "dixid",
+            "dixit",
             "diximos",
             "dixistis",
             "dixeron"
@@ -3923,12 +3923,12 @@
             "saipon"
           ],
           "preterito": [
-            "sôsi",
-            "sôsisti",
-            "sôsid",
-            "sôsimos",
-            "sôsistis",
-            "sôseron"
+            "saupi",
+            "saupisti",
+            "saupud",
+            "saupimos",
+            "saupistis",
+            "sauperon"
           ]
         },
         {
@@ -3970,12 +3970,12 @@
             "vaun"
           ],
           "preterito": [
-            "vasi",
-            "vasisti",
-            "vasid",
-            "vasimos",
-            "vasistis",
-            "vaseron"
+            "vòi",
+            "vausti",
+            "vaud",
+            "vaumos",
+            "vaustis",
+            "vauron"
           ]
         },
         {
@@ -3992,14 +3992,6 @@
             "imos",
             "itz",
             "íon"
-          ],
-          "preterito": [
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
           ]
         },
         {
@@ -4063,12 +4055,12 @@
             "placen"
           ],
           "preterito": [
-            "plaisi",
-            "plaisisti",
-            "plaisid",
-            "plaisimos",
-            "plaisistis",
-            "plaiseron"
+            "plaxi",
+            "plaxisti",
+            "plaxid",
+            "plaximos",
+            "plaxistis",
+            "plaxeron"
           ]
         },
         {
@@ -4088,7 +4080,7 @@
           "preterito": [
             "",
             "",
-            "plusid",
+            "pluid",
             "",
             "",
             ""
@@ -4131,14 +4123,6 @@
             "eimos",
             "eitz",
             "escon"
-          ],
-          "preterito": [
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
           ]
         },
         {
@@ -4156,12 +4140,12 @@
             "faigon"
           ],
           "preterito": [
-            "faisi",
-            "faisisti",
-            "faisid",
-            "faisimos",
-            "faisistis",
-            "faiseron"
+            "feci",
+            "fecisti",
+            "fecid",
+            "fecimos",
+            "fecistis",
+            "feceron"
           ]
         },
         {
@@ -4177,14 +4161,6 @@
             "fimos",
             "fitz",
             "fion"
-          ],
-          "preterito": [
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
           ]
         },
         {
@@ -4202,12 +4178,12 @@
             "scrivon"
           ],
           "preterito": [
-            "scriusi",
-            "scriusisti",
-            "scriusid",
-            "scriusimos",
-            "scriusistis",
-            "scriuseron"
+            "scrixi",
+            "scrixisti",
+            "scrixid",
+            "scriximos",
+            "scrixistis",
+            "scrixeron"
           ]
         },
         {
@@ -4226,12 +4202,12 @@
             "vènjon"
           ],
           "preterito": [
-            "vensi",
-            "vensisti",
-            "vensid",
-            "vensimos",
-            "vensistis",
-            "venseron"
+            "veni",
+            "venisti",
+            "venid",
+            "venimos",
+            "venistis",
+            "veniron"
           ]
         },
         {
@@ -4249,12 +4225,12 @@
             "taĉon"
           ],
           "preterito": [
-            "taisi",
-            "taisisti",
-            "taisid",
-            "taisimos",
-            "taisistis",
-            "taiseron"
+            "taĉi",
+            "taĉistis",
+            "taĉid",
+            "taĉimos",
+            "taĉistis",
+            "taĉeron"
           ]
         },
         {
@@ -4295,12 +4271,12 @@
             "noĉon"
           ],
           "preterito": [
-            "noisi",
-            "noisisti",
-            "noisid",
-            "noisimos",
-            "noisistis",
-            "noiseron"
+            "noxi",
+            "noxisti",
+            "noxit",
+            "noximos",
+            "noxistis",
+            "noxeron"
           ]
         },
         {
@@ -4318,12 +4294,12 @@
             "côgon"
           ],
           "preterito": [
-            "coxi",
-            "coxisti",
-            "coxid",
-            "coximos",
-            "coxistis",
-            "coxeron"
+            "coci",
+            "cocisti",
+            "cocid",
+            "cocimos",
+            "cocistis",
+            "coceron"
           ]
         },
         {
@@ -4364,12 +4340,12 @@
             "jaĉon"
           ],
           "preterito": [
-            "jaisi",
-            "jaisisti",
-            "jaisid",
-            "jaisimos",
-            "jaisistis",
-            "jaiseron"
+            "jeci",
+            "jecisti",
+            "jecid",
+            "jecimos",
+            "jecistis",
+            "jeceron"
           ]
         },
         {
@@ -4387,12 +4363,12 @@
             "creon"
           ],
           "preterito": [
-            "creisi",
-            "creisisti",
-            "creisid",
-            "creisimos",
-            "creisistis",
-            "creiseron"
+            "crei",
+            "creisti",
+            "creud",
+            "credimos",
+            "credistis",
+            "crederon"
           ]
         },
         {
@@ -4431,14 +4407,6 @@
             "roimos",
             "roitz",
             "roun"
-          ],
-          "preterito": [
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
           ]
         },
         {
@@ -4456,12 +4424,12 @@
             "clôjon"
           ],
           "preterito": [
-            "clôsi",
-            "clôsisti",
-            "clôsid",
-            "clôsimos",
-            "clôsistis",
-            "clôseron"
+            "clausi",
+            "clausisti",
+            "clausid",
+            "clausimos",
+            "clausistis",
+            "clauseron"
           ]
         },
         {
@@ -4502,12 +4470,12 @@
             "plôjon"
           ],
           "preterito": [
-            "plôsi",
-            "plôsisti",
-            "plôsid",
-            "plôsimos",
-            "plôsistis",
-            "plôseron"
+            "plausi",
+            "plausisti",
+            "plausid",
+            "plausimos",
+            "plausistis",
+            "plauseron"
           ]
         },
         {
@@ -4546,14 +4514,6 @@
             "fiemos",
             "fietz",
             "fien"
-          ],
-          "preterito": [
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
           ]
         },
         {
@@ -4572,12 +4532,12 @@
             "viẑon"
           ],
           "preterito": [
-            "visi",
-            "visisti",
-            "visid",
-            "visimos",
-            "visistis",
-            "viseron"
+            "viẑi",
+            "viẑisti",
+            "viẑid",
+            "viẑimos",
+            "viẑistis",
+            "viẑeron"
           ]
         },
         {
@@ -4595,12 +4555,12 @@
             "sên"
           ],
           "preterito": [
-            "sêsi",
-            "sêsisti",
-            "sêsid",
-            "sêsimos",
-            "sêsistis",
-            "sêseron"
+            "sesi",
+            "sesisti",
+            "sesid",
+            "sesimos",
+            "sesistis",
+            "seseron"
           ]
         },
         {
@@ -4642,12 +4602,12 @@
             "gôjon"
           ],
           "preterito": [
-            "gôsi",
-            "gôsisti",
-            "gôsid",
-            "gôsimos",
-            "gôsistis",
-            "gôseron"
+            "gauẑi",
+            "gauẑisti",
+            "gauẑid",
+            "gauẑimos",
+            "gauẑistis",
+            "gauẑeron"
           ]
         },
         {
@@ -4665,12 +4625,12 @@
             "stujon"
           ],
           "preterito": [
-            "stusi",
-            "stusisti",
-            "stusid",
-            "stusimos",
-            "stusistis",
-            "stuseron"
+            "stui",
+            "stuisti",
+            "stuid",
+            "stuimos",
+            "stuistis",
+            "stueron"
           ]
         },
         {
@@ -4734,12 +4694,12 @@
             "aĝon"
           ],
           "preterito": [
-            "aisi",
-            "aisisti",
-            "aisid",
-            "aisimos",
-            "aisistis",
-            "aiseron"
+            "eĝi",
+            "eĝisti",
+            "eĝid",
+            "eĝimos",
+            "eĝistis",
+            "eĝeron"
           ]
         },
         {
@@ -4803,12 +4763,12 @@
             "planjon"
           ],
           "preterito": [
-            "planxi",
-            "planxisti",
-            "planxid",
-            "planximos",
-            "planxistis",
-            "planxeron"
+            "plansi",
+            "plansisti",
+            "plansid",
+            "plansimos",
+            "plansistis",
+            "planseron"
           ]
         },
         {
@@ -4826,12 +4786,12 @@
             "cinjon"
           ],
           "preterito": [
-            "cinxi",
-            "cinxisti",
-            "cinxid",
-            "cinximos",
-            "cinxistis",
-            "cinxeron"
+            "cinsi",
+            "cinsisti",
+            "cinsid",
+            "cinsimos",
+            "cinsistis",
+            "cinseron"
           ]
         },
         {
@@ -4849,12 +4809,12 @@
             "unjon"
           ],
           "preterito": [
-            "unxi",
-            "unxisti",
-            "unxid",
-            "unximos",
-            "unxistis",
-            "unxeron"
+            "unsi",
+            "unsisti",
+            "unsid",
+            "unsimos",
+            "unsistis",
+            "unseron"
           ]
         },
         {
@@ -4941,12 +4901,12 @@
             "vion"
           ],
           "preterito": [
-            "vixi",
-            "vixisti",
-            "vixid",
-            "viximos",
-            "vixistis",
-            "vixeron"
+            "vivi",
+            "vivisti",
+            "vivid",
+            "vivimos",
+            "vivistis",
+            "viveron"
           ]
         },
         {
@@ -4964,12 +4924,12 @@
             "ôjon"
           ],
           "preterito": [
-            "ôisi",
-            "ôisisti",
-            "ôisid",
-            "ôisimos",
-            "ôisistis",
-            "ôiseron"
+            "auẑi",
+            "auẑisti",
+            "auẑid",
+            "auẑimos",
+            "auẑistis",
+            "auẑeron"
           ]
         },
         {
@@ -4987,12 +4947,12 @@
             "tinjon"
           ],
           "preterito": [
-            "tinxi",
-            "tinxisti",
-            "tinxid",
-            "tinximos",
-            "tinxistis",
-            "tinxeron"
+            "tinsi",
+            "tinsisti",
+            "tinsid",
+            "tinsimos",
+            "tinsistis",
+            "tinseron"
           ]
         },
         {
@@ -5010,12 +4970,12 @@
             "franjon"
           ],
           "preterito": [
-            "fransi",
-            "fransisti",
-            "fransid",
-            "fransimos",
-            "fransistis",
-            "franseron"
+            "fraxi",
+            "fraxisti",
+            "fraxid",
+            "fraximos",
+            "fraxistis",
+            "fraxeron"
           ]
         }
       ]
