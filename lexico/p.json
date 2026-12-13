@@ -386,6 +386,128 @@
       ]
     },
     {
+      "id": "root-pede",
+      "form": "*PED-",
+      "gloss": "peer",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "P",
+      "section": "sec-p",
+      "etymology": "< Lat. pēdere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-pere",
+          "form": "pêre",
+          "gloss": "peer",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-pede\">PED</a>",
+          "analysis_text": "PED",
+          "refs": [
+            {
+              "id": "root-pede",
+              "label": "*PED-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< pēdere, con caída de la d; ê < ē. Pret. pei, part. peido.",
+            "Romance: esp. peer, cat. petar (< pēditum); fr. péter."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "peo",
+                    "peimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "peis",
+                    "peitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "peit",
+                    "peon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "pei",
+                    "peimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "peisti",
+                    "peistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "peid",
+                    "peiron"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "peido"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-pedicul",
       "form": "*PEDICUL-",
       "gloss": "piojo",
@@ -573,6 +695,128 @@
                   "etiqueta": "participio",
                   "celdas": [
                     "penso"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root-pet",
+      "form": "*PET-",
+      "gloss": "pedir",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "P",
+      "section": "sec-p",
+      "etymology": "< Lat. petere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-pedre",
+          "form": "pedre",
+          "gloss": "pedir",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-pet\">PET</a>",
+          "analysis_text": "PET",
+          "refs": [
+            {
+              "id": "root-pet",
+              "label": "*PET-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< petere > *ped're, con -t- > -d- y síncopa. Pret. débil pedui < petiī/petīvī; part. pédido.",
+            "Romance: esp. pedir, port. pedir (< petere)."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "pedo",
+                    "pedimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "pedis",
+                    "peditz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "pedid",
+                    "pedon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "pedui",
+                    "pedumos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "peduisti",
+                    "peduistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "pedud",
+                    "peduron"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "pédido"
                   ]
                 }
               ]

@@ -5153,6 +5153,56 @@
             "mixiron"
           ],
           "participio": "mixto"
+        },
+        {
+          "n": 56,
+          "concepto": "pedir",
+          "en": "to ask for",
+          "vocablo_ids": [
+            "lexeme-pedre"
+          ],
+          "presente": [
+            "pedo",
+            "pedis",
+            "pedid",
+            "pedimos",
+            "peditz",
+            "pedon"
+          ],
+          "preterito": [
+            "pedui",
+            "peduisti",
+            "pedud",
+            "pedumos",
+            "peduistis",
+            "peduron"
+          ],
+          "participio": "pédido"
+        },
+        {
+          "n": 57,
+          "concepto": "peer",
+          "en": "to fart",
+          "vocablo_ids": [
+            "lexeme-pere"
+          ],
+          "presente": [
+            "peo",
+            "peis",
+            "peit",
+            "peimos",
+            "peitz",
+            "peon"
+          ],
+          "preterito": [
+            "pei",
+            "peisti",
+            "peid",
+            "peimos",
+            "peistis",
+            "peiron"
+          ],
+          "participio": "peido"
         }
       ]
     }
