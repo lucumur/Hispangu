@@ -337,6 +337,79 @@
               ]
             }
           ]
+        },
+        {
+          "id": "lexeme-voluntaz",
+          "form": "vòluntaz",
+          "gloss": "voluntad",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-vel\">VEL</a>",
+          "analysis_text": "VEL",
+          "refs": [
+            {
+              "id": "root-vel",
+              "label": "*VEL-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de veldre (< voluntas, -ātis).",
+            "Romance: esp. voluntad, it. volontà."
+          ]
+        },
+        {
+          "id": "lexeme-voluntairos",
+          "form": "voluntairos",
+          "gloss": "voluntario",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-vel\">VEL</a>",
+          "analysis_text": "VEL",
+          "refs": [
+            {
+              "id": "root-vel",
+              "label": "*VEL-"
+            }
+          ],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Cultismo"
+            }
+          ],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de veldre (< voluntarius).",
+            "Romance: esp. voluntario, it. volontario."
+          ]
+        },
+        {
+          "id": "lexeme-voltios",
+          "form": "voltíos",
+          "gloss": "volitivo",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-vel\">VEL</a>",
+          "analysis_text": "VEL",
+          "refs": [
+            {
+              "id": "root-vel",
+              "label": "*VEL-"
+            }
+          ],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Cultismo"
+            }
+          ],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de veldre (< *volitivus).",
+            "Romance: esp. volitivo (culto)."
+          ]
         }
       ]
     },
@@ -453,6 +526,48 @@
                 }
               ]
             }
+          ]
+        },
+        {
+          "id": "lexeme-veinto",
+          "form": "veinto",
+          "gloss": "venida",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-ven\">VEN</a>",
+          "analysis_text": "VEN",
+          "refs": [
+            {
+              "id": "root-ven",
+              "label": "*VEN-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de venire (< *ventum (part. de venīre)).",
+            "Romance: esp. evento (culto)."
+          ]
+        },
+        {
+          "id": "lexeme-veintura",
+          "form": "veintura",
+          "gloss": "ventura",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-ven\">VEN</a>",
+          "analysis_text": "VEN",
+          "refs": [
+            {
+              "id": "root-ven",
+              "label": "*VEN-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de venire (< ventūra).",
+            "Romance: esp. ventura, it. ventura."
           ]
         }
       ]

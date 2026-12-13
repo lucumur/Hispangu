@@ -300,6 +300,53 @@
               ]
             }
           ]
+        },
+        {
+          "id": "lexeme-sabios",
+          "form": "sabios",
+          "gloss": "sabio",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-sap\">SAP</a>",
+          "analysis_text": "SAP",
+          "refs": [
+            {
+              "id": "root-sap",
+              "label": "*SAP-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "personas"
+          ],
+          "notes": [
+            "Derivado de saure (< *sapius).",
+            "Romance: esp. sabio, port. sábio."
+          ]
+        },
+        {
+          "id": "lexeme-saipenz",
+          "form": "saipenz",
+          "gloss": "sapiente",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-sap\">SAP</a>",
+          "analysis_text": "SAP",
+          "refs": [
+            {
+              "id": "root-sap",
+              "label": "*SAP-"
+            }
+          ],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Cultismo"
+            }
+          ],
+          "semantic_fields": [
+            "personas"
+          ],
+          "notes": [
+            "Derivado de saure (< sapiens, -entis).",
+            "Romance: esp. sapiente, it. sapiente."
+          ]
         }
       ]
     },
@@ -421,6 +468,74 @@
                 }
               ]
             }
+          ]
+        },
+        {
+          "id": "lexeme-scrittor",
+          "form": "scrittor",
+          "gloss": "escritor",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-scrib\">SCRIB</a>",
+          "analysis_text": "SCRIB",
+          "refs": [
+            {
+              "id": "root-scrib",
+              "label": "*SCRIB-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "personas"
+          ],
+          "notes": [
+            "Derivado de scriure (< scrīptor).",
+            "Romance: it. scrittore, esp. escritor."
+          ]
+        },
+        {
+          "id": "lexeme-scrittura",
+          "form": "scrittura",
+          "gloss": "escritura",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-scrib\">SCRIB</a>",
+          "analysis_text": "SCRIB",
+          "refs": [
+            {
+              "id": "root-scrib",
+              "label": "*SCRIB-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de scriure (< scrīptūra).",
+            "Romance: it. scrittura, esp. escritura."
+          ]
+        },
+        {
+          "id": "lexeme-scrixion",
+          "form": "scrixion",
+          "gloss": "inscripción, escrito",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-scrib\">SCRIB</a>",
+          "analysis_text": "SCRIB",
+          "refs": [
+            {
+              "id": "root-scrib",
+              "label": "*SCRIB-"
+            }
+          ],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Cultismo"
+            }
+          ],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de scriure (< scrīptio).",
+            "Romance: esp. inscripción (culto)."
           ]
         }
       ]

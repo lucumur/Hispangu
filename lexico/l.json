@@ -271,6 +271,74 @@
               ]
             }
           ]
+        },
+        {
+          "id": "lexeme-leitura",
+          "form": "leitura",
+          "gloss": "lectura",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-leg\">LEG</a>",
+          "analysis_text": "LEG",
+          "refs": [
+            {
+              "id": "root-leg",
+              "label": "*LEG-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de lêre (< *lectūra).",
+            "Romance: port. leitura, esp. lectura."
+          ]
+        },
+        {
+          "id": "lexeme-leition",
+          "form": "leition",
+          "gloss": "lección",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-leg\">LEG</a>",
+          "analysis_text": "LEG",
+          "refs": [
+            {
+              "id": "root-leg",
+              "label": "*LEG-"
+            }
+          ],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Cultismo"
+            }
+          ],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de lêre (< lectio).",
+            "Romance: esp. lección, port. lição."
+          ]
+        },
+        {
+          "id": "lexeme-leitor",
+          "form": "leitor",
+          "gloss": "lector",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-leg\">LEG</a>",
+          "analysis_text": "LEG",
+          "refs": [
+            {
+              "id": "root-leg",
+              "label": "*LEG-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "personas"
+          ],
+          "notes": [
+            "Derivado de lêre (< lector).",
+            "Romance: port. leitor, esp. lector."
+          ]
         }
       ]
     },
@@ -574,6 +642,48 @@
                 }
               ]
             }
+          ]
+        },
+        {
+          "id": "lexeme-luidos",
+          "form": "luidos",
+          "gloss": "lúcido",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-luc\">LUC</a>",
+          "analysis_text": "LUC",
+          "refs": [
+            {
+              "id": "root-luc",
+              "label": "*LUC-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de luire (< lūcidus).",
+            "Romance: esp. lúcido, it. lucido."
+          ]
+        },
+        {
+          "id": "lexeme-lucenz",
+          "form": "lucenz",
+          "gloss": "reluciente",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-luc\">LUC</a>",
+          "analysis_text": "LUC",
+          "refs": [
+            {
+              "id": "root-luc",
+              "label": "*LUC-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de luire (< lūcens, -entis).",
+            "Romance: esp. luciente, it. lucente."
           ]
         }
       ]

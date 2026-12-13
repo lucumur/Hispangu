@@ -231,6 +231,58 @@
               ]
             }
           ]
+        },
+        {
+          "id": "lexeme-dixtion",
+          "form": "dixtion",
+          "gloss": "dicción",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-dic\">DIC</a>",
+          "analysis_text": "DIC",
+          "refs": [
+            {
+              "id": "root-dic",
+              "label": "*DIC-"
+            }
+          ],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Cultismo"
+            }
+          ],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de dire (< dictio).",
+            "Romance: esp. dicción, it. dizione."
+          ]
+        },
+        {
+          "id": "lexeme-dixtionairo",
+          "form": "dixtionairo",
+          "gloss": "diccionario",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-dic\">DIC</a>",
+          "analysis_text": "DIC",
+          "refs": [
+            {
+              "id": "root-dic",
+              "label": "*DIC-"
+            }
+          ],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Cultismo"
+            }
+          ],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de dire (< dictionarium).",
+            "Romance: esp. diccionario, it. dizionario."
+          ]
         }
       ]
     },
@@ -1185,6 +1237,79 @@
                 }
               ]
             }
+          ]
+        },
+        {
+          "id": "lexeme-duitor",
+          "form": "duitor",
+          "gloss": "chofer, conductor",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-duc\">DUC</a>",
+          "analysis_text": "DUC",
+          "refs": [
+            {
+              "id": "root-duc",
+              "label": "*DUC-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "personas"
+          ],
+          "notes": [
+            "Derivado de duire (< ductor).",
+            "Romance: port. condutor, esp. conductor."
+          ]
+        },
+        {
+          "id": "lexeme-conduitzion",
+          "form": "conduitzion",
+          "gloss": "conducción",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-duc\">DUC</a>",
+          "analysis_text": "DUC",
+          "refs": [
+            {
+              "id": "root-duc",
+              "label": "*DUC-"
+            }
+          ],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Cultismo"
+            }
+          ],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de duire (< conductio).",
+            "Romance: esp. conducción, fr. conduction."
+          ]
+        },
+        {
+          "id": "lexeme-duitil",
+          "form": "duitil",
+          "gloss": "ducto",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-duc\">DUC</a>",
+          "analysis_text": "DUC",
+          "refs": [
+            {
+              "id": "root-duc",
+              "label": "*DUC-"
+            }
+          ],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Cultismo"
+            }
+          ],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de duire (< *ductile).",
+            "Romance: esp. dúctil, fr. ductile."
           ]
         }
       ]

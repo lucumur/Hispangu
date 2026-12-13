@@ -1093,6 +1093,53 @@
               ]
             }
           ]
+        },
+        {
+          "id": "lexeme-benplaito",
+          "form": "benplaito",
+          "gloss": "beneplácito",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-plac\">PLAC</a>",
+          "analysis_text": "PLAC",
+          "refs": [
+            {
+              "id": "root-plac",
+              "label": "*PLAC-"
+            }
+          ],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Cultismo"
+            }
+          ],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de plaire (< beneplacitum).",
+            "Romance: esp. beneplácito, it. beneplacito."
+          ]
+        },
+        {
+          "id": "lexeme-placenza",
+          "form": "plaĉenza",
+          "gloss": "placer, agrado",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-plac\">PLAC</a>",
+          "analysis_text": "PLAC",
+          "refs": [
+            {
+              "id": "root-plac",
+              "label": "*PLAC-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de plaire (< placentia).",
+            "Romance: it. piacenza (ant.), esp. placencia (ant.)."
+          ]
         }
       ]
     },

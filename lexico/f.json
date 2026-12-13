@@ -122,6 +122,95 @@
               ]
             }
           ]
+        },
+        {
+          "id": "lexeme-facil",
+          "form": "facil",
+          "gloss": "fácil",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-fac\">FAC</a>",
+          "analysis_text": "FAC",
+          "refs": [
+            {
+              "id": "root-fac",
+              "label": "*FAC-"
+            }
+          ],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Cultismo"
+            }
+          ],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de faire (< facilis).",
+            "Romance: esp. fácil, it. facile."
+          ]
+        },
+        {
+          "id": "lexeme-faitura",
+          "form": "faitura",
+          "gloss": "hechura, factura",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-fac\">FAC</a>",
+          "analysis_text": "FAC",
+          "refs": [
+            {
+              "id": "root-fac",
+              "label": "*FAC-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de faire (< factūra).",
+            "Romance: esp. hechura, port. feitura."
+          ]
+        },
+        {
+          "id": "lexeme-faitor",
+          "form": "faitor",
+          "gloss": "hacedor, factor",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-fac\">FAC</a>",
+          "analysis_text": "FAC",
+          "refs": [
+            {
+              "id": "root-fac",
+              "label": "*FAC-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "personas"
+          ],
+          "notes": [
+            "Derivado de faire (< factor).",
+            "Romance: port. feitor, esp. factor."
+          ]
+        },
+        {
+          "id": "lexeme-faition",
+          "form": "faition",
+          "gloss": "facción",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-fac\">FAC</a>",
+          "analysis_text": "FAC",
+          "refs": [
+            {
+              "id": "root-fac",
+              "label": "*FAC-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de faire (< factio).",
+            "Romance: esp. facción, port. feição."
+          ]
         }
       ]
     },
@@ -306,6 +395,32 @@
                 }
               ]
             }
+          ]
+        },
+        {
+          "id": "lexeme-ladenza",
+          "form": "ladenza",
+          "gloss": "latencia",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-fer\">FER</a>",
+          "analysis_text": "FER",
+          "refs": [
+            {
+              "id": "root-fer",
+              "label": "*FER-"
+            }
+          ],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Cultismo"
+            }
+          ],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de fèrre (< *latentia (sobre lātum)).",
+            "Romance: esp. latencia (culto, de latēre); aquí sobre el participio lado."
           ]
         }
       ]

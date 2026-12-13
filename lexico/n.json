@@ -634,6 +634,27 @@
               ]
             }
           ]
+        },
+        {
+          "id": "lexeme-noidos",
+          "form": "noidos",
+          "gloss": "nocivo",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-noc\">NOC</a>",
+          "analysis_text": "NOC",
+          "refs": [
+            {
+              "id": "root-noc",
+              "label": "*NOC-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de noire (< *nocidus (por nocīvus)).",
+            "Romance: esp. nocivo (culto)."
+          ]
         }
       ]
     },

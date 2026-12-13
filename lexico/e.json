@@ -91,6 +91,32 @@
               ]
             }
           ]
+        },
+        {
+          "id": "lexeme-estibel",
+          "form": "estibel",
+          "gloss": "comestible",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-ed\">ED</a>",
+          "analysis_text": "ED",
+          "refs": [
+            {
+              "id": "root-ed",
+              "label": "*ED-"
+            }
+          ],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Cultismo"
+            }
+          ],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de eire (< *estibilis (sobre ēstus)).",
+            "Romance: esp. comestible (culto)."
+          ]
         }
       ]
     },
@@ -378,6 +404,58 @@
                 }
               ]
             }
+          ]
+        },
+        {
+          "id": "lexeme-essenza",
+          "form": "essenza",
+          "gloss": "esencia",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-es\">ES</a>",
+          "analysis_text": "ES",
+          "refs": [
+            {
+              "id": "root-es",
+              "label": "*ES-"
+            }
+          ],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Cultismo"
+            }
+          ],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de esdre (< essentia).",
+            "Romance: esp. esencia, it. essenza."
+          ]
+        },
+        {
+          "id": "lexeme-enz",
+          "form": "enz",
+          "gloss": "ente",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-es\">ES</a>",
+          "analysis_text": "ES",
+          "refs": [
+            {
+              "id": "root-es",
+              "label": "*ES-"
+            }
+          ],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Cultismo"
+            }
+          ],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de esdre (< ens, entis).",
+            "Romance: esp. ente, it. ente."
           ]
         }
       ]

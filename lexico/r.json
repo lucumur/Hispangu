@@ -328,6 +328,74 @@
               ]
             }
           ]
+        },
+        {
+          "id": "lexeme-reitor",
+          "form": "reitor",
+          "gloss": "rector",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-reg\">REG</a>",
+          "analysis_text": "REG",
+          "refs": [
+            {
+              "id": "root-reg",
+              "label": "*REG-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "personas"
+          ],
+          "notes": [
+            "Derivado de reire (< rector).",
+            "Romance: port. reitor, esp. rector."
+          ]
+        },
+        {
+          "id": "lexeme-reimento",
+          "form": "reimento",
+          "gloss": "regimiento",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-reg\">REG</a>",
+          "analysis_text": "REG",
+          "refs": [
+            {
+              "id": "root-reg",
+              "label": "*REG-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de reire (< regimentum).",
+            "Romance: esp. regimiento, it. reggimento."
+          ]
+        },
+        {
+          "id": "lexeme-reimen",
+          "form": "reimen",
+          "gloss": "régimen",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-reg\">REG</a>",
+          "analysis_text": "REG",
+          "refs": [
+            {
+              "id": "root-reg",
+              "label": "*REG-"
+            }
+          ],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Cultismo"
+            }
+          ],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de reire (< regimen).",
+            "Romance: esp. régimen (culto)."
+          ]
         }
       ]
     },

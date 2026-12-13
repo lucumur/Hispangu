@@ -117,6 +117,48 @@
               ]
             }
           ]
+        },
+        {
+          "id": "lexeme-cajenza",
+          "form": "cajenza",
+          "gloss": "cadencia",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-cad\">CAD</a>",
+          "analysis_text": "CAD",
+          "refs": [
+            {
+              "id": "root-cad",
+              "label": "*CAD-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de caire (< *cadentia).",
+            "Romance: esp. cadencia, it. cadenza."
+          ]
+        },
+        {
+          "id": "lexeme-cauco",
+          "form": "cauco",
+          "gloss": "caduco",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-cad\">CAD</a>",
+          "analysis_text": "CAD",
+          "refs": [
+            {
+              "id": "root-cad",
+              "label": "*CAD-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de caire (< cadūcus).",
+            "Romance: esp. caduco (culto); fr. ant. chaü."
+          ]
         }
       ]
     },
@@ -1176,6 +1218,48 @@
               ]
             }
           ]
+        },
+        {
+          "id": "lexeme-coina",
+          "form": "coina",
+          "gloss": "cocina",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-coc\">COC</a>",
+          "analysis_text": "COC",
+          "refs": [
+            {
+              "id": "root-coc",
+              "label": "*COC-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "materiales"
+          ],
+          "notes": [
+            "Derivado de coire (< cocīna).",
+            "Romance: esp. cocina, port. cozinha."
+          ]
+        },
+        {
+          "id": "lexeme-coitura",
+          "form": "coitura",
+          "gloss": "guiso",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-coc\">COC</a>",
+          "analysis_text": "COC",
+          "refs": [
+            {
+              "id": "root-coc",
+              "label": "*COC-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "materiales"
+          ],
+          "notes": [
+            "Derivado de coire (< coctūra).",
+            "Romance: esp. cochura, it. cottura."
+          ]
         }
       ]
     },
@@ -1634,6 +1718,74 @@
                 }
               ]
             }
+          ]
+        },
+        {
+          "id": "lexeme-creito",
+          "form": "creito",
+          "gloss": "crédito",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-cred\">CRED</a>",
+          "analysis_text": "CRED",
+          "refs": [
+            {
+              "id": "root-cred",
+              "label": "*CRED-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de crêre (< crēditum).",
+            "Romance: esp. crédito, it. credito."
+          ]
+        },
+        {
+          "id": "lexeme-creitare",
+          "form": "creitare",
+          "gloss": "acreditar",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-cred\">CRED</a>",
+          "analysis_text": "CRED",
+          "refs": [
+            {
+              "id": "root-cred",
+              "label": "*CRED-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "Derivado de crêre (< *crēditāre).",
+            "Romance: esp. acreditar, it. accreditare."
+          ]
+        },
+        {
+          "id": "lexeme-increibel",
+          "form": "increibel",
+          "gloss": "increíble",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-cred\">CRED</a>",
+          "analysis_text": "CRED",
+          "refs": [
+            {
+              "id": "root-cred",
+              "label": "*CRED-"
+            }
+          ],
+          "tags": [
+            {
+              "class": "generic",
+              "label": "Cultismo"
+            }
+          ],
+          "semantic_fields": [
+            "conceptos"
+          ],
+          "notes": [
+            "Derivado de crêre (< *incredibilis).",
+            "Romance: esp. increíble, fr. incroyable."
           ]
         }
       ]
