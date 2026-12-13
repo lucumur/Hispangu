@@ -4570,13 +4570,14 @@
             "viẑon"
           ],
           "preterito": [
-            "viẑi",
-            "viẑisti",
-            "viẑid",
-            "viẑimos",
-            "viẑistis",
-            "viẑiron"
-          ]
+            "visi",
+            "visisti",
+            "visid",
+            "visimos",
+            "visistis",
+            "viseron"
+          ],
+          "participio": "visso"
         },
         {
           "n": 33,
