@@ -4524,12 +4524,20 @@
             "lexeme-viere"
           ],
           "presente": [
-            "vijo",
+            "viẑo",
             "víes",
             "víed",
             "viemos",
             "vietz",
-            "vijon"
+            "viẑon"
+          ],
+          "preterito": [
+            "viẑi",
+            "viẑisti",
+            "viẑid",
+            "viẑimos",
+            "viẑistis",
+            "viẑeron"
           ]
         },
         {
