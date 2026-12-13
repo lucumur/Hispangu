@@ -3810,7 +3810,7 @@
     {
       "id": "monosilabos",
       "titulo": "Verbos monosílabos",
-      "descripcion": "Verbos cuya 3.ª sg. del presente es monosílaba y conserva la -t (est, dit, fèrt…). Presente en sus 6 personas (1.ª–3.ª sg., 1.ª–3.ª pl.), propuesto según la fonología del proyecto; las formas sin vocablo en el léxico son propuestas. ert y fuit son formas de esdre; edre (est) coexiste con comestre (comest).",
+      "descripcion": "Verbos cuya 3.ª sg. del presente es monosílaba y conserva la -t (est, dit, fèrt…). Presente en sus 6 personas (1.ª–3.ª sg., 1.ª–3.ª pl.), propuesto según la fonología del proyecto; las formas sin vocablo en el léxico son propuestas. ert y fuit son formas de esdre; eire (eit) coexiste con comestre (comest).",
       "items": [
         {
           "n": 1,
@@ -3940,22 +3940,6 @@
         },
         {
           "n": 9,
-          "concepto": "ver",
-          "en": "to see",
-          "vocablo_ids": [
-            "lexeme-viere"
-          ],
-          "presente": [
-            "viĝo",
-            "vies",
-            "viet",
-            "viemos",
-            "vietz",
-            "vien"
-          ]
-        },
-        {
-          "n": 10,
           "concepto": "leer",
           "en": "to read",
           "vocablo_ids": [],
@@ -3970,7 +3954,7 @@
           ]
         },
         {
-          "n": 11,
+          "n": 10,
           "concepto": "regir",
           "en": "to rule",
           "vocablo_ids": [],
@@ -3985,7 +3969,7 @@
           ]
         },
         {
-          "n": 12,
+          "n": 11,
           "concepto": "gustar, agradar",
           "en": "to please",
           "vocablo_ids": [],
@@ -4000,7 +3984,7 @@
           ]
         },
         {
-          "n": 13,
+          "n": 12,
           "concepto": "llover",
           "en": "to rain",
           "vocablo_ids": [],
@@ -4015,7 +3999,7 @@
           ]
         },
         {
-          "n": 14,
+          "n": 13,
           "concepto": "caer",
           "en": "to fall",
           "vocablo_ids": [
@@ -4031,22 +4015,22 @@
           ]
         },
         {
-          "n": 15,
-          "concepto": "comer (antiguo)",
+          "n": 14,
+          "concepto": "comer",
           "en": "to eat",
           "vocablo_ids": [],
-          "forma": "edre",
+          "forma": "eire",
           "presente": [
-            "ejo",
-            "es",
-            "est",
-            "emos",
-            "estz",
-            "ejun"
+            "eu",
+            "eis",
+            "eit",
+            "eimos",
+            "eitz",
+            ""
           ]
         },
         {
-          "n": 16,
+          "n": 15,
           "concepto": "hacer",
           "en": "to do, to make",
           "vocablo_ids": [],
@@ -4061,7 +4045,7 @@
           ]
         },
         {
-          "n": 17,
+          "n": 16,
           "concepto": "hacerse, volverse",
           "en": "to become",
           "vocablo_ids": [],
@@ -4076,23 +4060,7 @@
           ]
         },
         {
-          "n": 18,
-          "concepto": "reír",
-          "en": "to laugh",
-          "vocablo_ids": [
-            "lexeme-rire"
-          ],
-          "presente": [
-            "rijo",
-            "ris",
-            "rit",
-            "rimos",
-            "ritz",
-            "rijun"
-          ]
-        },
-        {
-          "n": 19,
+          "n": 17,
           "concepto": "escribir",
           "en": "to write",
           "vocablo_ids": [],
@@ -4107,7 +4075,7 @@
           ]
         },
         {
-          "n": 20,
+          "n": 18,
           "concepto": "venir",
           "en": "to come",
           "vocablo_ids": [
@@ -4123,7 +4091,7 @@
           ]
         },
         {
-          "n": 21,
+          "n": 19,
           "concepto": "callar",
           "en": "to be silent",
           "vocablo_ids": [],
@@ -4138,7 +4106,7 @@
           ]
         },
         {
-          "n": 22,
+          "n": 20,
           "concepto": "lucir, brillar",
           "en": "to shine",
           "vocablo_ids": [],
@@ -4153,7 +4121,7 @@
           ]
         },
         {
-          "n": 23,
+          "n": 21,
           "concepto": "dañar, perjudicar",
           "en": "to harm",
           "vocablo_ids": [],
@@ -4168,7 +4136,7 @@
           ]
         },
         {
-          "n": 24,
+          "n": 22,
           "concepto": "cocer",
           "en": "to cook",
           "vocablo_ids": [],
@@ -4183,7 +4151,7 @@
           ]
         },
         {
-          "n": 25,
+          "n": 23,
           "concepto": "conducir, llevar",
           "en": "to lead",
           "vocablo_ids": [],
@@ -4198,7 +4166,7 @@
           ]
         },
         {
-          "n": 26,
+          "n": 24,
           "concepto": "yacer",
           "en": "to lie (down)",
           "vocablo_ids": [],
@@ -4420,8 +4388,9 @@
           "n": 14,
           "concepto": "reír (-dēre)",
           "en": "to laugh",
-          "vocablo_ids": [],
-          "forma": "riere",
+          "vocablo_ids": [
+            "lexeme-rire"
+          ],
           "presente": [
             "rijo",
             "",
