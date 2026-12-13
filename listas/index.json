@@ -3854,10 +3854,10 @@
           "preterito": [
             "dixi",
             "dixisti",
-            "dixit",
+            "dixid",
             "diximos",
             "dixistis",
-            "dixeron"
+            "dixiron"
           ]
         },
         {
@@ -3876,12 +3876,12 @@
             "vòljon"
           ],
           "preterito": [
-            "volui",
-            "volusti",
-            "volud",
-            "volumos",
-            "volustis",
-            "voluron"
+            "vôli",
+            "vôlisti",
+            "vôlid",
+            "vôlimos",
+            "vôlistis",
+            "vôliron"
           ]
         },
         {
@@ -4014,7 +4014,7 @@
             "lexid",
             "leximos",
             "lexistis",
-            "lexeron"
+            "lexiron"
           ]
         },
         {
@@ -4037,7 +4037,7 @@
             "rexid",
             "reximos",
             "rexistis",
-            "rexeron"
+            "rexiron"
           ]
         },
         {
@@ -4060,7 +4060,7 @@
             "plaxid",
             "plaximos",
             "plaxistis",
-            "plaxeron"
+            "plaxiron"
           ]
         },
         {
@@ -4107,7 +4107,7 @@
             "casid",
             "casimos",
             "casistis",
-            "caseron"
+            "casiron"
           ]
         },
         {
@@ -4145,7 +4145,7 @@
             "fecid",
             "fecimos",
             "fecistis",
-            "feceron"
+            "feciron"
           ]
         },
         {
@@ -4183,7 +4183,7 @@
             "scrixid",
             "scriximos",
             "scrixistis",
-            "scrixeron"
+            "scrixiron"
           ]
         },
         {
@@ -4225,12 +4225,12 @@
             "taĉon"
           ],
           "preterito": [
-            "taĉi",
-            "taĉistis",
-            "taĉid",
-            "taĉimos",
-            "taĉistis",
-            "taĉeron"
+            "taci",
+            "tacisti",
+            "tacid",
+            "tacimos",
+            "tacistis",
+            "taciron"
           ]
         },
         {
@@ -4253,7 +4253,7 @@
             "luxid",
             "luximos",
             "luxistis",
-            "luxeron"
+            "luxiron"
           ]
         },
         {
@@ -4273,10 +4273,10 @@
           "preterito": [
             "noxi",
             "noxisti",
-            "noxit",
+            "noxid",
             "noximos",
             "noxistis",
-            "noxeron"
+            "noxiron"
           ]
         },
         {
@@ -4299,7 +4299,7 @@
             "cocid",
             "cocimos",
             "cocistis",
-            "coceron"
+            "cociron"
           ]
         },
         {
@@ -4322,7 +4322,7 @@
             "duxid",
             "duximos",
             "duxistis",
-            "duxeron"
+            "duxiron"
           ]
         },
         {
@@ -4345,7 +4345,7 @@
             "jecid",
             "jecimos",
             "jecistis",
-            "jeceron"
+            "jeciron"
           ]
         },
         {
@@ -4353,7 +4353,7 @@
           "concepto": "creer",
           "en": "to believe",
           "vocablo_ids": [],
-          "forma": "creire",
+          "forma": "crêre",
           "presente": [
             "creo",
             "creis",
@@ -4391,7 +4391,7 @@
             "rasid",
             "rasimos",
             "rasistis",
-            "raseron"
+            "rasiron"
           ]
         },
         {
@@ -4429,7 +4429,7 @@
             "clausid",
             "clausimos",
             "clausistis",
-            "clauseron"
+            "clausiron"
           ]
         },
         {
@@ -4452,7 +4452,7 @@
             "cessid",
             "cessimos",
             "cessistis",
-            "cesseron"
+            "cessiron"
           ]
         },
         {
@@ -4475,7 +4475,7 @@
             "plausid",
             "plausimos",
             "plausistis",
-            "plauseron"
+            "plausiron"
           ]
         },
         {
@@ -4498,7 +4498,7 @@
             "lusid",
             "lusimos",
             "lusistis",
-            "luseron"
+            "lusiron"
           ]
         },
         {
@@ -4537,7 +4537,7 @@
             "viẑid",
             "viẑimos",
             "viẑistis",
-            "viẑeron"
+            "viẑiron"
           ]
         },
         {
@@ -4560,7 +4560,7 @@
             "sesid",
             "sesimos",
             "sesistis",
-            "seseron"
+            "sesiron"
           ]
         },
         {
@@ -4584,7 +4584,7 @@
             "risid",
             "risimos",
             "risistis",
-            "riseron"
+            "risiron"
           ]
         },
         {
@@ -4607,7 +4607,7 @@
             "gauẑid",
             "gauẑimos",
             "gauẑistis",
-            "gauẑeron"
+            "gauẑiron"
           ]
         },
         {
@@ -4630,7 +4630,7 @@
             "stuid",
             "stuimos",
             "stuistis",
-            "stueron"
+            "stuiron"
           ]
         },
         {
@@ -4653,7 +4653,7 @@
             "morsid",
             "morsimos",
             "morsistis",
-            "morseron"
+            "morsiron"
           ]
         },
         {
@@ -4676,7 +4676,7 @@
             "pensid",
             "pensimos",
             "pensistis",
-            "penseron"
+            "pensiron"
           ]
         },
         {
@@ -4699,7 +4699,7 @@
             "eĝid",
             "eĝimos",
             "eĝistis",
-            "eĝeron"
+            "eĝiron"
           ]
         },
         {
@@ -4722,7 +4722,7 @@
             "frixid",
             "friximos",
             "frixistis",
-            "frixeron"
+            "frixiron"
           ]
         },
         {
@@ -4745,7 +4745,7 @@
             "suxid",
             "suximos",
             "suxistis",
-            "suxeron"
+            "suxiron"
           ]
         },
         {
@@ -4768,7 +4768,7 @@
             "plansid",
             "plansimos",
             "plansistis",
-            "planseron"
+            "plansiron"
           ]
         },
         {
@@ -4791,7 +4791,7 @@
             "cinsid",
             "cinsimos",
             "cinsistis",
-            "cinseron"
+            "cinsiron"
           ]
         },
         {
@@ -4814,7 +4814,7 @@
             "unsid",
             "unsimos",
             "unsistis",
-            "unseron"
+            "unsiron"
           ]
         },
         {
@@ -4837,7 +4837,7 @@
             "sursid",
             "sursimos",
             "sursistis",
-            "surseron"
+            "sursiron"
           ]
         },
         {
@@ -4860,7 +4860,7 @@
             "mersid",
             "mersimos",
             "mersistis",
-            "merseron"
+            "mersiron"
           ]
         },
         {
@@ -4883,7 +4883,7 @@
             "tansid",
             "tansimos",
             "tansistis",
-            "tanseron"
+            "tansiron"
           ]
         },
         {
@@ -4906,7 +4906,7 @@
             "vivid",
             "vivimos",
             "vivistis",
-            "viveron"
+            "viviron"
           ]
         },
         {
@@ -4929,7 +4929,7 @@
             "auẑid",
             "auẑimos",
             "auẑistis",
-            "auẑeron"
+            "auẑiron"
           ]
         },
         {
@@ -4952,7 +4952,7 @@
             "tinsid",
             "tinsimos",
             "tinsistis",
-            "tinseron"
+            "tinsiron"
           ]
         },
         {
@@ -4975,7 +4975,7 @@
             "fraxid",
             "fraximos",
             "fraxistis",
-            "fraxeron"
+            "fraxiron"
           ]
         }
       ]
