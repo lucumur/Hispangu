@@ -4457,9 +4457,9 @@
           "concepto": "llorar, lamentar",
           "en": "to lament",
           "vocablo_ids": [],
-          "forma": "plangre",
+          "forma": "planjere",
           "presente": [
-            "planjo",
+            "plango",
             "plains",
             "plaint",
             "planjimos",
@@ -4472,13 +4472,13 @@
           "concepto": "ceñir",
           "en": "to gird",
           "vocablo_ids": [],
-          "forma": "cingre",
+          "forma": "cinjere",
           "presente": [
-            "cinjo",
-            "cîns",
-            "cînt",
-            "cînmos",
-            "cîntz",
+            "cingo",
+            "cins",
+            "cint",
+            "cinjimos",
+            "cinjitz",
             "cinjon"
           ]
         },
@@ -4487,13 +4487,13 @@
           "concepto": "ungir",
           "en": "to anoint",
           "vocablo_ids": [],
-          "forma": "ungre",
+          "forma": "unjere",
           "presente": [
-            "unjo",
-            "uns",
-            "unt",
-            "unmos",
-            "untz",
+            "ungo",
+            "ujns",
+            "ujnt",
+            "unjimos",
+            "unjitz",
             "unjon"
           ]
         },
@@ -4502,13 +4502,13 @@
           "concepto": "surgir, levantarse",
           "en": "to rise",
           "vocablo_ids": [],
-          "forma": "surgre",
+          "forma": "surjere",
           "presente": [
-            "surjo",
+            "surgo",
             "surs",
             "surt",
-            "surmos",
-            "surtz",
+            "surjimos",
+            "surjitz",
             "surjon"
           ]
         },
@@ -4517,13 +4517,13 @@
           "concepto": "sumergir",
           "en": "to dip, to sink",
           "vocablo_ids": [],
-          "forma": "mergre",
+          "forma": "merjere",
           "presente": [
-            "merjo",
-            "meirs",
-            "meirt",
-            "meirmos",
-            "meirtz",
+            "mergo",
+            "mers",
+            "mert",
+            "merjimos",
+            "merjitz",
             "merjon"
           ]
         },
@@ -4532,13 +4532,13 @@
           "concepto": "tocar",
           "en": "to touch",
           "vocablo_ids": [],
-          "forma": "tangre",
+          "forma": "tanjere",
           "presente": [
-            "tanjo",
+            "tango",
             "tains",
             "taint",
-            "tainmos",
-            "taintz",
+            "tanjimos",
+            "tanjitz",
             "tanjon"
           ]
         },
@@ -4570,6 +4570,36 @@
             "ôimos",
             "ôitz",
             "ôjon"
+          ]
+        },
+        {
+          "n": 51,
+          "concepto": "teñir",
+          "en": "to dye",
+          "vocablo_ids": [],
+          "forma": "tinjere",
+          "presente": [
+            "tingo",
+            "tins",
+            "tint",
+            "tinjimos",
+            "tinjitz",
+            "tinjon"
+          ]
+        },
+        {
+          "n": 52,
+          "concepto": "romper",
+          "en": "to break",
+          "vocablo_ids": [],
+          "forma": "franjere",
+          "presente": [
+            "frango",
+            "frains",
+            "fraint",
+            "franjimos",
+            "franjitz",
+            "franjon"
           ]
         }
       ]
