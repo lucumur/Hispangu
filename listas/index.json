@@ -3810,7 +3810,7 @@
     {
       "id": "monosilabos",
       "titulo": "Verbos monosílabos",
-      "descripcion": "Verbos cuya 3.ª sg. del presente es monosílaba y conserva la -t (est, dit, post…). Presente en sus 6 personas (1.ª–3.ª sg., 1.ª–3.ª pl.), propuesto según la fonología del proyecto; las formas sin vocablo en el léxico son propuestas. ert y fuit son formas de esdre.",
+      "descripcion": "Verbos cuya 3.ª sg. del presente es monosílaba y conserva la -t (est, dit, fèrt…). Presente en sus 6 personas (1.ª–3.ª sg., 1.ª–3.ª pl.), propuesto según la fonología del proyecto; las formas sin vocablo en el léxico son propuestas. ert y fuit son formas de esdre; edre (est) coexiste con comestre (comest).",
       "items": [
         {
           "n": 1,
@@ -3846,22 +3846,6 @@
         },
         {
           "n": 3,
-          "concepto": "poder",
-          "en": "can",
-          "vocablo_ids": [
-            "lexeme-posdre"
-          ],
-          "presente": [
-            "possu",
-            "pos",
-            "post",
-            "possumos",
-            "postz",
-            "possun"
-          ]
-        },
-        {
-          "n": 4,
           "concepto": "querer",
           "en": "to want",
           "vocablo_ids": [
@@ -3870,14 +3854,14 @@
           "presente": [
             "vòljo",
             "vòis",
-            "volt",
+            "vòlt",
             "vòlmos",
-            "voltz",
+            "vòltz",
             "vòljun"
           ]
         },
         {
-          "n": 5,
+          "n": 4,
           "concepto": "llevar, traer",
           "en": "to carry, to bring",
           "vocablo_ids": [
@@ -3886,14 +3870,14 @@
           "presente": [
             "fèro",
             "fèrs",
-            "fert",
+            "fèrt",
             "fèrmos",
             "fèrtz",
             "fèron"
           ]
         },
         {
-          "n": 6,
+          "n": 5,
           "concepto": "saber",
           "en": "to know",
           "vocablo_ids": [],
@@ -3908,7 +3892,7 @@
           ]
         },
         {
-          "n": 7,
+          "n": 6,
           "concepto": "poner",
           "en": "to put",
           "vocablo_ids": [
@@ -3924,7 +3908,7 @@
           ]
         },
         {
-          "n": 8,
+          "n": 7,
           "concepto": "ir (andar)",
           "en": "to go",
           "vocablo_ids": [],
@@ -3936,6 +3920,22 @@
             "vaimos",
             "vaitz",
             "vaun"
+          ]
+        },
+        {
+          "n": 8,
+          "concepto": "ir",
+          "en": "to go",
+          "vocablo_ids": [
+            "lexeme-ire"
+          ],
+          "presente": [
+            "eu",
+            "is",
+            "it",
+            "imos",
+            "itz",
+            "eun"
           ]
         },
         {
@@ -3961,12 +3961,12 @@
           "vocablo_ids": [],
           "forma": "leire",
           "presente": [
-            "lego",
-            "leis",
-            "leit",
-            "leimos",
-            "leitz",
-            "legun"
+            "lègo",
+            "lèis",
+            "lèit",
+            "lèimos",
+            "lèitz",
+            "lègun"
           ]
         },
         {
@@ -3976,12 +3976,12 @@
           "vocablo_ids": [],
           "forma": "reire",
           "presente": [
-            "rego",
-            "reis",
-            "reit",
-            "reimos",
-            "reitz",
-            "regun"
+            "règo",
+            "rèis",
+            "rèit",
+            "rèimos",
+            "rèitz",
+            "règun"
           ]
         },
         {
@@ -4032,16 +4032,16 @@
         },
         {
           "n": 15,
-          "concepto": "comer",
+          "concepto": "comer (antiguo)",
           "en": "to eat",
           "vocablo_ids": [],
-          "forma": "eire",
+          "forma": "edre",
           "presente": [
             "ejo",
-            "eis",
-            "eit",
-            "eimos",
-            "eitz",
+            "es",
+            "est",
+            "emos",
+            "estz",
             "ejun"
           ]
         },
@@ -4115,10 +4115,10 @@
           ],
           "presente": [
             "vènjo",
-            "vens",
-            "vent",
-            "venmos",
-            "ventz",
+            "vèns",
+            "vènt",
+            "vènmos",
+            "vèntz",
             "vènjun"
           ]
         }
