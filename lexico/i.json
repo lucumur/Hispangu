@@ -40,7 +40,7 @@
             "acciones"
           ],
           "notes": [
-            "< eō, īs, it, īmus, ītis, eunt; subjuntivo < eam, eās, eat…, con e en hiato > i (ie, ies, ied).",
+            "< eō, īs, it, īmus, ītis, eunt; subjuntivo < eam, eās, eat…, con e en hiato > i (ie, ies, ie; la -t cae tras -a, véase fonología, -t final).",
             "Romance: esp. ir, port. ir (infinitivo); fr. ir- en el futuro (irai). Formas personales del presente sin continuadores fuera de restos (esp. ant. imos, ides). Preservado."
           ],
           "paradigmas": [
@@ -100,7 +100,7 @@
                 {
                   "etiqueta": "3",
                   "celdas": [
-                    "ied",
+                    "ie",
                     "ien"
                   ]
                 }
