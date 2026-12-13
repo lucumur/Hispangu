@@ -4,6 +4,113 @@
   "key": "a",
   "entries": [
     {
+      "id": "root-ag",
+      "form": "*AG-",
+      "gloss": "hacer, llevar",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "A",
+      "section": "sec-a",
+      "etymology": "< Lat. agere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-aire",
+          "form": "aire",
+          "gloss": "hacer, conducir",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-ag\">AG</a>",
+          "analysis_text": "AG",
+          "refs": [
+            {
+              "id": "root-ag",
+              "label": "*AG-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< agere > *ag're, g ante r vocalizada en yod. 1.ª sg. aĝo. Pret. eĝi < ēgī.",
+            "Romance: agere se perdió en romance (esp. hacer < facere). Divergente."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "aĝo",
+                    "aimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "ais",
+                    "aitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "ait",
+                    "aĝon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "eĝi",
+                    "eĝimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "eĝisti",
+                    "eĝistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "eĝid",
+                    "eĝiron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-anm",
       "form": "*AJMM-",
       "gloss": "animo",
@@ -723,7 +830,7 @@
       "words": [
         {
           "id": "lexeme-aure",
-          "form": "aure",
+          "form": "ôire",
           "gloss": "oír",
           "analysis_html": "AUD-",
           "analysis_text": "AUD-",
@@ -733,7 +840,72 @@
             "percepción y mente"
           ],
           "notes": [
+            "Forma anterior: aure.",
             "Romance: esp. oír, port. ouvir, it. udire."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "ôjo",
+                    "ôimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "ôis",
+                    "ôitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "ôit",
+                    "ôjon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "auẑi",
+                    "auẑimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "auẑisti",
+                    "auẑistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "auẑid",
+                    "auẑiron"
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]

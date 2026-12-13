@@ -460,6 +460,113 @@
       ]
     },
     {
+      "id": "root-pend",
+      "form": "*PEND-",
+      "gloss": "colgar",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "P",
+      "section": "sec-p",
+      "etymology": "< Lat. pendēre",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-pendere",
+          "form": "péndere",
+          "gloss": "colgar",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-pend\">PEND</a>",
+          "analysis_text": "PEND",
+          "refs": [
+            {
+              "id": "root-pend",
+              "label": "*PEND-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< pendēre, sin síncopa por el grupo nd. Pret. pensi, sobre pēnsus.",
+            "Romance: it. pendere, fr. pendre."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "pendo",
+                    "pendemos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "pendes",
+                    "pendetz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "pended",
+                    "pendon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "pensi",
+                    "pensimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "pensisti",
+                    "pensistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "pensid",
+                    "pensiron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-petr",
       "form": "*PETR-",
       "gloss": "piedra",
@@ -609,6 +716,113 @@
       ]
     },
     {
+      "id": "root-plac",
+      "form": "*PLAC-",
+      "gloss": "agradar",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "P",
+      "section": "sec-p",
+      "etymology": "< Lat. placēre",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-plaire",
+          "form": "plaire",
+          "gloss": "gustar, agradar",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-plac\">PLAC</a>",
+          "analysis_text": "PLAC",
+          "refs": [
+            {
+              "id": "root-plac",
+              "label": "*PLAC-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< *plácere (por placēre) > *plac're, síncopa y yod (véase fonología, -c'r-). 1.ª sg. plaĉo. Pret. analógico plaxi.",
+            "Romance: fr. plaire, cat. plaure."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "plaĉo",
+                    "plaimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "plais",
+                    "plaitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "plait",
+                    "placen"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "plaxi",
+                    "plaximos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "plaxisti",
+                    "plaxistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "plaxid",
+                    "plaxiron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-planed",
       "form": "*PLANED-",
       "gloss": "planeta",
@@ -676,6 +890,220 @@
                   "etiqueta": "gen",
                   "celdas": [
                     "planedes"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root-plang",
+      "form": "*PLANG-",
+      "gloss": "lamentar",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "P",
+      "section": "sec-p",
+      "etymology": "< Lat. plangere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-planjere",
+          "form": "planjere",
+          "gloss": "llorar, lamentar",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-plang\">PLANG</a>",
+          "analysis_text": "PLANG",
+          "refs": [
+            {
+              "id": "root-plang",
+              "label": "*PLANG-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< plangere, sin síncopa; nj = /ɲ/. 1.ª sg. arcaica plango; 1.ª y 2.ª pl. sin síncopa (planjimos). Pret. plansi < plānxī.",
+            "Romance: fr. plaindre, it. piangere (pret. piansi)."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "plango",
+                    "planjimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "plains",
+                    "planjitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "plaint",
+                    "planjon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "plansi",
+                    "plansimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "plansisti",
+                    "plansistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "plansid",
+                    "plansiron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root-plaud",
+      "form": "*PLAUD-",
+      "gloss": "aplaudir",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "P",
+      "section": "sec-p",
+      "etymology": "< Lat. plaudere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-plaure",
+          "form": "plaure",
+          "gloss": "aplaudir",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-plaud\">PLAUD</a>",
+          "analysis_text": "PLAUD",
+          "refs": [
+            {
+              "id": "root-plaud",
+              "label": "*PLAUD-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< *pláud're, síncopa; presente en ôj-/ôi- (plôjo). Pret. plausi < plausī.",
+            "Romance: sin continuadores populares (esp. aplaudir es culto). Divergente."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "plôjo",
+                    "plôimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "plôis",
+                    "plôitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "plôit",
+                    "plôjon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "plausi",
+                    "plausimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "plausisti",
+                    "plausistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "plausid",
+                    "plausiron"
                   ]
                 }
               ]
@@ -874,6 +1302,92 @@
           ],
           "notes": [
             "Romance: cat. pluja, it. pioggia."
+          ]
+        },
+        {
+          "id": "lexeme-plure",
+          "form": "plure",
+          "gloss": "llover",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-pluv\">PLUV</a>",
+          "analysis_text": "PLUV",
+          "refs": [
+            {
+              "id": "root-pluv",
+              "label": "*PLUV-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones",
+            "naturaleza"
+          ],
+          "notes": [
+            "< pluere; impersonal: solo 3.ª sg. (plut, pret. pluid).",
+            "Romance: cat. ploure, it. piovere (< *plovere)."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "plut",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "pluid",
+                    ""
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]

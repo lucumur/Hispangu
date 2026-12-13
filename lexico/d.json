@@ -1020,6 +1020,113 @@
           ]
         }
       ]
+    },
+    {
+      "id": "root-duc",
+      "form": "*DUC-",
+      "gloss": "conducir",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "D",
+      "section": "sec-d",
+      "etymology": "< Lat. dūcere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-duire",
+          "form": "duire",
+          "gloss": "conducir, llevar",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-duc\">DUC</a>",
+          "analysis_text": "DUC",
+          "refs": [
+            {
+              "id": "root-duc",
+              "label": "*DUC-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< dūcere > *duc're (véase fonología, -c'r-). 1.ª sg. dugo. Pret. duxi < dūxī.",
+            "Romance: fr. conduire; pret. it. -dussi."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "dugo",
+                    "duimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "duis",
+                    "duitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "duit",
+                    "dugon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "duxi",
+                    "duximos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "duxisti",
+                    "duxistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "duxid",
+                    "duxiron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

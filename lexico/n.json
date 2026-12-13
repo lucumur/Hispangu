@@ -516,6 +516,113 @@
       ]
     },
     {
+      "id": "root-noc",
+      "form": "*NOC-",
+      "gloss": "dañar",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "N",
+      "section": "sec-n",
+      "etymology": "< Lat. nocēre",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-noire",
+          "form": "noire",
+          "gloss": "dañar, perjudicar",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-noc\">NOC</a>",
+          "analysis_text": "NOC",
+          "refs": [
+            {
+              "id": "root-noc",
+              "label": "*NOC-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< *nócere (por nocēre) > *noc're (véase fonología, -c'r-). 1.ª sg. noĉo. Pret. analógico noxi.",
+            "Romance: fr. nuire."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "noĉo",
+                    "noimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "nois",
+                    "noitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "noit",
+                    "noĉon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "noxi",
+                    "noximos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "noxisti",
+                    "noxistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "noxid",
+                    "noxiron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-noct",
       "form": "*NOCT-",
       "gloss": "noche",

@@ -111,6 +111,113 @@
       ]
     },
     {
+      "id": "root-iac",
+      "form": "*IAC-",
+      "gloss": "yacer",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "I",
+      "section": "sec-i",
+      "etymology": "< Lat. iacēre",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-jaire",
+          "form": "jaire",
+          "gloss": "yacer",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-iac\">IAC</a>",
+          "analysis_text": "IAC",
+          "refs": [
+            {
+              "id": "root-iac",
+              "label": "*IAC-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< *iácere (por iacēre) > *iac're (véase fonología, -c'r-). 1.ª sg. jaĉo. Pret. jeci, sobre feci.",
+            "Romance: cat. jaure, fr. ant. gesir."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "jaĉo",
+                    "jaimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "jais",
+                    "jaitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "jait",
+                    "jaĉon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "jeci",
+                    "jecimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "jecisti",
+                    "jecistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "jecid",
+                    "jeciron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-iact",
       "form": "*IACT-",
       "gloss": "tumbarse",

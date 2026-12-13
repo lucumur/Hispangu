@@ -182,6 +182,220 @@
       ]
     },
     {
+      "id": "root-sap",
+      "form": "*SAP-",
+      "gloss": "saber",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "S",
+      "section": "sec-s",
+      "etymology": "< Lat. sapere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-saure",
+          "form": "saure",
+          "gloss": "saber",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-sap\">SAP</a>",
+          "analysis_text": "SAP",
+          "refs": [
+            {
+              "id": "root-sap",
+              "label": "*SAP-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< sapere > *sap're, con síncopa y b > u ante consonante (saut). Pret. saupi < sapuī, con metátesis de la u.",
+            "Romance: occ. saupre; esp. ant. sope (< sapuī)."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "saipo",
+                    "saumos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "saus",
+                    "sautz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "saut",
+                    "saipon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "saupi",
+                    "saupimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "saupisti",
+                    "saupistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "saupid",
+                    "saupiron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root-scrib",
+      "form": "*SCRIB-",
+      "gloss": "escribir",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "S",
+      "section": "sec-s",
+      "etymology": "< Lat. scrībere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-scriure",
+          "form": "scriure",
+          "gloss": "escribir",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-scrib\">SCRIB</a>",
+          "analysis_text": "SCRIB",
+          "refs": [
+            {
+              "id": "root-scrib",
+              "label": "*SCRIB-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< scrībere > *scriv're, v > u ante consonante. Pret. scrixi, sobre dixi.",
+            "Romance: cat. escriure; pret. it. scrissi."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "scrivo",
+                    "scriumos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "scrius",
+                    "scriutz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "scriut",
+                    "scrivon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "scrixi",
+                    "scriximos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "scrixisti",
+                    "scrixistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "scrixid",
+                    "scrixiron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-sed",
       "form": "*SED-",
       "gloss": "sentarse",
@@ -203,7 +417,7 @@
       "words": [
         {
           "id": "lexeme-seire",
-          "form": "seire",
+          "form": "sêre",
           "gloss": "sentarse",
           "analysis_html": "SED-",
           "analysis_text": "SED-",
@@ -213,7 +427,72 @@
             "movimiento"
           ],
           "notes": [
+            "Forma anterior: seire.",
             "Romance: esp. ant. seer «estar sentado»."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "sejo",
+                    "sêmos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "sês",
+                    "sêtz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "sêt",
+                    "sên"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "sesi",
+                    "sesimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "sesisti",
+                    "sesistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "sesid",
+                    "sesiron"
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]
@@ -998,6 +1277,113 @@
       ]
     },
     {
+      "id": "root-stud",
+      "form": "*STUD-",
+      "gloss": "aplicarse",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "S",
+      "section": "sec-s",
+      "etymology": "< Lat. studēre",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-sture",
+          "form": "stùre",
+          "gloss": "aplicarse, estudiar",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-stud\">STUD</a>",
+          "analysis_text": "STUD",
+          "refs": [
+            {
+              "id": "root-stud",
+              "label": "*STUD-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< studēre, con caída de la d. Pret. stui < studuī.",
+            "Romance: sin continuadores populares (esp. estudiar es culto). Divergente."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "stujo",
+                    "stuemos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "stúes",
+                    "stuetz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "stúed",
+                    "stujon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "stui",
+                    "stuimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "stuisti",
+                    "stuistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "stuid",
+                    "stuiron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-su",
       "form": "*SU-",
       "gloss": "coser",
@@ -1030,6 +1416,220 @@
           ],
           "notes": [
             "Romance: esp. coser, it. cucire."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root-sug",
+      "form": "*SUG-",
+      "gloss": "chupar",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "S",
+      "section": "sec-s",
+      "etymology": "< Lat. sūgere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-suire",
+          "form": "súire",
+          "gloss": "chupar",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-sug\">SUG</a>",
+          "analysis_text": "SUG",
+          "refs": [
+            {
+              "id": "root-sug",
+              "label": "*SUG-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< sūgere > *sug're, g ante r vocalizada en yod. Pret. suxi < sūxī.",
+            "Romance: it. suggere (literario)."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "súo",
+                    "suimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "suis",
+                    "suitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "suit",
+                    "súon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "suxi",
+                    "suximos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "suxisti",
+                    "suxistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "suxid",
+                    "suxiron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root-surg",
+      "form": "*SURG-",
+      "gloss": "surgir",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "S",
+      "section": "sec-s",
+      "etymology": "< Lat. surgere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-surjere",
+          "form": "surjere",
+          "gloss": "surgir, levantarse",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-surg\">SURG</a>",
+          "analysis_text": "SURG",
+          "refs": [
+            {
+              "id": "root-surg",
+              "label": "*SURG-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< surgere; 1.ª sg. surgo. Pret. sursi.",
+            "Romance: fr. sourdre, it. sorgere (pret. sorsi)."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "surgo",
+                    "surjimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "surs",
+                    "surjitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "surt",
+                    "surjon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "sursi",
+                    "sursimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "sursisti",
+                    "sursistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "sursid",
+                    "sursiron"
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]

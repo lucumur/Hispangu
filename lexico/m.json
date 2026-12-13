@@ -641,6 +641,113 @@
       ]
     },
     {
+      "id": "root-merg",
+      "form": "*MERG-",
+      "gloss": "sumergir",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "M",
+      "section": "sec-m",
+      "etymology": "< Lat. mergere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-merjere",
+          "form": "merjere",
+          "gloss": "sumergir",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-merg\">MERG</a>",
+          "analysis_text": "MERG",
+          "refs": [
+            {
+              "id": "root-merg",
+              "label": "*MERG-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< mergere; 1.ª sg. mergo. Pret. mersi < mersī.",
+            "Romance: it. mergere (literario), sommergere."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "mergo",
+                    "merjimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "mers",
+                    "merjitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "mert",
+                    "merjon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "mersi",
+                    "mersimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "mersisti",
+                    "mersistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "mersid",
+                    "mersiron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-mont",
       "form": "*MONT-",
       "gloss": "montaña",
@@ -737,7 +844,7 @@
       "words": [
         {
           "id": "lexeme-mordere",
-          "form": "mordere",
+          "form": "mórdere",
           "gloss": "morder",
           "analysis_html": "MORD-",
           "analysis_text": "MORD-",
@@ -747,7 +854,72 @@
             "acciones corporales"
           ],
           "notes": [
+            "Forma anterior: mordere.",
             "Romance: it. mordere, esp. morder."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "mordo",
+                    "mordemos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "mordes",
+                    "mordetz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "morded",
+                    "mordon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "morsi",
+                    "morsimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "morsisti",
+                    "morsistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "morsid",
+                    "morsiron"
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]

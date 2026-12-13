@@ -36,6 +36,70 @@
           ],
           "notes": [
             "Romance: esp. raer, cat. raure."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "rau",
+                    "raimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "rais",
+                    "raitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "rait",
+                    "raun"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "rasi",
+                    "rasimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "rasisti",
+                    "rasistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "rasid",
+                    "rasiron"
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]
@@ -131,6 +195,113 @@
       ]
     },
     {
+      "id": "root-reg",
+      "form": "*REG-",
+      "gloss": "regir",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "R",
+      "section": "sec-r",
+      "etymology": "< Lat. regere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-reire",
+          "form": "reire",
+          "gloss": "regir",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-reg\">REG</a>",
+          "analysis_text": "REG",
+          "refs": [
+            {
+              "id": "root-reg",
+              "label": "*REG-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< regere > *reg're, con g ante r vocalizada en yod. Pret. rexi < rēxī.",
+            "Romance: it. reggere, pret. ressi."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "reo",
+                    "reimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "reis",
+                    "reitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "reit",
+                    "reon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "rexi",
+                    "reximos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "rexisti",
+                    "rexistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "rexid",
+                    "rexiron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-rid",
       "form": "*RID-",
       "gloss": "reír",
@@ -164,6 +335,70 @@
           "notes": [
             "1.ª sg. rijo, 3.ª sg. ríed (< rīdet): polisílaba, -t > -d (véase fonología, -t final).",
             "Romance: fr. rire, esp. reír."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "rijo",
+                    "riemos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "ríes",
+                    "rietz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "ríed",
+                    "rijon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "risi",
+                    "risimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "risisti",
+                    "risistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "risid",
+                    "risiron"
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]
@@ -202,6 +437,82 @@
           "notes": [
             "v intervocálica perdida: rīvum > rio (véase fonología, v intervocálica).",
             "Romance: cat. riu, esp. río."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root-rod",
+      "form": "*ROD-",
+      "gloss": "roer",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "R",
+      "section": "sec-r",
+      "etymology": "< Lat. rōdere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-roire",
+          "form": "roire",
+          "gloss": "roer",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-rod\">ROD</a>",
+          "analysis_text": "ROD",
+          "refs": [
+            {
+              "id": "root-rod",
+              "label": "*ROD-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< rōdere, con caída de la d y yod. Pretérito aún sin fijar.",
+            "Romance: esp. roer, it. rodere."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "rou",
+                    "roimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "rois",
+                    "roitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "roit",
+                    "roun"
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]

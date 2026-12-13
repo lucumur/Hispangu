@@ -4,6 +4,82 @@
   "key": "e",
   "entries": [
     {
+      "id": "root-ed",
+      "form": "*ED-",
+      "gloss": "comer",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "E",
+      "section": "sec-e",
+      "etymology": "< Lat. edere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-eire",
+          "form": "eire",
+          "gloss": "comer",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-ed\">ED</a>",
+          "analysis_text": "ED",
+          "refs": [
+            {
+              "id": "root-ed",
+              "label": "*ED-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< edere, muy erosionado; refuerzo incoativo -sc- en 1.ª sg. y 3.ª pl. (esco, escon). Pretérito deponente, aún sin fijar. Coexiste con comestre.",
+            "Romance: el simple edere se perdió (esp. comer < comedere); el refuerzo en -sc- recuerda al it. -isc- (finisco). Divergente."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "esco",
+                    "eimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "eis",
+                    "eitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "eit",
+                    "escon"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-eg",
       "form": "*EG-",
       "gloss": "yo",

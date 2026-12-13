@@ -41,6 +41,113 @@
       ]
     },
     {
+      "id": "root-gaud",
+      "form": "*GAUD-",
+      "gloss": "alegrarse",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "G",
+      "section": "sec-g",
+      "etymology": "< Lat. gaudēre",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-gaure",
+          "form": "gaure",
+          "gloss": "alegrarse",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-gaud\">GAUD</a>",
+          "analysis_text": "GAUD",
+          "refs": [
+            {
+              "id": "root-gaud",
+              "label": "*GAUD-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< *gáud're, síncopa; presente en ôj-/ôi- (gôjo). Pret. gauẑi (ẑ < d).",
+            "Romance: fr. jouir (< *gaudīre)."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "gôjo",
+                    "gôimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "gôis",
+                    "gôitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "gôit",
+                    "gôjon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "gauẑi",
+                    "gauẑimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "gauẑisti",
+                    "gauẑistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "gauẑid",
+                    "gauẑiron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-gel",
       "form": "*GEL-",
       "gloss": "congelarse",

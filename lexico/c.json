@@ -37,6 +37,70 @@
           "notes": [
             "3.ª sg. cait (< cadit), con -t conservada por ser monosílaba (véase esdre).",
             "Romance: esp. caer, cat. caure."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "cao",
+                    "caimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "cais",
+                    "caitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "cait",
+                    "caon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "casi",
+                    "casimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "casisti",
+                    "casistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "casid",
+                    "casiron"
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]
@@ -539,6 +603,113 @@
       ]
     },
     {
+      "id": "root-ced",
+      "form": "*CED-",
+      "gloss": "ceder",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "C",
+      "section": "sec-c",
+      "etymology": "< Lat. cēdere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-cere",
+          "form": "cêre",
+          "gloss": "ceder, irse",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-ced\">CED</a>",
+          "analysis_text": "CED",
+          "refs": [
+            {
+              "id": "root-ced",
+              "label": "*CED-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< cēdere, con caída de la d. Pret. cessi < cessī.",
+            "Romance: it. cedere; esp. ceder (culto)."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "ceo",
+                    "ceimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "ceis",
+                    "ceitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "ceit",
+                    "ceon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "cessi",
+                    "cessimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "cessisti",
+                    "cessistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "cessid",
+                    "cessiron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-chord",
       "form": "*CHORD-",
       "gloss": "cuerda",
@@ -608,6 +779,327 @@
           ],
           "notes": [
             "Romance: it. cenere, esp. ceniza (< cinisia)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root-cing",
+      "form": "*CING-",
+      "gloss": "ceñir",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "C",
+      "section": "sec-c",
+      "etymology": "< Lat. cingere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-cinjere",
+          "form": "cinjere",
+          "gloss": "ceñir",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-cing\">CING</a>",
+          "analysis_text": "CING",
+          "refs": [
+            {
+              "id": "root-cing",
+              "label": "*CING-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< cingere; nj = /ɲ/. 1.ª sg. cingo. Pret. cinsi.",
+            "Romance: esp. ceñir, it. cingere (pret. cinsi)."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "cingo",
+                    "cinjimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "cins",
+                    "cinjitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "cint",
+                    "cinjon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "cinsi",
+                    "cinsimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "cinsisti",
+                    "cinsistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "cinsid",
+                    "cinsiron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root-claud",
+      "form": "*CLAUD-",
+      "gloss": "cerrar",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "C",
+      "section": "sec-c",
+      "etymology": "< Lat. claudere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-claure",
+          "form": "claure",
+          "gloss": "cerrar",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-claud\">CLAUD</a>",
+          "analysis_text": "CLAUD",
+          "refs": [
+            {
+              "id": "root-claud",
+              "label": "*CLAUD-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< *cláud're, síncopa; presente en ôj-/ôi- (clôjo). Pret. clausi < clausī.",
+            "Romance: fr. clore, cat. cloure."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "clôjo",
+                    "clôimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "clôis",
+                    "clôitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "clôit",
+                    "clôjon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "clausi",
+                    "clausimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "clausisti",
+                    "clausistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "clausid",
+                    "clausiron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root-coc",
+      "form": "*COC-",
+      "gloss": "cocer",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "C",
+      "section": "sec-c",
+      "etymology": "< Lat. *cocere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-coire",
+          "form": "coire",
+          "gloss": "cocer",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-coc\">COC</a>",
+          "analysis_text": "COC",
+          "refs": [
+            {
+              "id": "root-coc",
+              "label": "*COC-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< *cocere (por coquere) > *coc're (véase fonología, -c'r-). 1.ª sg. côgo. Pret. coci.",
+            "Romance: fr. cuire, cat. coure."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "côgo",
+                    "coimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "cois",
+                    "coitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "coit",
+                    "côgon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "coci",
+                    "cocimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "cocisti",
+                    "cocistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "cocid",
+                    "cociron"
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]
@@ -945,6 +1437,113 @@
           ],
           "notes": [
             "Romance: esp. grasa, it. grasso."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root-cred",
+      "form": "*CRED-",
+      "gloss": "creer",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "C",
+      "section": "sec-c",
+      "etymology": "< Lat. crēdere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-crere",
+          "form": "crêre",
+          "gloss": "creer",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-cred\">CRED</a>",
+          "analysis_text": "CRED",
+          "refs": [
+            {
+              "id": "root-cred",
+              "label": "*CRED-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< crēdere, con caída de la d. Pret. creẑi (ẑ < d).",
+            "Romance: fr. croire, esp. creer."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "creo",
+                    "creimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "creis",
+                    "creitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "creit",
+                    "creon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "creẑi",
+                    "creẑimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "creẑisti",
+                    "creẑistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "creẑid",
+                    "creẑiron"
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]

@@ -120,6 +120,113 @@
       ]
     },
     {
+      "id": "root-ung",
+      "form": "*UNG-",
+      "gloss": "ungir",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "U",
+      "section": "sec-u",
+      "etymology": "< Lat. ungere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-unjere",
+          "form": "unjere",
+          "gloss": "ungir",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-ung\">UNG</a>",
+          "analysis_text": "UNG",
+          "refs": [
+            {
+              "id": "root-ung",
+              "label": "*UNG-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< ungere; nj = /ɲ/. 1.ª sg. arcaica ungo. Pret. unsi.",
+            "Romance: fr. oindre, it. ungere (pret. unsi)."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "ungo",
+                    "unjimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "ujns",
+                    "unjitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "ujnt",
+                    "unjon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "unsi",
+                    "unsimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "unsisti",
+                    "unsistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "unsid",
+                    "unsiron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-ungul",
       "form": "*UNGUL-",
       "gloss": "uña",

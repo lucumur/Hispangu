@@ -4,6 +4,220 @@
   "key": "t",
   "entries": [
     {
+      "id": "root-tac",
+      "form": "*TAC-",
+      "gloss": "callar",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "T",
+      "section": "sec-t",
+      "etymology": "< Lat. tacēre",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-taire",
+          "form": "taire",
+          "gloss": "callar",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-tac\">TAC</a>",
+          "analysis_text": "TAC",
+          "refs": [
+            {
+              "id": "root-tac",
+              "label": "*TAC-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< *tácere (por tacēre) > *tac're (véase fonología, -c'r-). 1.ª sg. taĉo. Pret. taci < tacuī.",
+            "Romance: fr. taire."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "taĉo",
+                    "taimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "tais",
+                    "taitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "tait",
+                    "taĉon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "taci",
+                    "tacimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "tacisti",
+                    "tacistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "tacid",
+                    "taciron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root-tang",
+      "form": "*TANG-",
+      "gloss": "tocar",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "T",
+      "section": "sec-t",
+      "etymology": "< Lat. tangere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-tanjere",
+          "form": "tanjere",
+          "gloss": "tocar",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-tang\">TANG</a>",
+          "analysis_text": "TANG",
+          "refs": [
+            {
+              "id": "root-tang",
+              "label": "*TANG-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< tangere; 1.ª sg. tango. Pret. tansi.",
+            "Romance: esp. tañer, it. tangere (pret. tansi)."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "tango",
+                    "tanjimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "tains",
+                    "tanjitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "taint",
+                    "tanjon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "tansi",
+                    "tansimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "tansisti",
+                    "tansistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "tansid",
+                    "tansiron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-tatt",
       "form": "*TATT-",
       "gloss": "papá",
@@ -172,6 +386,113 @@
           ],
           "notes": [
             "Romance: esp. temer, it. temere; epéntesis -mr- > -mbr- como esp. hombre."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root-ting",
+      "form": "*TING-",
+      "gloss": "teñir",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "T",
+      "section": "sec-t",
+      "etymology": "< Lat. tingere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-tinjere",
+          "form": "tinjere",
+          "gloss": "teñir",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-ting\">TING</a>",
+          "analysis_text": "TING",
+          "refs": [
+            {
+              "id": "root-ting",
+              "label": "*TING-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< tingere; 1.ª sg. tingo. Pret. tinsi.",
+            "Romance: fr. teindre, esp. teñir, it. tingere (pret. tinsi)."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "tingo",
+                    "tinjimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "tins",
+                    "tinjitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "tint",
+                    "tinjon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "tinsi",
+                    "tinsimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "tinsisti",
+                    "tinsistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "tinsid",
+                    "tinsiron"
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]

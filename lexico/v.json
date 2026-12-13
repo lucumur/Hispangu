@@ -4,6 +4,113 @@
   "key": "v",
   "entries": [
     {
+      "id": "root-vad",
+      "form": "*VAD-",
+      "gloss": "ir",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "V",
+      "section": "sec-v",
+      "etymology": "< Lat. vādere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-vaire",
+          "form": "vaire",
+          "gloss": "ir, andar",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-vad\">VAD</a>",
+          "analysis_text": "VAD",
+          "refs": [
+            {
+              "id": "root-vad",
+              "label": "*VAD-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< vādere > *va(d)ere; 3.ª sg. vait. Pret. vòi < *vadui > vaui.",
+            "Romance: fr. ant. vait, esp. va (formas de vādere en el presente de ir)."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "vau",
+                    "vaimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "vais",
+                    "vaitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "vait",
+                    "vaun"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "vòi",
+                    "vaumos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "vausti",
+                    "vaustis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "vauid",
+                    "vauiron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-vel",
       "form": "*VEL-",
       "gloss": "querer",
@@ -237,6 +344,70 @@
           "notes": [
             "3.ª sg. vent (< venit), con -t conservada por ser monosílaba (véase esdre).",
             "Romance: it. venire, esp. venir."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "vènjo",
+                    "vènmos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "vèns",
+                    "vèntz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "vènt",
+                    "vènjon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "veni",
+                    "venimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "venisti",
+                    "venistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "venid",
+                    "veniron"
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]
@@ -506,6 +677,70 @@
           "notes": [
             "1.ª sg. vijo, 3.ª sg. víed (< videt): polisílaba, -t > -d (véase fonología, -t final).",
             "Romance: esp. ant. veer, fr. voir."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "viẑo",
+                    "viemos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "víes",
+                    "vietz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "víed",
+                    "viẑon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "viẑi",
+                    "viẑimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "viẑisti",
+                    "viẑistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "viẑid",
+                    "viẑiron"
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]
@@ -606,7 +841,7 @@
       "words": [
         {
           "id": "lexeme-vivre",
-          "form": "vivre",
+          "form": "vîre",
           "gloss": "vivir",
           "analysis_html": "VIV-",
           "analysis_text": "VIV-",
@@ -616,7 +851,72 @@
             "acciones corporales"
           ],
           "notes": [
+            "Forma anterior: vivre.",
             "Romance: fr. vivre."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "vio",
+                    "vîmos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "vîs",
+                    "vîtz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "vît",
+                    "vion"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "vivi",
+                    "vivimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "vivisti",
+                    "vivistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "vivid",
+                    "viviron"
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]

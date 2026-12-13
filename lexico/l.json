@@ -153,6 +153,113 @@
       ]
     },
     {
+      "id": "root-leg",
+      "form": "*LEG-",
+      "gloss": "leer, recoger",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "L",
+      "section": "sec-l",
+      "etymology": "< Lat. legere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-lere",
+          "form": "lêre",
+          "gloss": "leer",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-leg\">LEG</a>",
+          "analysis_text": "LEG",
+          "refs": [
+            {
+              "id": "root-leg",
+              "label": "*LEG-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< legere; 3.ª sg. leit. Pret. sigmático lexi (< lēxī analógico).",
+            "Romance: fr. lire, it. leggere; pret. it. lessi."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "leo",
+                    "leimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "leis",
+                    "leitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "leit",
+                    "leon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "lexi",
+                    "leximos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "lexisti",
+                    "lexistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "lexid",
+                    "lexiron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-levir",
       "form": "*LEVIR-",
       "gloss": "cuñado",
@@ -335,6 +442,113 @@
       ]
     },
     {
+      "id": "root-luc",
+      "form": "*LUC-",
+      "gloss": "lucir",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "L",
+      "section": "sec-l",
+      "etymology": "< Lat. lūcēre",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-luire",
+          "form": "luire",
+          "gloss": "lucir, brillar",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-luc\">LUC</a>",
+          "analysis_text": "LUC",
+          "refs": [
+            {
+              "id": "root-luc",
+              "label": "*LUC-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< *lúcere (por lūcēre) > *luc're (véase fonología, -c'r-). 1.ª sg. luĉo. Pret. luxi < lūxī.",
+            "Romance: fr. luire."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "luĉo",
+                    "luimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "luis",
+                    "luitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "luit",
+                    "luĉon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "luxi",
+                    "luximos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "luxisti",
+                    "luxistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "luxid",
+                    "luxiron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-luct",
       "form": "*LUCT-",
       "gloss": "luchar",
@@ -393,7 +607,7 @@
       "words": [
         {
           "id": "lexeme-lure",
-          "form": "lure",
+          "form": "lùre",
           "gloss": "jugar",
           "analysis_html": "LUD-",
           "analysis_text": "LUD-",
@@ -403,7 +617,72 @@
             "acciones"
           ],
           "notes": [
+            "Forma anterior: lure.",
             "Sin paralelo romance: lūdere fue sustituido por iocārī (esp. jugar). Divergente."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "lujo",
+                    "luimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "luis",
+                    "luitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "luit",
+                    "lujon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "lusi",
+                    "lusimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "lusisti",
+                    "lusistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "lusid",
+                    "lusiron"
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]

@@ -4,6 +4,113 @@
   "key": "f",
   "entries": [
     {
+      "id": "root-fac",
+      "form": "*FAC-",
+      "gloss": "hacer",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "F",
+      "section": "sec-f",
+      "etymology": "< Lat. facere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-faire",
+          "form": "faire",
+          "gloss": "hacer",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-fac\">FAC</a>",
+          "analysis_text": "FAC",
+          "refs": [
+            {
+              "id": "root-fac",
+              "label": "*FAC-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< facere > *fac're, síncopa y yod (véase fonología, -c'r-). 1.ª sg. faigo. Pret. feci < fēcī.",
+            "Romance: fr. faire, occ. faire; pret. it. feci."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "faigo",
+                    "faimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "fais",
+                    "faitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "fait",
+                    "faigon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "feci",
+                    "fecimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "fecisti",
+                    "fecistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "fecid",
+                    "feciron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-fer",
       "form": "*FER-",
       "gloss": "llevar",
@@ -164,6 +271,158 @@
                   "celdas": [
                     "ferud",
                     "feruron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root-fi",
+      "form": "*FI-",
+      "gloss": "hacerse",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "F",
+      "section": "sec-f",
+      "etymology": "< Lat. fierī",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-fire-fieri",
+          "form": "fire",
+          "gloss": "hacerse, volverse",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-fi\">FI</a>",
+          "analysis_text": "FI",
+          "refs": [
+            {
+              "id": "root-fi",
+              "label": "*FI-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< fierī; presente monosílabo (fio, fis, fit). Pretérito deponente, aún sin fijar.",
+            "Romance: sin continuadores populares de fierī. Divergente."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "fio",
+                    "fimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "fis",
+                    "fitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "fit",
+                    "fion"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root-fid",
+      "form": "*FID-",
+      "gloss": "confiar",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "F",
+      "section": "sec-f",
+      "etymology": "< Lat. fīdere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-fire-fidere",
+          "form": "fìre",
+          "gloss": "confiar",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-fid\">FID</a>",
+          "analysis_text": "FID",
+          "refs": [
+            {
+              "id": "root-fid",
+              "label": "*FID-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< fīdere, con caída de la d. Pretérito aún sin fijar (fīdere es semideponente).",
+            "Romance: esp. fiar, it. fidare (< *fīdāre)."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "fijo",
+                    "fiemos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "fís",
+                    "fietz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "ft",
+                    "fien"
                   ]
                 }
               ]
@@ -482,6 +741,113 @@
       ]
     },
     {
+      "id": "root-frang",
+      "form": "*FRANG-",
+      "gloss": "romper",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "F",
+      "section": "sec-f",
+      "etymology": "< Lat. frangere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-franjere",
+          "form": "franjere",
+          "gloss": "romper",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-frang\">FRANG</a>",
+          "analysis_text": "FRANG",
+          "refs": [
+            {
+              "id": "root-frang",
+              "label": "*FRANG-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< frangere; 1.ª sg. frango. Pret. analógico fraxi.",
+            "Romance: it. frangere, esp. ant. frañer."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "frango",
+                    "franjimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "frains",
+                    "franjitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "fraint",
+                    "franjon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "fraxi",
+                    "fraximos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "fraxisti",
+                    "fraxistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "fraxid",
+                    "fraxiron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-frat-r",
       "form": "*FRAT-R",
       "gloss": "hermano",
@@ -557,6 +923,113 @@
           "notes": [
             "-olla por analogía (cf. sorolla). Término poco común en romance.",
             "Sin paralelo romance. Divergente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root-frig",
+      "form": "*FRIG-",
+      "gloss": "freír",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "F",
+      "section": "sec-f",
+      "etymology": "< Lat. frīgere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-frire",
+          "form": "frìre",
+          "gloss": "freír",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-frig\">FRIG</a>",
+          "analysis_text": "FRIG",
+          "refs": [
+            {
+              "id": "root-frig",
+              "label": "*FRIG-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< frīgere > *frig're, yod que se funde con la i. Pret. frixi < frīxī.",
+            "Romance: fr. frire, esp. freír."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "frio",
+                    "frimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "fris",
+                    "fritz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "frit",
+                    "frion"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "frixi",
+                    "friximos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "frixisti",
+                    "frixistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "frixid",
+                    "frixiron"
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]

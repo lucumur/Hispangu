@@ -3912,8 +3912,9 @@
           "n": 5,
           "concepto": "saber",
           "en": "to know",
-          "vocablo_ids": [],
-          "forma": "saure",
+          "vocablo_ids": [
+            "lexeme-saure"
+          ],
           "presente": [
             "saipo",
             "saus",
@@ -3959,8 +3960,9 @@
           "n": 7,
           "concepto": "ir (andar)",
           "en": "to go",
-          "vocablo_ids": [],
-          "forma": "vaire",
+          "vocablo_ids": [
+            "lexeme-vaire"
+          ],
           "presente": [
             "vau",
             "vais",
@@ -3998,8 +4000,9 @@
           "n": 9,
           "concepto": "leer",
           "en": "to read",
-          "vocablo_ids": [],
-          "forma": "lêre",
+          "vocablo_ids": [
+            "lexeme-lere"
+          ],
           "presente": [
             "leo",
             "leis",
@@ -4021,8 +4024,9 @@
           "n": 10,
           "concepto": "regir",
           "en": "to rule",
-          "vocablo_ids": [],
-          "forma": "reire",
+          "vocablo_ids": [
+            "lexeme-reire"
+          ],
           "presente": [
             "reo",
             "reis",
@@ -4044,8 +4048,9 @@
           "n": 11,
           "concepto": "gustar, agradar",
           "en": "to please",
-          "vocablo_ids": [],
-          "forma": "plaire",
+          "vocablo_ids": [
+            "lexeme-plaire"
+          ],
           "presente": [
             "plaĉo",
             "plais",
@@ -4067,8 +4072,9 @@
           "n": 12,
           "concepto": "llover",
           "en": "to rain",
-          "vocablo_ids": [],
-          "forma": "plure",
+          "vocablo_ids": [
+            "lexeme-plure"
+          ],
           "presente": [
             "",
             "",
@@ -4114,8 +4120,9 @@
           "n": 14,
           "concepto": "comer",
           "en": "to eat",
-          "vocablo_ids": [],
-          "forma": "eire",
+          "vocablo_ids": [
+            "lexeme-eire"
+          ],
           "presente": [
             "esco",
             "eis",
@@ -4129,8 +4136,9 @@
           "n": 15,
           "concepto": "hacer",
           "en": "to do, to make",
-          "vocablo_ids": [],
-          "forma": "faire",
+          "vocablo_ids": [
+            "lexeme-faire"
+          ],
           "presente": [
             "faigo",
             "fais",
@@ -4152,8 +4160,9 @@
           "n": 16,
           "concepto": "hacerse, volverse",
           "en": "to become",
-          "vocablo_ids": [],
-          "forma": "fire",
+          "vocablo_ids": [
+            "lexeme-fire-fieri"
+          ],
           "presente": [
             "fio",
             "fis",
@@ -4167,8 +4176,9 @@
           "n": 17,
           "concepto": "escribir",
           "en": "to write",
-          "vocablo_ids": [],
-          "forma": "scriure",
+          "vocablo_ids": [
+            "lexeme-scriure"
+          ],
           "presente": [
             "scrivo",
             "scrius",
@@ -4214,8 +4224,9 @@
           "n": 19,
           "concepto": "callar",
           "en": "to be silent",
-          "vocablo_ids": [],
-          "forma": "taire",
+          "vocablo_ids": [
+            "lexeme-taire"
+          ],
           "presente": [
             "taĉo",
             "tais",
@@ -4237,8 +4248,9 @@
           "n": 20,
           "concepto": "lucir, brillar",
           "en": "to shine",
-          "vocablo_ids": [],
-          "forma": "luire",
+          "vocablo_ids": [
+            "lexeme-luire"
+          ],
           "presente": [
             "luĉo",
             "luis",
@@ -4260,8 +4272,9 @@
           "n": 21,
           "concepto": "dañar, perjudicar",
           "en": "to harm",
-          "vocablo_ids": [],
-          "forma": "noire",
+          "vocablo_ids": [
+            "lexeme-noire"
+          ],
           "presente": [
             "noĉo",
             "nois",
@@ -4283,8 +4296,9 @@
           "n": 22,
           "concepto": "cocer",
           "en": "to cook",
-          "vocablo_ids": [],
-          "forma": "coire",
+          "vocablo_ids": [
+            "lexeme-coire"
+          ],
           "presente": [
             "côgo",
             "cois",
@@ -4306,8 +4320,9 @@
           "n": 23,
           "concepto": "conducir, llevar",
           "en": "to lead",
-          "vocablo_ids": [],
-          "forma": "duire",
+          "vocablo_ids": [
+            "lexeme-duire"
+          ],
           "presente": [
             "dugo",
             "duis",
@@ -4329,8 +4344,9 @@
           "n": 24,
           "concepto": "yacer",
           "en": "to lie (down)",
-          "vocablo_ids": [],
-          "forma": "jaire",
+          "vocablo_ids": [
+            "lexeme-jaire"
+          ],
           "presente": [
             "jaĉo",
             "jais",
@@ -4352,8 +4368,9 @@
           "n": 25,
           "concepto": "creer",
           "en": "to believe",
-          "vocablo_ids": [],
-          "forma": "crêre",
+          "vocablo_ids": [
+            "lexeme-crere"
+          ],
           "presente": [
             "creo",
             "creis",
@@ -4375,8 +4392,9 @@
           "n": 26,
           "concepto": "raer",
           "en": "to scrape",
-          "vocablo_ids": [],
-          "forma": "raire",
+          "vocablo_ids": [
+            "lexeme-raire"
+          ],
           "presente": [
             "rau",
             "rais",
@@ -4398,8 +4416,9 @@
           "n": 27,
           "concepto": "roer",
           "en": "to gnaw",
-          "vocablo_ids": [],
-          "forma": "roire",
+          "vocablo_ids": [
+            "lexeme-roire"
+          ],
           "presente": [
             "rou",
             "rois",
@@ -4413,8 +4432,9 @@
           "n": 28,
           "concepto": "cerrar",
           "en": "to close",
-          "vocablo_ids": [],
-          "forma": "claure",
+          "vocablo_ids": [
+            "lexeme-claure"
+          ],
           "presente": [
             "clôjo",
             "clôis",
@@ -4436,8 +4456,9 @@
           "n": 29,
           "concepto": "ceder, irse",
           "en": "to yield, to go away",
-          "vocablo_ids": [],
-          "forma": "cêre",
+          "vocablo_ids": [
+            "lexeme-cere"
+          ],
           "presente": [
             "ceo",
             "ceis",
@@ -4459,8 +4480,9 @@
           "n": 30,
           "concepto": "aplaudir",
           "en": "to applaud",
-          "vocablo_ids": [],
-          "forma": "plaure",
+          "vocablo_ids": [
+            "lexeme-plaure"
+          ],
           "presente": [
             "plôjo",
             "plôis",
@@ -4482,8 +4504,9 @@
           "n": 31,
           "concepto": "jugar",
           "en": "to play",
-          "vocablo_ids": [],
-          "forma": "lùre",
+          "vocablo_ids": [
+            "lexeme-lure"
+          ],
           "presente": [
             "lujo",
             "luis",
@@ -4505,8 +4528,9 @@
           "n": 32,
           "concepto": "confiar",
           "en": "to trust",
-          "vocablo_ids": [],
-          "forma": "fìre",
+          "vocablo_ids": [
+            "lexeme-fire-fidere"
+          ],
           "presente": [
             "fijo",
             "fís",
@@ -4544,8 +4568,9 @@
           "n": 34,
           "concepto": "estar sentado",
           "en": "to sit",
-          "vocablo_ids": [],
-          "forma": "sêre",
+          "vocablo_ids": [
+            "lexeme-seire"
+          ],
           "presente": [
             "sejo",
             "sês",
@@ -4591,8 +4616,9 @@
           "n": 36,
           "concepto": "alegrarse",
           "en": "to rejoice",
-          "vocablo_ids": [],
-          "forma": "gaure",
+          "vocablo_ids": [
+            "lexeme-gaure"
+          ],
           "presente": [
             "gôjo",
             "gôis",
@@ -4614,8 +4640,9 @@
           "n": 37,
           "concepto": "aplicarse, estudiar",
           "en": "to strive, to study",
-          "vocablo_ids": [],
-          "forma": "stùre",
+          "vocablo_ids": [
+            "lexeme-sture"
+          ],
           "presente": [
             "stujo",
             "stúes",
@@ -4637,8 +4664,9 @@
           "n": 38,
           "concepto": "morder",
           "en": "to bite",
-          "vocablo_ids": [],
-          "forma": "mórdere",
+          "vocablo_ids": [
+            "lexeme-mordere"
+          ],
           "presente": [
             "mordo",
             "mordes",
@@ -4660,8 +4688,9 @@
           "n": 39,
           "concepto": "colgar",
           "en": "to hang",
-          "vocablo_ids": [],
-          "forma": "péndere",
+          "vocablo_ids": [
+            "lexeme-pendere"
+          ],
           "presente": [
             "pendo",
             "pendes",
@@ -4683,8 +4712,9 @@
           "n": 40,
           "concepto": "hacer, conducir",
           "en": "to do, to drive",
-          "vocablo_ids": [],
-          "forma": "aire",
+          "vocablo_ids": [
+            "lexeme-aire"
+          ],
           "presente": [
             "aĝo",
             "ais",
@@ -4706,8 +4736,9 @@
           "n": 41,
           "concepto": "freír",
           "en": "to fry",
-          "vocablo_ids": [],
-          "forma": "frìre",
+          "vocablo_ids": [
+            "lexeme-frire"
+          ],
           "presente": [
             "frio",
             "fris",
@@ -4729,8 +4760,9 @@
           "n": 42,
           "concepto": "chupar",
           "en": "to suck",
-          "vocablo_ids": [],
-          "forma": "súire",
+          "vocablo_ids": [
+            "lexeme-suire"
+          ],
           "presente": [
             "súo",
             "suis",
@@ -4752,8 +4784,9 @@
           "n": 43,
           "concepto": "llorar, lamentar",
           "en": "to lament",
-          "vocablo_ids": [],
-          "forma": "planjere",
+          "vocablo_ids": [
+            "lexeme-planjere"
+          ],
           "presente": [
             "plango",
             "plains",
@@ -4775,8 +4808,9 @@
           "n": 44,
           "concepto": "ceñir",
           "en": "to gird",
-          "vocablo_ids": [],
-          "forma": "cinjere",
+          "vocablo_ids": [
+            "lexeme-cinjere"
+          ],
           "presente": [
             "cingo",
             "cins",
@@ -4798,8 +4832,9 @@
           "n": 45,
           "concepto": "ungir",
           "en": "to anoint",
-          "vocablo_ids": [],
-          "forma": "unjere",
+          "vocablo_ids": [
+            "lexeme-unjere"
+          ],
           "presente": [
             "ungo",
             "ujns",
@@ -4821,8 +4856,9 @@
           "n": 46,
           "concepto": "surgir, levantarse",
           "en": "to rise",
-          "vocablo_ids": [],
-          "forma": "surjere",
+          "vocablo_ids": [
+            "lexeme-surjere"
+          ],
           "presente": [
             "surgo",
             "surs",
@@ -4844,8 +4880,9 @@
           "n": 47,
           "concepto": "sumergir",
           "en": "to dip, to sink",
-          "vocablo_ids": [],
-          "forma": "merjere",
+          "vocablo_ids": [
+            "lexeme-merjere"
+          ],
           "presente": [
             "mergo",
             "mers",
@@ -4867,8 +4904,9 @@
           "n": 48,
           "concepto": "tocar",
           "en": "to touch",
-          "vocablo_ids": [],
-          "forma": "tanjere",
+          "vocablo_ids": [
+            "lexeme-tanjere"
+          ],
           "presente": [
             "tango",
             "tains",
@@ -4890,8 +4928,9 @@
           "n": 49,
           "concepto": "vivir",
           "en": "to live",
-          "vocablo_ids": [],
-          "forma": "vîre",
+          "vocablo_ids": [
+            "lexeme-vivre"
+          ],
           "presente": [
             "vio",
             "vîs",
@@ -4913,8 +4952,9 @@
           "n": 50,
           "concepto": "oír",
           "en": "to hear",
-          "vocablo_ids": [],
-          "forma": "ôire",
+          "vocablo_ids": [
+            "lexeme-aure"
+          ],
           "presente": [
             "ôjo",
             "ôis",
@@ -4936,8 +4976,9 @@
           "n": 51,
           "concepto": "teñir",
           "en": "to dye",
-          "vocablo_ids": [],
-          "forma": "tinjere",
+          "vocablo_ids": [
+            "lexeme-tinjere"
+          ],
           "presente": [
             "tingo",
             "tins",
@@ -4959,8 +5000,9 @@
           "n": 52,
           "concepto": "romper",
           "en": "to break",
-          "vocablo_ids": [],
-          "forma": "franjere",
+          "vocablo_ids": [
+            "lexeme-franjere"
+          ],
           "presente": [
             "frango",
             "frains",
