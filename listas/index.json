@@ -3961,12 +3961,12 @@
           "vocablo_ids": [],
           "forma": "leire",
           "presente": [
-            "lègo",
-            "lèis",
-            "lèit",
-            "lèimos",
-            "lèitz",
-            "lègun"
+            "leo",
+            "leis",
+            "leit",
+            "leimos",
+            "leitz",
+            "legun"
           ]
         },
         {
@@ -3976,12 +3976,12 @@
           "vocablo_ids": [],
           "forma": "reire",
           "presente": [
-            "règo",
-            "rèis",
-            "rèit",
-            "rèimos",
-            "rèitz",
-            "règun"
+            "reo",
+            "reis",
+            "reit",
+            "reimos",
+            "reitz",
+            "regun"
           ]
         },
         {
@@ -4022,7 +4022,7 @@
             "lexeme-caire"
           ],
           "presente": [
-            "cajo",
+            "cau",
             "cais",
             "cait",
             "caimos",
@@ -4210,6 +4210,450 @@
             "jaimos",
             "jaitz",
             "jazen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sincopa-dere-gere",
+      "titulo": "Verbos en -dere, -gere, -ngere",
+      "descripcion": "Infinitivo, 1.ª sg. y 3.ª sg. del presente dados por Cesar (13-dic-2026) para los verbos en -děre, -dēre, -gěre y -ngere; las demás personas quedan vacías. Los -gēre se perdieron en romance y pasaron a -gěre.",
+      "items": [
+        {
+          "n": 1,
+          "concepto": "caer (-děre)",
+          "en": "to fall",
+          "vocablo_ids": [
+            "lexeme-caire"
+          ],
+          "presente": [
+            "cau",
+            "",
+            "cait",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 2,
+          "concepto": "creer (-děre)",
+          "en": "to believe",
+          "vocablo_ids": [],
+          "forma": "creire",
+          "presente": [
+            "creu",
+            "",
+            "creit",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 3,
+          "concepto": "ir (-děre)",
+          "en": "to go",
+          "vocablo_ids": [],
+          "forma": "vaire",
+          "presente": [
+            "vau",
+            "",
+            "vait",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 4,
+          "concepto": "comer (-děre)",
+          "en": "to eat",
+          "vocablo_ids": [],
+          "forma": "eire",
+          "presente": [
+            "eu",
+            "",
+            "eit",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 5,
+          "concepto": "raer (-děre)",
+          "en": "to scrape",
+          "vocablo_ids": [],
+          "forma": "raire",
+          "presente": [
+            "rau",
+            "",
+            "rait",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 6,
+          "concepto": "roer (-děre)",
+          "en": "to gnaw",
+          "vocablo_ids": [],
+          "forma": "roire",
+          "presente": [
+            "rou",
+            "",
+            "roit",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 7,
+          "concepto": "cerrar (-děre)",
+          "en": "to close",
+          "vocablo_ids": [],
+          "forma": "claure",
+          "presente": [
+            "clao",
+            "",
+            "clòit",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 8,
+          "concepto": "ceder, irse (-děre)",
+          "en": "to yield, to go away",
+          "vocablo_ids": [],
+          "forma": "ceire",
+          "presente": [
+            "ceu",
+            "",
+            "ceit",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 9,
+          "concepto": "aplaudir (-děre)",
+          "en": "to applaud",
+          "vocablo_ids": [],
+          "forma": "plaure",
+          "presente": [
+            "plao",
+            "",
+            "plòit",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 10,
+          "concepto": "jugar (-děre)",
+          "en": "to play",
+          "vocablo_ids": [],
+          "forma": "lùre",
+          "presente": [
+            "luo",
+            "",
+            "luit",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 11,
+          "concepto": "confiar (-děre)",
+          "en": "to trust",
+          "vocablo_ids": [],
+          "forma": "fìre",
+          "presente": [
+            "fio",
+            "",
+            "fìt",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 12,
+          "concepto": "ver (-dēre)",
+          "en": "to see",
+          "vocablo_ids": [
+            "lexeme-viere"
+          ],
+          "presente": [
+            "vijo",
+            "",
+            "víed",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 13,
+          "concepto": "estar sentado (-dēre)",
+          "en": "to sit",
+          "vocablo_ids": [],
+          "forma": "sêre",
+          "presente": [
+            "sejo",
+            "",
+            "set",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 14,
+          "concepto": "reír (-dēre)",
+          "en": "to laugh",
+          "vocablo_ids": [],
+          "forma": "riere",
+          "presente": [
+            "rijo",
+            "",
+            "ríed",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 15,
+          "concepto": "alegrarse (-dēre)",
+          "en": "to rejoice",
+          "vocablo_ids": [],
+          "forma": "gaure",
+          "presente": [
+            "gao",
+            "",
+            "gòit",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 16,
+          "concepto": "aplicarse, estudiar (-dēre)",
+          "en": "to strive, to study",
+          "vocablo_ids": [],
+          "forma": "stùre",
+          "presente": [
+            "stujo",
+            "",
+            "stúed",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 17,
+          "concepto": "morder (-dēre)",
+          "en": "to bite",
+          "vocablo_ids": [],
+          "forma": "mórdere",
+          "presente": [
+            "mordo",
+            "",
+            "morded",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 18,
+          "concepto": "colgar (-dēre)",
+          "en": "to hang",
+          "vocablo_ids": [],
+          "forma": "péndere",
+          "presente": [
+            "pendo",
+            "",
+            "pended",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 19,
+          "concepto": "leer (-gěre)",
+          "en": "to read",
+          "vocablo_ids": [],
+          "forma": "leire",
+          "presente": [
+            "leo",
+            "",
+            "leit",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 20,
+          "concepto": "regir (-gěre)",
+          "en": "to rule",
+          "vocablo_ids": [],
+          "forma": "reire",
+          "presente": [
+            "reo",
+            "",
+            "reit",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 21,
+          "concepto": "hacer, conducir (-gěre)",
+          "en": "to do, to drive",
+          "vocablo_ids": [],
+          "forma": "aire",
+          "presente": [
+            "ao",
+            "",
+            "ait",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 22,
+          "concepto": "freír (-gěre)",
+          "en": "to fry",
+          "vocablo_ids": [],
+          "forma": "frìre",
+          "presente": [
+            "frio",
+            "",
+            "frit",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 23,
+          "concepto": "chupar (-gěre)",
+          "en": "to suck",
+          "vocablo_ids": [],
+          "forma": "súire",
+          "presente": [
+            "súo",
+            "",
+            "suit",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 24,
+          "concepto": "llorar, lamentar (-ngere)",
+          "en": "to lament",
+          "vocablo_ids": [],
+          "forma": "plangre",
+          "presente": [
+            "planjo",
+            "",
+            "plaint",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 25,
+          "concepto": "ceñir (-ngere)",
+          "en": "to gird",
+          "vocablo_ids": [],
+          "forma": "cingre",
+          "presente": [
+            "cinjo",
+            "",
+            "cînt",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 26,
+          "concepto": "ungir (-ngere)",
+          "en": "to anoint",
+          "vocablo_ids": [],
+          "forma": "ungre",
+          "presente": [
+            "unjo",
+            "",
+            "unt",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 27,
+          "concepto": "surgir, levantarse (-ngere)",
+          "en": "to rise",
+          "vocablo_ids": [],
+          "forma": "surgre",
+          "presente": [
+            "surjo",
+            "",
+            "surt",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 28,
+          "concepto": "sumergir (-ngere)",
+          "en": "to dip, to sink",
+          "vocablo_ids": [],
+          "forma": "mergre",
+          "presente": [
+            "merjo",
+            "",
+            "meirt",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "n": 29,
+          "concepto": "tocar (-ngere)",
+          "en": "to touch",
+          "vocablo_ids": [],
+          "forma": "tangre",
+          "presente": [
+            "tanjo",
+            "",
+            "taint",
+            "",
+            "",
+            ""
           ]
         }
       ]
