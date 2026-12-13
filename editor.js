@@ -1415,7 +1415,7 @@
       var opt = function (w) { return w.form + '  ·  ' + w.gloss + '  [' + w.id + ']'; };
       var dl = datalist(idx.words.map(opt));
       var fC = textInput(it.concepto, { required: true }), fE = textInput(it.en);
-      var fF = textInput(it.forma || '', { class: 'ce-mono', placeholder: 'Solo si aún no hay vocablo' }), fP = textInput((it.presente || []).join(', '), { class: 'ce-mono', placeholder: '1sg, 2sg, 3sg, 1pl, 2pl, 3pl' }), fT = textInput((it.preterito || []).join(', '), { class: 'ce-mono', placeholder: '1sg, 2sg, 3sg, 1pl, 2pl, 3pl' }), fD = textInput((it.derivados || []).join(', '), { class: 'ce-mono', placeholder: 'derivados que aún no están en el léxico' });
+      var fF = textInput(it.forma || '', { class: 'ce-mono', placeholder: 'Solo si aún no hay vocablo' }), fP = textInput((it.presente || []).join(', '), { class: 'ce-mono', placeholder: '1sg, 2sg, 3sg, 1pl, 2pl, 3pl' }), fT = textInput((it.preterito || []).join(', '), { class: 'ce-mono', placeholder: '1sg, 2sg, 3sg, 1pl, 2pl, 3pl' }), fPa = textInput(it.participio || '', { class: 'ce-mono' }), fD = textInput((it.derivados || []).join(', '), { class: 'ce-mono', placeholder: 'derivados que aún no están en el léxico' });
       var rowsBox = el('div', { style: 'display:grid;gap:6px' });
       function addRow(id) {
         var inp = textInput(id && byId[id] ? opt(byId[id]) : (id || ''), { list: dl, placeholder: 'Escribe la forma o la glosa y elige de la lista', class: 'ce-mono' });
@@ -1431,7 +1431,7 @@
           el('div', {}, [btn('+ Otro vocablo', function () { addRow('').focus(); })]),
           el('small', { text: 'Solo vocablos que ya existen en el léxico. Déjalo vacío si aún no hay traducción.' + (auto.length && !ids.length ? ' Ahora se muestra por coincidencia de glosa: ' + auto.map(function (w) { return w.form; }).join(', ') + '. Enlázalo para fijarlo.' : '') })]),
         el('div', { class: 'ce-row' }, [field('Forma propuesta (sin vocablo)', fF), field('Presente (6 formas, separadas por comas; opcional)', fP)]),
-        el('div', { class: 'ce-row' }, [field('Pretérito (6 formas, separadas por comas; opcional)', fT), field('Derivados propuestos (separados por comas; los del léxico salen solos por la raíz)', fD)])
+        el('div', { class: 'ce-row' }, [field('Pretérito (6 formas, separadas por comas; opcional)', fT), field('Participio', fPa), field('Derivados propuestos (separados por comas; los del léxico salen solos por la raíz)', fD)])
       ];
       dialog(isNew ? 'Nuevo concepto en «' + l.titulo + '»' : 'Editar concepto ' + n + ' de «' + l.titulo + '»', body, {
         onDelete: isNew ? null : function () {
@@ -1457,6 +1457,7 @@
           });
           var en = fE.value.trim(), forma = fF.value.trim();
           var pres = fP.value.trim() ? fP.value.split(',').map(function (x) { return x.trim(); }) : [];
+          var part = fPa.value.trim();
           var ders = fD.value.split(',').map(function (x) { return x.trim(); }).filter(Boolean);
           var pret = fT.value.trim() ? fT.value.split(',').map(function (x) { return x.trim(); }) : [];
           if (pret.length && pret.length !== 6) fail('El pretérito debe tener 6 formas separadas por comas (deja vacía la casilla que no conozcas).');
@@ -1473,6 +1474,7 @@
               if (pres.length) x.presente = pres; else delete x.presente;
               if (pret.length) x.preterito = pret; else delete x.preterito;
               if (ders.length) x.derivados = ders; else delete x.derivados;
+              if (part) x.participio = part; else delete x.participio;
               if (!isNew && JSON.stringify(x) === before) fail('No hay cambios que guardar.');
               return { files: { 'listas/index.json': cur }, message: 'Listas: ' + (isNew ? 'añadir ' : 'editar ') + c + ' (' + cl.titulo + ')', after: reload };
             });
