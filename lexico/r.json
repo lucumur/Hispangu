@@ -99,6 +99,21 @@
                   ]
                 }
               ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "rasso"
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -296,6 +311,21 @@
                   ]
                 }
               ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "reito"
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -395,6 +425,21 @@
                   "celdas": [
                     "risid",
                     "risiron"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "risso"
                   ]
                 }
               ]
@@ -509,6 +554,21 @@
                   "celdas": [
                     "roit",
                     "roun"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "roito"
                   ]
                 }
               ]

@@ -4,6 +4,128 @@
   "key": "h",
   "entries": [
     {
+      "id": "root-hab",
+      "form": "*HAB-",
+      "gloss": "tener",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "H",
+      "section": "sec-h",
+      "etymology": "< Lat. habēre",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-aire-habere",
+          "form": "aire",
+          "gloss": "haber, tener",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-hab\">HAB</a>",
+          "analysis_text": "HAB",
+          "refs": [
+            {
+              "id": "root-hab",
+              "label": "*HAB-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< habēre, con b > u ante consonante; 1.ª sg. au (< *hao). Pret. ôvi < habuī, con metátesis de la u (ô).",
+            "Romance: port. haver, pret. houve (< habuī); fr. avoir."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "au",
+                    "aumos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "ais",
+                    "autz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "ait",
+                    "aun"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "ôvi",
+                    "ômos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "ôsti",
+                    "ôstis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "ôud",
+                    "ôron"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "ôito"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-herb",
       "form": "*HERB-",
       "gloss": "hierba",

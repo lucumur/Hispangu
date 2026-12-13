@@ -4737,20 +4737,20 @@
             "lexeme-aire"
           ],
           "presente": [
-            "aĝo",
+            "ajo",
             "ais",
             "ait",
             "aimos",
             "aitz",
-            "aĝon"
+            "ajon"
           ],
           "preterito": [
-            "eĝi",
-            "eĝisti",
-            "eĝid",
-            "eĝimos",
-            "eĝistis",
-            "eĝiron"
+            "eji",
+            "ejisti",
+            "ejid",
+            "ejimos",
+            "ejistis",
+            "ejiron"
           ],
           "participio": "aito"
         },
@@ -4987,22 +4987,21 @@
             "lexeme-aure"
           ],
           "presente": [
-            "ôjo",
+            "ôvo",
             "ôis",
             "ôit",
             "ôimos",
-            "ôitz",
-            "ôjon"
+            "ôvitz",
+            "ôvon"
           ],
           "preterito": [
-            "auvi",
-            "auvisti",
-            "auvid",
-            "auvimos",
-            "auvistis",
-            "auviron"
-          ],
-          "participio": "auvido"
+            "ôi",
+            "ôisti",
+            "ôid",
+            "ôímos",
+            "ôistis",
+            "ôiron"
+          ]
         },
         {
           "n": 50,
@@ -5053,6 +5052,56 @@
             "fraxiron"
           ],
           "participio": "fraito"
+        },
+        {
+          "n": 52,
+          "concepto": "haber, tener",
+          "en": "to have",
+          "vocablo_ids": [
+            "lexeme-aire-habere"
+          ],
+          "presente": [
+            "au",
+            "ais",
+            "ait",
+            "aumos",
+            "autz",
+            "aun"
+          ],
+          "preterito": [
+            "ôvi",
+            "ôsti",
+            "ôud",
+            "ômos",
+            "ôstis",
+            "ôron"
+          ],
+          "participio": "ôito"
+        },
+        {
+          "n": 53,
+          "concepto": "atreverse, osar",
+          "en": "to dare",
+          "vocablo_ids": [
+            "lexeme-oire-audere"
+          ],
+          "presente": [
+            "ôjo",
+            "ôjes",
+            "ôjed",
+            "ôjemos",
+            "ôjetz",
+            "ôjon"
+          ],
+          "preterito": [
+            "ôsi",
+            "ôsisti",
+            "ôsid",
+            "ôsimos",
+            "ôsistis",
+            "ôsiron"
+          ],
+          "participio": "ôsso"
         }
       ]
     }

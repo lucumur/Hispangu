@@ -105,6 +105,21 @@
                   ]
                 }
               ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "taito"
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -209,6 +224,21 @@
                   "celdas": [
                     "tansid",
                     "tansiron"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "taito"
                   ]
                 }
               ]
@@ -489,6 +519,21 @@
                   "celdas": [
                     "tinsid",
                     "tinsiron"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "tinto"
                   ]
                 }
               ]

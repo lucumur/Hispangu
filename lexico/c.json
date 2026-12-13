@@ -100,6 +100,21 @@
                   ]
                 }
               ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "casso"
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -704,6 +719,21 @@
                   ]
                 }
               ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "cesso"
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -885,6 +915,21 @@
                   ]
                 }
               ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "cinto"
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -992,6 +1037,21 @@
                   ]
                 }
               ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "clausso"
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -1096,6 +1156,21 @@
                   "celdas": [
                     "cocid",
                     "cociron"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "coito"
                   ]
                 }
               ]
@@ -1478,7 +1553,7 @@
             "acciones"
           ],
           "notes": [
-            "< crēdere, con caída de la d. Pret. creẑi (ẑ < d).",
+            "< crēdere, con caída de la d. Pret. crei, part. creito.",
             "Romance: fr. croire, esp. creer."
           ],
           "paradigmas": [
@@ -1524,22 +1599,37 @@
                 {
                   "etiqueta": "1",
                   "celdas": [
-                    "creẑi",
-                    "creẑimos"
+                    "crei",
+                    "creimos"
                   ]
                 },
                 {
                   "etiqueta": "2",
                   "celdas": [
-                    "creẑisti",
-                    "creẑistis"
+                    "creisti",
+                    "creistis"
                   ]
                 },
                 {
                   "etiqueta": "3",
                   "celdas": [
-                    "creẑid",
-                    "creẑiron"
+                    "creud",
+                    "creiron"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "creito"
                   ]
                 }
               ]

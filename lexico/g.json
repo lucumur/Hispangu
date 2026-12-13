@@ -77,7 +77,7 @@
             "acciones"
           ],
           "notes": [
-            "< *gáud're, síncopa; presente en ôj-/ôi- (gôjo). Pret. gauẑi (ẑ < d).",
+            "< *gáud're, síncopa; presente en ôj-/ôi- (gôjo). Pret. gauvi, part. gausto.",
             "Romance: fr. jouir (< *gaudīre)."
           ],
           "paradigmas": [
@@ -123,22 +123,37 @@
                 {
                   "etiqueta": "1",
                   "celdas": [
-                    "gauẑi",
-                    "gauẑimos"
+                    "gauvi",
+                    "gauvimos"
                   ]
                 },
                 {
                   "etiqueta": "2",
                   "celdas": [
-                    "gauẑisti",
-                    "gauẑistis"
+                    "gauvisti",
+                    "gauvistis"
                   ]
                 },
                 {
                   "etiqueta": "3",
                   "celdas": [
-                    "gauẑid",
-                    "gauẑiron"
+                    "gauvid",
+                    "gauviron"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "gausto"
                   ]
                 }
               ]

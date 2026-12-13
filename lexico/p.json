@@ -561,6 +561,21 @@
                   ]
                 }
               ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "penso"
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -817,6 +832,21 @@
                   ]
                 }
               ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "plaito"
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -1000,6 +1030,21 @@
                   ]
                 }
               ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "plainto"
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -1104,6 +1149,21 @@
                   "celdas": [
                     "plausid",
                     "plausiron"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "plausso"
                   ]
                 }
               ]
@@ -1387,6 +1447,21 @@
                   ]
                 }
               ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "pluito"
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -1492,6 +1567,21 @@
                   "celdas": [
                     "pôsid",
                     "pôsiron"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "posto"
                   ]
                 }
               ]

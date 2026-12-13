@@ -74,6 +74,21 @@
                   ]
                 }
               ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "esto"
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -343,7 +358,22 @@
                   "etiqueta": "3",
                   "celdas": [
                     "fuit",
-                    "furon"
+                    "fuiron"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "fuido"
                   ]
                 }
               ]

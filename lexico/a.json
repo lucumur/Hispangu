@@ -25,7 +25,7 @@
       "words": [
         {
           "id": "lexeme-aire",
-          "form": "aire",
+          "form": "ajere",
           "gloss": "hacer, conducir",
           "analysis_html": "<a class=\"morph-link\" href=\"#root-ag\">AG</a>",
           "analysis_text": "AG",
@@ -40,7 +40,8 @@
             "acciones"
           ],
           "notes": [
-            "< agere > *ag're, g ante r vocalizada en yod. 1.ª sg. aĝo. Pret. eĝi < ēgī.",
+            "Forma anterior: aire.",
+            "< agere, sin síncopa; 1.ª sg. ajo. Pret. eji < ēgī; part. aito < actum.",
             "Romance: agere se perdió en romance (esp. hacer < facere). Divergente."
           ],
           "paradigmas": [
@@ -55,7 +56,7 @@
                 {
                   "etiqueta": "1",
                   "celdas": [
-                    "aĝo",
+                    "ajo",
                     "aimos"
                   ]
                 },
@@ -70,7 +71,7 @@
                   "etiqueta": "3",
                   "celdas": [
                     "ait",
-                    "aĝon"
+                    "ajon"
                   ]
                 }
               ]
@@ -86,22 +87,37 @@
                 {
                   "etiqueta": "1",
                   "celdas": [
-                    "eĝi",
-                    "eĝimos"
+                    "eji",
+                    "ejimos"
                   ]
                 },
                 {
                   "etiqueta": "2",
                   "celdas": [
-                    "eĝisti",
-                    "eĝistis"
+                    "ejisti",
+                    "ejistis"
                   ]
                 },
                 {
                   "etiqueta": "3",
                   "celdas": [
-                    "eĝid",
-                    "eĝiron"
+                    "ejid",
+                    "ejiron"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "aito"
                   ]
                 }
               ]
@@ -830,7 +846,7 @@
       "words": [
         {
           "id": "lexeme-aure",
-          "form": "ôire",
+          "form": "ôvre",
           "gloss": "oír",
           "analysis_html": "AUD-",
           "analysis_text": "AUD-",
@@ -840,7 +856,7 @@
             "percepción y mente"
           ],
           "notes": [
-            "Forma anterior: aure.",
+            "Forma anterior: ôire (antes aure).",
             "Romance: esp. oír, port. ouvir, it. udire."
           ],
           "paradigmas": [
@@ -855,7 +871,7 @@
                 {
                   "etiqueta": "1",
                   "celdas": [
-                    "ôjo",
+                    "ôvo",
                     "ôimos"
                   ]
                 },
@@ -863,13 +879,120 @@
                   "etiqueta": "2",
                   "celdas": [
                     "ôis",
-                    "ôitz"
+                    "ôvitz"
                   ]
                 },
                 {
                   "etiqueta": "3",
                   "celdas": [
                     "ôit",
+                    "ôvon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "ôi",
+                    "ôímos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "ôisti",
+                    "ôistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "ôid",
+                    "ôiron"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root-aude",
+      "form": "*AUD-",
+      "gloss": "atreverse",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "A",
+      "section": "sec-a",
+      "etymology": "< Lat. audēre",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-oire-audere",
+          "form": "ôire",
+          "gloss": "atreverse, osar",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-aude\">AUD</a>",
+          "analysis_text": "AUD",
+          "refs": [
+            {
+              "id": "root-aude",
+              "label": "*AUD-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< audēre; au > ô; pres. con yod (ôjo), 3.ª sg. polisílaba ôjed. Pret. ôsi y part. ôsso < ausus.",
+            "Romance: esp. osar, fr. oser (< *ausāre)."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "ôjo",
+                    "ôjemos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "ôjes",
+                    "ôjetz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "ôjed",
                     "ôjon"
                   ]
                 }
@@ -886,22 +1009,37 @@
                 {
                   "etiqueta": "1",
                   "celdas": [
-                    "auẑi",
-                    "auẑimos"
+                    "ôsi",
+                    "ôsimos"
                   ]
                 },
                 {
                   "etiqueta": "2",
                   "celdas": [
-                    "auẑisti",
-                    "auẑistis"
+                    "ôsisti",
+                    "ôsistis"
                   ]
                 },
                 {
                   "etiqueta": "3",
                   "celdas": [
-                    "auẑid",
-                    "auẑiron"
+                    "ôsid",
+                    "ôsiron"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "ôsso"
                   ]
                 }
               ]

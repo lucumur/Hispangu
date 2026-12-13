@@ -105,6 +105,21 @@
                   ]
                 }
               ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "vaito"
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -305,6 +320,21 @@
                   ]
                 }
               ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "volto"
+                  ]
+                }
+              ]
             }
           ]
         }
@@ -404,6 +434,21 @@
                   "celdas": [
                     "venid",
                     "veniron"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "vejnto"
                   ]
                 }
               ]
@@ -721,22 +766,37 @@
                 {
                   "etiqueta": "1",
                   "celdas": [
-                    "viẑi",
-                    "viẑimos"
+                    "visi",
+                    "visimos"
                   ]
                 },
                 {
                   "etiqueta": "2",
                   "celdas": [
-                    "viẑisti",
-                    "viẑistis"
+                    "visisti",
+                    "visistis"
                   ]
                 },
                 {
                   "etiqueta": "3",
                   "celdas": [
-                    "viẑid",
-                    "viẑiron"
+                    "visid",
+                    "viseron"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "visso"
                   ]
                 }
               ]
@@ -913,6 +973,21 @@
                   "celdas": [
                     "vivid",
                     "viviron"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "vito"
                   ]
                 }
               ]
