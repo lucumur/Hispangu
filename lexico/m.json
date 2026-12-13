@@ -799,7 +799,7 @@
             "acciones"
           ],
           "notes": [
-            "< mingere; nj = /ɲ/. 1.ª sg. mingo; 1.ª y 2.ª pl. sin síncopa (minjimos). Pret. mixi < mīnxī; part. mixto < mixtum (var. de mictum).",
+            "< mingere; nj = /ɲ/. 1.ª sg. mingo; 1.ª y 2.ª pl. sin síncopa (minjimos). Pret. minsi, part. minso (analógicos, como mersi/merso).",
             "Romance: esp. mear, port. mijar (< *meiāre, de meiere, variante de mingere); el simple mingere solo queda como cultismo (it. mingere)."
           ],
           "paradigmas": [
@@ -830,6 +830,128 @@
                   "celdas": [
                     "mint",
                     "minjon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "minsi",
+                    "minsimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "minsisti",
+                    "minsistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "minsid",
+                    "minsiron"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "minso"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "root-misc",
+      "form": "*MISC-",
+      "gloss": "mezclar",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "M",
+      "section": "sec-m",
+      "etymology": "< Lat. miscēre",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-miscere",
+          "form": "miscere",
+          "gloss": "mezclar",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-misc\">MISC</a>",
+          "analysis_text": "MISC",
+          "refs": [
+            {
+              "id": "root-misc",
+              "label": "*MISC-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< miscēre, sin síncopa. Pret. mixi (sigmático analógico; lat. miscuī); part. mixto < mixtum.",
+            "Romance: it. mescere, esp. ant. mecer (< miscēre); fr. mêler, esp. mezclar (< *misculāre)."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "misco",
+                    "miscimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "miscis",
+                    "miscitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "miscit",
+                    "miscon"
                   ]
                 }
               ]

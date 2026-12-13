@@ -5120,6 +5120,31 @@
             "minjon"
           ],
           "preterito": [
+            "minsi",
+            "minsisti",
+            "minsid",
+            "minsimos",
+            "minsistis",
+            "minsiron"
+          ],
+          "participio": "minso"
+        },
+        {
+          "n": 55,
+          "concepto": "mezclar",
+          "en": "to mix",
+          "vocablo_ids": [
+            "lexeme-miscere"
+          ],
+          "presente": [
+            "misco",
+            "miscis",
+            "miscit",
+            "miscimos",
+            "miscitz",
+            "miscon"
+          ],
+          "preterito": [
             "mixi",
             "mixisti",
             "mixid",
