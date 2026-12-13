@@ -148,6 +148,7 @@
           ],
           "notes": [
             "Atemático: 2sg fèrs < fers, 3sg fèrt < fert, con -t conservada por ser monosílaba, 2pl fèrtz < fertis. Pretérito ferui analógico sobre el tipo -uī, en lugar del supletivo tulī.",
+            "Pretérito supletivo traxi (< trāxī, de trahere), como esp. traer/traje.",
             "Romance: el simple ferre no deja continuadores verbales; solo compuestos cultos (esp. ofrecer, sufrir, referir). Preservado / divergente."
           ],
           "paradigmas": [
@@ -255,22 +256,22 @@
                 {
                   "etiqueta": "1",
                   "celdas": [
-                    "ferui",
-                    "ferumos"
+                    "traxi",
+                    "traximos"
                   ]
                 },
                 {
                   "etiqueta": "2",
                   "celdas": [
-                    "ferusti",
-                    "ferustis"
+                    "traxisti",
+                    "traxistis"
                   ]
                 },
                 {
                   "etiqueta": "3",
                   "celdas": [
-                    "ferud",
-                    "feruron"
+                    "traxid",
+                    "traxiron"
                   ]
                 }
               ]

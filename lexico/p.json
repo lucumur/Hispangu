@@ -1430,6 +1430,7 @@
           ],
           "notes": [
             "< pōnere: pon're > pondre (epéntesis -n'r- > -ndr-); presente con yod analógica en 1sg y 3pl (ponjo, ponjon); pretérito posui < posuī.",
+            "Pretérito pôsi < posuī, con ô compensatoria (cf. esp. ant. pose > puse).",
             "Romance: fr. pondre, cat. pondre (misma epéntesis); esp. puse, port. pus < posuī."
           ],
           "paradigmas": [
@@ -1475,22 +1476,22 @@
                 {
                   "etiqueta": "1",
                   "celdas": [
-                    "posui",
-                    "posumos"
+                    "pôsi",
+                    "pôsimos"
                   ]
                 },
                 {
                   "etiqueta": "2",
                   "celdas": [
-                    "posusti",
-                    "posustis"
+                    "pôsisti",
+                    "pôsistis"
                   ]
                 },
                 {
                   "etiqueta": "3",
                   "celdas": [
-                    "posud",
-                    "posuron"
+                    "pôsid",
+                    "pôsiron"
                   ]
                 }
               ]
