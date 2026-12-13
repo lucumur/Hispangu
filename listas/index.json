@@ -3989,14 +3989,14 @@
           "concepto": "gustar, agradar",
           "en": "to please",
           "vocablo_ids": [],
-          "forma": "plazere",
+          "forma": "plaire",
           "presente": [
             "plajo",
             "plais",
             "plait",
             "plaimos",
             "plaitz",
-            "plazen"
+            "plajen"
           ]
         },
         {
@@ -4120,6 +4120,96 @@
             "vènmos",
             "vèntz",
             "vènjun"
+          ]
+        },
+        {
+          "n": 21,
+          "concepto": "callar",
+          "en": "to be silent",
+          "vocablo_ids": [],
+          "forma": "taire",
+          "presente": [
+            "tajo",
+            "tais",
+            "tait",
+            "taimos",
+            "taitz",
+            "tajen"
+          ]
+        },
+        {
+          "n": 22,
+          "concepto": "lucir, brillar",
+          "en": "to shine",
+          "vocablo_ids": [],
+          "forma": "lujre",
+          "presente": [
+            "lujo",
+            "luis",
+            "luit",
+            "luimos",
+            "luitz",
+            "lujen"
+          ]
+        },
+        {
+          "n": 23,
+          "concepto": "dañar, perjudicar",
+          "en": "to harm",
+          "vocablo_ids": [],
+          "forma": "nojre",
+          "presente": [
+            "nojo",
+            "nois",
+            "noit",
+            "noimos",
+            "noitz",
+            "nojen"
+          ]
+        },
+        {
+          "n": 24,
+          "concepto": "cocer",
+          "en": "to cook",
+          "vocablo_ids": [],
+          "forma": "cojre",
+          "presente": [
+            "cogo",
+            "cois",
+            "coit",
+            "coimos",
+            "coitz",
+            "cogun"
+          ]
+        },
+        {
+          "n": 25,
+          "concepto": "conducir, llevar",
+          "en": "to lead",
+          "vocablo_ids": [],
+          "forma": "dujre",
+          "presente": [
+            "dugo",
+            "duis",
+            "duit",
+            "duimos",
+            "duitz",
+            "dugun"
+          ]
+        },
+        {
+          "n": 26,
+          "concepto": "yacer",
+          "en": "to lie (down)",
+          "vocablo_ids": [],
+          "forma": "jaire",
+          "presente": [
+            "jajo",
+            "jais",
+            "jait",
+            "jaimos",
+            "jaitz",
+            "jajen"
           ]
         }
       ]

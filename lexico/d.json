@@ -138,7 +138,7 @@
       "words": [
         {
           "id": "lexeme-dizere",
-          "form": "dizere",
+          "form": "dire",
           "gloss": "decir",
           "analysis_html": "DIC-",
           "analysis_text": "DIC-",
@@ -148,8 +148,42 @@
             "acciones"
           ],
           "notes": [
-            "3.ª sg. dit (< dīcit), con -t conservada por ser monosílaba (véase esdre).",
-            "Romance: port. dizer."
+            "< dīcere > *dic're: síncopa de la átona y vocalización de la c ante r en yod, que se funde con la i (véase fonología, síncopa y vocalización de -c'r-). Ante vocal posterior la c se sonoriza (digo, digun). La forma sin síncopa sería dizere.",
+            "3.ª sg. dit (< dīcit), con -t conservada por ser monosílaba.",
+            "Romance: fr. dire, occ. dire, cat. dir."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "digo",
+                    "dimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "dis",
+                    "ditz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "dit",
+                    "digun"
+                  ]
+                }
+              ]
+            }
           ]
         }
       ]
