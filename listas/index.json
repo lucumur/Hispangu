@@ -4232,12 +4232,12 @@
           "vocablo_ids": [],
           "forma": "claure",
           "presente": [
-            "clao",
-            "clòis",
-            "clòit",
-            "clòimos",
-            "clòitz",
-            "clòjon"
+            "clôjo",
+            "clôjs",
+            "clôjt",
+            "clôjmos",
+            "clôjtz",
+            "clôjon"
           ]
         },
         {
@@ -4262,12 +4262,12 @@
           "vocablo_ids": [],
           "forma": "plaure",
           "presente": [
-            "plao",
-            "plòis",
-            "plòit",
-            "plòimos",
-            "plòitz",
-            "plòjon"
+            "plôjo",
+            "plôjs",
+            "plôjt",
+            "plôjmos",
+            "plôjtz",
+            "plôjon"
           ]
         },
         {
@@ -4354,12 +4354,12 @@
           "vocablo_ids": [],
           "forma": "gaure",
           "presente": [
-            "gao",
-            "gòis",
-            "gòit",
-            "gòimos",
-            "gòitz",
-            "gòjon"
+            "gôjo",
+            "gôjs",
+            "gôjt",
+            "gôjmos",
+            "gôjtz",
+            "gôjon"
           ]
         },
         {
@@ -4540,6 +4540,36 @@
             "tainmos",
             "taintz",
             "tanjon"
+          ]
+        },
+        {
+          "n": 49,
+          "concepto": "vivir",
+          "en": "to live",
+          "vocablo_ids": [],
+          "forma": "vîre",
+          "presente": [
+            "vio",
+            "vîs",
+            "vît",
+            "vîmos",
+            "vîtz",
+            "vion"
+          ]
+        },
+        {
+          "n": 50,
+          "concepto": "oír",
+          "en": "to hear",
+          "vocablo_ids": [],
+          "forma": "ôjre",
+          "presente": [
+            "ôjo",
+            "ôjs",
+            "ôjt",
+            "ôjmos",
+            "ôjtz",
+            "ôjon"
           ]
         }
       ]
