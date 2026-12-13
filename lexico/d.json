@@ -821,7 +821,7 @@
       "words": [
         {
           "id": "lexeme-donnos",
-          "form": "dòñños",
+          "form": "dòmnjos",
           "gloss": "dueño, señor",
           "analysis_html": "<a class=\"morph-link\" href=\"#root-donn\">DONN</a>",
           "analysis_text": "DONN",
@@ -841,13 +841,13 @@
             "personas"
           ],
           "notes": [
-            "< Dŏminus; ŏ tónica > ò; síncopa temprana. mn ante vocal posterior daría nn: ññ por analogía con el genitivo y plural dòññi (mn + i > ññ).",
+            "< Dŏminus; ŏ tónica > ò; síncopa temprana. mn ante vocal posterior daría nn: mnj por analogía con el genitivo y plural dòmnji (mn + i > mnj).",
             "Romance: esp. dueño, port. dono, it. donno."
           ]
         },
         {
           "id": "lexeme-donnio",
-          "form": "doññío",
+          "form": "domnjío",
           "gloss": "dominio, señorío",
           "analysis_html": "<a class=\"morph-link\" href=\"#root-donn\">DONN</a> + -ío",
           "analysis_text": "DONN + -ío",
@@ -862,13 +862,13 @@
             "personas"
           ],
           "notes": [
-            "Derivado de dòñños con -ío (< -īvum); ò átona > o.",
+            "Derivado de dòmnjos con -ío (< -īvum); ò átona > o.",
             "Romance: esp. señorío, poderío (mismo sufijo); fr. domaine (< dominium)."
           ]
         },
         {
           "id": "lexeme-donnare",
-          "form": "doññare",
+          "form": "domnjare",
           "gloss": "dominar, regir",
           "analysis_html": "<a class=\"morph-link\" href=\"#root-donn\">DONN</a> + -are",
           "analysis_text": "DONN + -are",
@@ -883,13 +883,13 @@
             "acciones"
           ],
           "notes": [
-            "< dominārī, con ññ analógico sobre dòñños; ò átona > o.",
+            "< dominārī, con mnj analógico sobre dòmnjos; ò átona > o.",
             "Romance: esp. adueñar(se) (sobre dueño); it. dominare (cultismo)."
           ]
         },
         {
           "id": "lexeme-donnidis",
-          "form": "dòññidis",
+          "form": "dòmnjidis",
           "gloss": "domingo",
           "analysis_html": "<a class=\"morph-link\" href=\"#root-donn\">DONN</a> + <a class=\"morph-link\" href=\"#root-diu\">DIU</a>",
           "analysis_text": "DONN + DIU",
@@ -908,7 +908,7 @@
             "días de la semana"
           ],
           "notes": [
-            "< Dŏminī diēs; ŏ > ò; mn + i > ññ (regla condicionada por vocal anterior).",
+            "< Dŏminī diēs; ŏ > ò; mn + i > mnj (regla condicionada por vocal anterior).",
             "Evolución: it. ogni < omnī (mn + i > ɲɲ), esp. dueño. Formación: el romance usa dominicus (esp. domingo, it. domenica, fr. dimanche); Dominī diēs sin continuadores. Divergente.",
             "-dis < diēs átono: el hiato ie se contrae en i antes de formar yod, por eso no hay palatalización; se declina como la clase en -is (cf. nebdis). Cf. fr. ant. dis (caso sujeto) / di (caso régimen)."
           ],
@@ -923,22 +923,22 @@
                 {
                   "etiqueta": "nom",
                   "celdas": [
-                    "dòññidis",
-                    "dòññides"
+                    "dòmnjidis",
+                    "dòmnjides"
                   ]
                 },
                 {
                   "etiqueta": "acc",
                   "celdas": [
-                    "dòññide",
-                    "dòññides"
+                    "dòmnjide",
+                    "dòmnjides"
                   ]
                 },
                 {
                   "etiqueta": "gen-dat",
                   "celdas": [
-                    "dòññidi",
-                    "dòññidus"
+                    "dòmnjidi",
+                    "dòmnjidus"
                   ]
                 }
               ]
