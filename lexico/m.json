@@ -25,7 +25,7 @@
       "words": [
         {
           "id": "lexeme-magru",
-          "form": "magru",
+          "form": "magro",
           "gloss": "delgado",
           "analysis_html": "MAC-R",
           "analysis_text": "MAC-R",
@@ -99,7 +99,7 @@
       "words": [
         {
           "id": "lexeme-malu",
-          "form": "malu",
+          "form": "malo",
           "gloss": "malo",
           "analysis_html": "MAL-",
           "analysis_text": "MAL-",
@@ -175,7 +175,7 @@
       "words": [
         {
           "id": "lexeme-manu",
-          "form": "manu",
+          "form": "mano",
           "gloss": "mano",
           "analysis_html": "MAN-",
           "analysis_text": "MAN-",
@@ -249,7 +249,7 @@
       "words": [
         {
           "id": "lexeme-mairidu",
-          "form": "mairidu",
+          "form": "mairido",
           "gloss": "esposo",
           "analysis_html": "MARIT-",
           "analysis_text": "MARIT-",
@@ -413,7 +413,7 @@
         },
         {
           "id": "lexeme-marrimoinu",
-          "form": "marrimóinu",
+          "form": "marrimóino",
           "gloss": "matrimonio",
           "analysis_html": "MAT-R",
           "analysis_text": "MAT-R",
@@ -426,7 +426,7 @@
         },
         {
           "id": "lexeme-madernu",
-          "form": "madernu",
+          "form": "maderno",
           "gloss": "materno",
           "analysis_html": "MAT-R",
           "analysis_text": "MAT-R",
@@ -811,7 +811,7 @@
       "words": [
         {
           "id": "lexeme-multu",
-          "form": "multu",
+          "form": "multo",
           "gloss": "mucho",
           "analysis_html": "MULT-",
           "analysis_text": "MULT-",

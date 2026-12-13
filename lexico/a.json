@@ -155,7 +155,7 @@
       "words": [
         {
           "id": "lexeme-altru",
-          "form": "altru",
+          "form": "altro",
           "gloss": "otro",
           "analysis_html": "ALT-R",
           "analysis_text": "ALT-R",
@@ -223,7 +223,7 @@
       "words": [
         {
           "id": "lexeme-ambru",
-          "form": "ambru",
+          "form": "ambro",
           "gloss": "amarillo",
           "analysis_html": "AMBR-",
           "analysis_text": "AMBR-",
@@ -321,7 +321,7 @@
       "words": [
         {
           "id": "lexeme-ampliu",
-          "form": "ampliu",
+          "form": "amplio",
           "gloss": "ancho",
           "analysis_html": "AMPL-",
           "analysis_text": "AMPL-",
@@ -452,7 +452,7 @@
       "words": [
         {
           "id": "lexeme-annu",
-          "form": "annu",
+          "form": "anno",
           "gloss": "año",
           "analysis_html": "ANN-",
           "analysis_text": "ANN-",
@@ -798,7 +798,7 @@
       "words": [
         {
           "id": "lexeme-avu",
-          "form": "avu",
+          "form": "avo",
           "gloss": "abuelo",
           "analysis_html": "AV",
           "analysis_text": "AV",
@@ -808,7 +808,7 @@
             "relaciones familiares"
           ],
           "notes": [
-            "avu, avi",
+            "avo, avi",
             "Romance: port. avô."
           ]
         },
@@ -829,7 +829,7 @@
         },
         {
           "id": "lexeme-avunchu",
-          "form": "avunchu",
+          "form": "avuncho",
           "gloss": "tío materno",
           "analysis_html": "<a class=\"morph-link\" href=\"#root-av\">AV</a> + UNCL- (diminutivo)",
           "analysis_text": "AV + UNCL- (diminutivo)",
@@ -850,7 +850,7 @@
         },
         {
           "id": "lexeme-avunchinu",
-          "form": "avunchinu",
+          "form": "avunchino",
           "gloss": "primo materno",
           "analysis_html": "AV + UNCL-",
           "analysis_text": "AV + UNCL-",

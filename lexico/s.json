@@ -352,7 +352,7 @@
       "words": [
         {
           "id": "lexeme-siccu",
-          "form": "siccu",
+          "form": "sicco",
           "gloss": "seco",
           "analysis_html": "SICC-",
           "analysis_text": "SICC-",
@@ -501,7 +501,7 @@
       "words": [
         {
           "id": "lexeme-sogru",
-          "form": "sôgru",
+          "form": "sôgro",
           "gloss": "suegro",
           "analysis_html": "SOC-R",
           "analysis_text": "SOC-R",
@@ -684,7 +684,7 @@
         },
         {
           "id": "lexeme-sorinu",
-          "form": "sôrinu",
+          "form": "sôrino",
           "gloss": "sobrino (hijo de la hermana)",
           "analysis_html": "SOR",
           "analysis_text": "SOR",
@@ -982,7 +982,7 @@
       "words": [
         {
           "id": "lexeme-streitu",
-          "form": "streitu",
+          "form": "streito",
           "gloss": "estrecho",
           "analysis_html": "STRICT-",
           "analysis_text": "STRICT-",

@@ -409,7 +409,7 @@
       "words": [
         {
           "id": "lexeme-ninnu",
-          "form": "ninnu",
+          "form": "ninno",
           "gloss": "niño",
           "analysis_html": "NINN-",
           "analysis_text": "NINN-",
@@ -730,7 +730,7 @@
       "words": [
         {
           "id": "lexeme-novu",
-          "form": "novu",
+          "form": "novo",
           "gloss": "nuevo",
           "analysis_html": "NOV-",
           "analysis_text": "NOV-",
@@ -804,7 +804,7 @@
       "words": [
         {
           "id": "lexeme-noru",
-          "form": "noru",
+          "form": "noro",
           "gloss": "nuera",
           "analysis_html": "NUR-",
           "analysis_text": "NUR-",
@@ -814,7 +814,7 @@
             "relaciones familiares"
           ],
           "notes": [
-            "noru, norui",
+            "noro, norui",
             "Romance: port. nora, rum. noră, it. nuora, esp. nuera."
           ]
         }

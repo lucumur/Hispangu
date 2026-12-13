@@ -25,7 +25,7 @@
       "words": [
         {
           "id": "lexeme-palu",
-          "form": "palu",
+          "form": "palo",
           "gloss": "palo",
           "analysis_html": "PAL-",
           "analysis_text": "PAL-",
@@ -73,7 +73,7 @@
             "relaciones familiares"
           ],
           "notes": [
-            "Hipocorístico de avu.",
+            "Hipocorístico de avo.",
             "Sin paralelo romance en el sentido de «abuelo» (esp. papá, it. papà son «padre»). Divergente."
           ]
         },
@@ -258,7 +258,7 @@
       "words": [
         {
           "id": "lexeme-padrugu",
-          "form": "padrugu",
+          "form": "padrugo",
           "gloss": "tío paterno",
           "analysis_html": "PATRU",
           "analysis_text": "PATRU",
@@ -295,7 +295,7 @@
       "words": [
         {
           "id": "lexeme-paucu",
-          "form": "paucu",
+          "form": "pauco",
           "gloss": "poco",
           "analysis_html": "PAUC-",
           "analysis_text": "PAUC-",
@@ -332,7 +332,7 @@
       "words": [
         {
           "id": "lexeme-peitu",
-          "form": "peitu",
+          "form": "peito",
           "gloss": "pecho",
           "analysis_html": "PECT-",
           "analysis_text": "PECT-",
@@ -407,7 +407,7 @@
       "words": [
         {
           "id": "lexeme-pechu",
-          "form": "pechu",
+          "form": "pecho",
           "gloss": "piojo",
           "analysis_html": "PEDICUL-",
           "analysis_text": "PEDICUL-",
@@ -518,7 +518,7 @@
       "words": [
         {
           "id": "lexeme-pettinu",
-          "form": "pettinu",
+          "form": "pettino",
           "gloss": "pequeño",
           "analysis_html": "PETT-",
           "analysis_text": "PETT-",
@@ -555,7 +555,7 @@
       "words": [
         {
           "id": "lexeme-pilu",
-          "form": "pilu",
+          "form": "pilo",
           "gloss": "pelo",
           "analysis_html": "PIL-",
           "analysis_text": "PIL-",
@@ -706,7 +706,7 @@
       "words": [
         {
           "id": "lexeme-plenu",
-          "form": "plenu",
+          "form": "pleno",
           "gloss": "lleno",
           "analysis_html": "PLEN-",
           "analysis_text": "PLEN-",
@@ -1313,7 +1313,7 @@
       "words": [
         {
           "id": "lexeme-purridu",
-          "form": "purridu",
+          "form": "purrido",
           "gloss": "podrido",
           "analysis_html": "PUTR-",
           "analysis_text": "PUTR-",

@@ -194,7 +194,7 @@
       "words": [
         {
           "id": "lexeme-fichu",
-          "form": "fichu",
+          "form": "ficho",
           "gloss": "hijo",
           "analysis_html": "FIL-",
           "analysis_text": "FIL-",
@@ -246,7 +246,7 @@
       "words": [
         {
           "id": "lexeme-filosu",
-          "form": "filosu",
+          "form": "filoso",
           "gloss": "afilado",
           "analysis_html": "FILUM-",
           "analysis_text": "FILUM-",
@@ -519,7 +519,7 @@
         },
         {
           "id": "lexeme-fradellu",
-          "form": "fradellu",
+          "form": "fradello",
           "gloss": "hermanito",
           "analysis_html": "FRAT-R",
           "analysis_text": "FRAT-R",
@@ -583,7 +583,7 @@
       "words": [
         {
           "id": "lexeme-friddu",
-          "form": "friddu",
+          "form": "friddo",
           "gloss": "frío",
           "analysis_html": "FRIGID-",
           "analysis_text": "FRIGID-",
@@ -620,7 +620,7 @@
       "words": [
         {
           "id": "lexeme-fruchtu",
-          "form": "fruchtu",
+          "form": "fruchto",
           "gloss": "fruta",
           "analysis_html": "FRUCT-",
           "analysis_text": "FRUCT-",
@@ -657,7 +657,7 @@
       "words": [
         {
           "id": "lexeme-fumu",
-          "form": "fumu",
+          "form": "fumo",
           "gloss": "humo",
           "analysis_html": "FUM-",
           "analysis_text": "FUM-",

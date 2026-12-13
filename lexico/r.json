@@ -100,7 +100,7 @@
       "words": [
         {
           "id": "lexeme-reitu",
-          "form": "reitu",
+          "form": "reito",
           "gloss": "recto",
           "analysis_html": "RECT-",
           "analysis_text": "RECT-",
@@ -115,7 +115,7 @@
         },
         {
           "id": "lexeme-correitu",
-          "form": "correitu",
+          "form": "correito",
           "gloss": "correcto",
           "analysis_html": "CON + RECT-",
           "analysis_text": "CON + RECT-",
@@ -264,7 +264,7 @@
       "words": [
         {
           "id": "lexeme-rodundu",
-          "form": "rodundu",
+          "form": "rodundo",
           "gloss": "redondo",
           "analysis_html": "ROTUND-",
           "analysis_text": "ROTUND-",
@@ -301,7 +301,7 @@
       "words": [
         {
           "id": "lexeme-ruffu",
-          "form": "ruffu",
+          "form": "ruffo",
           "gloss": "rojo",
           "analysis_html": "RUF-",
           "analysis_text": "RUF-",
@@ -334,7 +334,7 @@
       "words": [
         {
           "id": "lexeme-rumbu",
-          "form": "rumbu",
+          "form": "rumbo",
           "gloss": "romo",
           "analysis_html": "RUM-",
           "analysis_text": "RUM-",
