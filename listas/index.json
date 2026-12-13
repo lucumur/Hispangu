@@ -3915,12 +3915,20 @@
           "vocablo_ids": [],
           "forma": "saure",
           "presente": [
-            "saibo",
+            "saipo",
             "saus",
             "saut",
             "saumos",
             "sautz",
-            "saibon"
+            "saipon"
+          ],
+          "preterito": [
+            "saupi",
+            "saupisti",
+            "saupud",
+            "saupimos",
+            "saupistis",
+            "sauperon"
           ]
         },
         {
