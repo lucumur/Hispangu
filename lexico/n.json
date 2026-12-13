@@ -805,7 +805,7 @@
       "words": [
         {
           "id": "lexeme-noru",
-          "form": "noro",
+          "form": "nura",
           "gloss": "nuera",
           "analysis_html": "NUR-",
           "analysis_text": "NUR-",
@@ -815,7 +815,8 @@
             "relaciones familiares"
           ],
           "notes": [
-            "noro, norui",
+            "nura, nuras",
+            "< nurus (4.ª decl. femenina), pasada a la clase en -a por el género; ŭ tónica > u (sistema sardo).",
             "Romance: port. nora, rum. noră, it. nuora, esp. nuera."
           ]
         }
