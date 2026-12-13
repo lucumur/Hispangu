@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "_nota": "Listas temáticas de palabras para traducir. vocablo_ids enlaza con lexico/index.json (uno o varios vocablos por concepto); vacío = sin traducir (la página también busca vocablos cuya glosa coincida exactamente con el concepto). Editable desde el modo edición de listas.html.",
+  "_nota": "Listas temáticas de palabras para traducir. vocablo_ids enlaza con lexico/index.json (uno o varios vocablos por concepto); vacío = sin traducir (la página también busca vocablos cuya glosa coincida exactamente con el concepto). Editable desde el modo edición de listas.html. Campos opcionales por concepto: forma (forma hispangu propuesta cuando aún no hay vocablo) y presente (6 formas: 1.ª–3.ª sg., 1.ª–3.ª pl.).",
   "listas": [
     {
       "id": "leipzig-jakarta",
@@ -3804,6 +3804,323 @@
           "concepto": "muerte",
           "en": "death",
           "vocablo_ids": []
+        }
+      ]
+    },
+    {
+      "id": "monosilabos",
+      "titulo": "Verbos monosílabos",
+      "descripcion": "Verbos cuya 3.ª sg. del presente es monosílaba y conserva la -t (est, dit, post…). Presente en sus 6 personas (1.ª–3.ª sg., 1.ª–3.ª pl.), propuesto según la fonología del proyecto; las formas sin vocablo en el léxico son propuestas. ert y fuit son formas de esdre.",
+      "items": [
+        {
+          "n": 1,
+          "concepto": "ser",
+          "en": "to be",
+          "vocablo_ids": [
+            "lexeme-esdre"
+          ],
+          "presente": [
+            "su",
+            "es",
+            "est",
+            "semos",
+            "setz",
+            "sun"
+          ]
+        },
+        {
+          "n": 2,
+          "concepto": "decir",
+          "en": "to say",
+          "vocablo_ids": [
+            "lexeme-dizere"
+          ],
+          "presente": [
+            "digo",
+            "dis",
+            "dit",
+            "dimos",
+            "ditz",
+            "digun"
+          ]
+        },
+        {
+          "n": 3,
+          "concepto": "poder",
+          "en": "can",
+          "vocablo_ids": [
+            "lexeme-posdre"
+          ],
+          "presente": [
+            "possu",
+            "pos",
+            "post",
+            "possumos",
+            "postz",
+            "possun"
+          ]
+        },
+        {
+          "n": 4,
+          "concepto": "querer",
+          "en": "to want",
+          "vocablo_ids": [
+            "lexeme-veldre"
+          ],
+          "presente": [
+            "vòljo",
+            "vòis",
+            "volt",
+            "vòlmos",
+            "voltz",
+            "vòljun"
+          ]
+        },
+        {
+          "n": 5,
+          "concepto": "llevar, traer",
+          "en": "to carry, to bring",
+          "vocablo_ids": [
+            "lexeme-ferre"
+          ],
+          "presente": [
+            "fèro",
+            "fèrs",
+            "fert",
+            "fèrmos",
+            "fèrtz",
+            "fèron"
+          ]
+        },
+        {
+          "n": 6,
+          "concepto": "saber",
+          "en": "to know",
+          "vocablo_ids": [],
+          "forma": "saure",
+          "presente": [
+            "sajo",
+            "saus",
+            "saut",
+            "saumos",
+            "sautz",
+            "sajun"
+          ]
+        },
+        {
+          "n": 7,
+          "concepto": "poner",
+          "en": "to put",
+          "vocablo_ids": [
+            "lexeme-pondre"
+          ],
+          "presente": [
+            "ponjo",
+            "pons",
+            "pont",
+            "ponmos",
+            "pontz",
+            "ponjon"
+          ]
+        },
+        {
+          "n": 8,
+          "concepto": "ir (andar)",
+          "en": "to go",
+          "vocablo_ids": [],
+          "forma": "vaire",
+          "presente": [
+            "vau",
+            "vais",
+            "vait",
+            "vaimos",
+            "vaitz",
+            "vaun"
+          ]
+        },
+        {
+          "n": 9,
+          "concepto": "ver",
+          "en": "to see",
+          "vocablo_ids": [
+            "lexeme-viere"
+          ],
+          "presente": [
+            "vejo",
+            "vies",
+            "viet",
+            "viemos",
+            "vietz",
+            "vien"
+          ]
+        },
+        {
+          "n": 10,
+          "concepto": "leer",
+          "en": "to read",
+          "vocablo_ids": [],
+          "forma": "leire",
+          "presente": [
+            "lego",
+            "leis",
+            "leit",
+            "leimos",
+            "leitz",
+            "legun"
+          ]
+        },
+        {
+          "n": 11,
+          "concepto": "regir",
+          "en": "to rule",
+          "vocablo_ids": [],
+          "forma": "reire",
+          "presente": [
+            "rego",
+            "reis",
+            "reit",
+            "reimos",
+            "reitz",
+            "regun"
+          ]
+        },
+        {
+          "n": 12,
+          "concepto": "gustar, agradar",
+          "en": "to please",
+          "vocablo_ids": [],
+          "forma": "plazere",
+          "presente": [
+            "plajo",
+            "plais",
+            "plait",
+            "plaimos",
+            "plaitz",
+            "plazen"
+          ]
+        },
+        {
+          "n": 13,
+          "concepto": "llover",
+          "en": "to rain",
+          "vocablo_ids": [],
+          "forma": "plure",
+          "presente": [
+            "plu",
+            "plus",
+            "plut",
+            "plumos",
+            "plutz",
+            "plun"
+          ]
+        },
+        {
+          "n": 14,
+          "concepto": "caer",
+          "en": "to fall",
+          "vocablo_ids": [
+            "lexeme-caire"
+          ],
+          "presente": [
+            "cajo",
+            "cais",
+            "cait",
+            "caimos",
+            "caitz",
+            "caun"
+          ]
+        },
+        {
+          "n": 15,
+          "concepto": "comer",
+          "en": "to eat",
+          "vocablo_ids": [],
+          "forma": "eire",
+          "presente": [
+            "ejo",
+            "eis",
+            "eit",
+            "eimos",
+            "eitz",
+            "ejun"
+          ]
+        },
+        {
+          "n": 16,
+          "concepto": "hacer",
+          "en": "to do, to make",
+          "vocablo_ids": [],
+          "forma": "faire",
+          "presente": [
+            "fajo",
+            "fais",
+            "fait",
+            "faimos",
+            "faitz",
+            "fajun"
+          ]
+        },
+        {
+          "n": 17,
+          "concepto": "hacerse, volverse",
+          "en": "to become",
+          "vocablo_ids": [],
+          "forma": "fire",
+          "presente": [
+            "fio",
+            "fis",
+            "fit",
+            "fimos",
+            "fitz",
+            "fiun"
+          ]
+        },
+        {
+          "n": 18,
+          "concepto": "reír",
+          "en": "to laugh",
+          "vocablo_ids": [
+            "lexeme-rire"
+          ],
+          "presente": [
+            "rijo",
+            "ris",
+            "rit",
+            "rimos",
+            "ritz",
+            "rijun"
+          ]
+        },
+        {
+          "n": 19,
+          "concepto": "escribir",
+          "en": "to write",
+          "vocablo_ids": [],
+          "forma": "scriure",
+          "presente": [
+            "scrivo",
+            "scrius",
+            "scriut",
+            "scriumos",
+            "scriutz",
+            "scrivun"
+          ]
+        },
+        {
+          "n": 20,
+          "concepto": "venir",
+          "en": "to come",
+          "vocablo_ids": [
+            "lexeme-venire"
+          ],
+          "presente": [
+            "vènjo",
+            "vens",
+            "vent",
+            "venmos",
+            "ventz",
+            "vènjun"
+          ]
         }
       ]
     }
