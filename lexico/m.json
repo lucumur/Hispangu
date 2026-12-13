@@ -763,6 +763,128 @@
       ]
     },
     {
+      "id": "root-ming",
+      "form": "*MING-",
+      "gloss": "orinar",
+      "tags": [
+        {
+          "class": "nat-plen",
+          "label": "Original"
+        },
+        {
+          "class": "latin",
+          "label": "Latin"
+        }
+      ],
+      "letter": "M",
+      "section": "sec-m",
+      "etymology": "< Lat. mingere",
+      "notes": [],
+      "row_class": "",
+      "words": [
+        {
+          "id": "lexeme-minjere",
+          "form": "minjere",
+          "gloss": "orinar",
+          "analysis_html": "<a class=\"morph-link\" href=\"#root-ming\">MING</a>",
+          "analysis_text": "MING",
+          "refs": [
+            {
+              "id": "root-ming",
+              "label": "*MING-"
+            }
+          ],
+          "tags": [],
+          "semantic_fields": [
+            "acciones"
+          ],
+          "notes": [
+            "< mingere; nj = /ɲ/. 1.ª sg. mingo; 1.ª y 2.ª pl. sin síncopa (minjimos). Pret. mixi < mīnxī; part. mixto < mixtum (var. de mictum).",
+            "Romance: esp. mear, port. mijar (< *meiāre, de meiere, variante de mingere); el simple mingere solo queda como cultismo (it. mingere)."
+          ],
+          "paradigmas": [
+            {
+              "tipo": "conjugación",
+              "titulo": "Presente",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "mingo",
+                    "minjimos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "mins",
+                    "minjitz"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "mint",
+                    "minjon"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Pretérito",
+              "columnas": [
+                "singular",
+                "plural"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "1",
+                  "celdas": [
+                    "mixi",
+                    "miximos"
+                  ]
+                },
+                {
+                  "etiqueta": "2",
+                  "celdas": [
+                    "mixisti",
+                    "mixistis"
+                  ]
+                },
+                {
+                  "etiqueta": "3",
+                  "celdas": [
+                    "mixid",
+                    "mixiron"
+                  ]
+                }
+              ]
+            },
+            {
+              "tipo": "conjugación",
+              "titulo": "Participio",
+              "columnas": [
+                "forma"
+              ],
+              "filas": [
+                {
+                  "etiqueta": "participio",
+                  "celdas": [
+                    "mixto"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "root-mont",
       "form": "*MONT-",
       "gloss": "montaña",

@@ -5103,6 +5103,31 @@
             "ôsiron"
           ],
           "participio": "ôsso"
+        },
+        {
+          "n": 54,
+          "concepto": "orinar",
+          "en": "to urinate",
+          "vocablo_ids": [
+            "lexeme-minjere"
+          ],
+          "presente": [
+            "mingo",
+            "mins",
+            "mint",
+            "minjimos",
+            "minjitz",
+            "minjon"
+          ],
+          "preterito": [
+            "mixi",
+            "mixisti",
+            "mixid",
+            "miximos",
+            "mixistis",
+            "mixiron"
+          ],
+          "participio": "mixto"
         }
       ]
     }
