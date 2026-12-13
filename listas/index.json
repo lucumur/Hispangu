@@ -4995,13 +4995,14 @@
             "ôjon"
           ],
           "preterito": [
-            "auẑi",
-            "auẑisti",
-            "auẑid",
-            "auẑimos",
-            "auẑistis",
-            "auẑiron"
-          ]
+            "auvi",
+            "auvisti",
+            "auvid",
+            "auvimos",
+            "auvistis",
+            "auviron"
+          ],
+          "participio": "auvido"
         },
         {
           "n": 50,
