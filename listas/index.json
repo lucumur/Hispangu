@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "_nota": "Listas temáticas de palabras para traducir. vocablo_ids enlaza con lexico/index.json (uno o varios vocablos por concepto); vacío = sin traducir (la página también busca vocablos cuya glosa coincida exactamente con el concepto). Editable desde el modo edición de listas.html. Campos opcionales por concepto: forma (forma hispangu propuesta cuando aún no hay vocablo) y presente (6 formas: 1.ª–3.ª sg., 1.ª–3.ª pl.).",
+  "_nota": "Listas temáticas de palabras para traducir. vocablo_ids enlaza con lexico/index.json (uno o varios vocablos por concepto); vacío = sin traducir (la página también busca vocablos cuya glosa coincida exactamente con el concepto). Editable desde el modo edición de listas.html. Campos opcionales por concepto: forma (forma hispangu propuesta cuando aún no hay vocablo) presente y preterito (6 formas cada uno: 1.ª–3.ª sg., 1.ª–3.ª pl.).",
   "listas": [
     {
       "id": "leipzig-jakarta",
@@ -3826,6 +3826,14 @@
             "semos",
             "setz",
             "son"
+          ],
+          "preterito": [
+            "fui",
+            "fuisti",
+            "fuit",
+            "fuimos",
+            "fuistis",
+            "furon"
           ]
         },
         {
@@ -3858,6 +3866,14 @@
             "vòlmos",
             "vòltz",
             "vòljon"
+          ],
+          "preterito": [
+            "volui",
+            "volusti",
+            "volud",
+            "volumos",
+            "volustis",
+            "voluron"
           ]
         },
         {
@@ -3874,6 +3890,14 @@
             "fèrmos",
             "fèrtz",
             "fèron"
+          ],
+          "preterito": [
+            "ferui",
+            "ferusti",
+            "ferud",
+            "ferumos",
+            "ferustis",
+            "feruron"
           ]
         },
         {
@@ -3905,6 +3929,14 @@
             "ponmos",
             "pontz",
             "ponjon"
+          ],
+          "preterito": [
+            "posui",
+            "posusti",
+            "posud",
+            "posumos",
+            "posustis",
+            "posuron"
           ]
         },
         {

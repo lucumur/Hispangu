@@ -9,7 +9,7 @@
   <meta name="description" content="Listas temáticas de palabras para traducir al hispangu">
   <link rel="stylesheet" href="styles.css?v=20261031indigena">
   <script src="refresh.js?v=20261103cache"></script>
-  <script src="editor.js?v=20261213presente"></script>
+  <script src="editor.js?v=20261213preterito"></script>
 </head>
 <body>
 <header class="page-header">
@@ -40,7 +40,7 @@
 <select id="ls-filter" style="padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);font:inherit"><option value="all">Todos</option><option value="done">Traducidos</option><option value="pend">Pendientes</option></select>
 <button id="ls-copy" type="button" style="padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);font:inherit;cursor:pointer">Copiar pendientes</button>
 <span id="ls-count" class="meta-extra"></span></div>
-<div class="table-wrap"><table class="lex-table"><thead><tr><th style="width:60px">N.º</th><th>Concepto</th><th>Inglés</th><th>Hispangu</th><th>Raíz</th><th id="ls-pres-h" hidden>Presente <span class="meta-extra">(sg. · pl.)</span></th></tr></thead><tbody id="ls-body"><tr><td colspan="5" class="loading-note">Cargando…</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="lex-table"><thead><tr><th style="width:60px">N.º</th><th>Concepto</th><th>Inglés</th><th>Hispangu</th><th>Raíz</th><th id="ls-pres-h" hidden>Presente <span class="meta-extra">(sg. · pl.)</span></th><th id="ls-pret-h" hidden>Pretérito <span class="meta-extra">(sg. · pl.)</span></th></tr></thead><tbody id="ls-body"><tr><td colspan="5" class="loading-note">Cargando…</td></tr></tbody></table></div>
 <p class="meta-extra" style="margin-top:14px">Véase también la <a href="swadesh.html">lista Swadesh</a> (207 conceptos).</p>
 </main>
 <footer class="page-footer"><div class="wrap">Datos en listas/index.json y lexico/index.json</div></footer>
@@ -69,10 +69,11 @@
   function draw(){
     if(!cur)return;
     const q=norm(search.value),f=filter.value,rows=cur.rows;
-    const vis=rows.filter(r=>{if(f==='done'&&!r.done)return false;if(f==='pend'&&r.done)return false;return !q||norm(r.concepto).includes(q)||norm(r.en).includes(q)||String(r.n)===q||r.ws.some(w=>norm(w.form).includes(q))||norm(r.forma).includes(q)||(r.presente||[]).some(x=>norm(x).includes(q))});
-    const pres=rows.some(r=>r.presente&&r.presente.length),nc=pres?6:5;$('ls-pres-h').hidden=!pres;
+    const vis=rows.filter(r=>{if(f==='done'&&!r.done)return false;if(f==='pend'&&r.done)return false;return !q||norm(r.concepto).includes(q)||norm(r.en).includes(q)||String(r.n)===q||r.ws.some(w=>norm(w.form).includes(q))||norm(r.forma).includes(q)||(r.presente||[]).concat(r.preterito||[]).some(x=>norm(x).includes(q))});
+    const pres=rows.some(r=>r.presente&&r.presente.length),pret=rows.some(r=>r.preterito&&r.preterito.length),nc=5+pres+pret;$('ls-pres-h').hidden=!pres;$('ls-pret-h').hidden=!pret;
+    const six=a=>a&&a.length?'<code>'+esc(a.slice(0,3).map(x=>x||'—').join(', '))+'</code> · <code>'+esc(a.slice(3).map(x=>x||'—').join(', '))+'</code>':'';
     count.textContent=rows.filter(r=>r.done).length+' de '+rows.length+' traducidos';
-    body.innerHTML=vis.map(r=>'<tr data-n="'+r.n+'"><td class="meta-extra">'+r.n+'</td><td>'+esc(r.concepto)+'</td><td class="meta-extra">'+esc(r.en)+'</td><td>'+r.ws.map(w=>'<a href="vocablo.html?id='+encodeURIComponent(w.id)+'"><code>'+esc(w.form)+'</code></a>').join(', ')+(r.auto?' <span class="meta-extra" title="Coincidencia automática por glosa; sin enlace fijo">(auto)</span>':'')+(!r.ws.length&&r.forma?'<code>'+esc(r.forma)+'</code> <span class="meta-extra" title="Forma propuesta; aún no está en el léxico">(propuesta)</span>':'')+'</td><td>'+r.ws.map(w=>'<a href="raiz.html?id='+encodeURIComponent(w.root_id)+'"><code>'+esc(w.root_form)+'</code></a>').join(', ')+'</td>'+(pres?'<td>'+(r.presente&&r.presente.length?'<code>'+esc(r.presente.slice(0,3).map(x=>x||'—').join(', '))+'</code> · <code>'+esc(r.presente.slice(3).map(x=>x||'—').join(', '))+'</code>':'')+'</td>':'')+'</tr>').join('')||'<tr><td colspan="'+nc+'" class="meta-extra">Sin resultados.</td></tr>';
+    body.innerHTML=vis.map(r=>'<tr data-n="'+r.n+'"><td class="meta-extra">'+r.n+'</td><td>'+esc(r.concepto)+'</td><td class="meta-extra">'+esc(r.en)+'</td><td>'+r.ws.map(w=>'<a href="vocablo.html?id='+encodeURIComponent(w.id)+'"><code>'+esc(w.form)+'</code></a>').join(', ')+(r.auto?' <span class="meta-extra" title="Coincidencia automática por glosa; sin enlace fijo">(auto)</span>':'')+(!r.ws.length&&r.forma?'<code>'+esc(r.forma)+'</code> <span class="meta-extra" title="Forma propuesta; aún no está en el léxico">(propuesta)</span>':'')+'</td><td>'+r.ws.map(w=>'<a href="raiz.html?id='+encodeURIComponent(w.root_id)+'"><code>'+esc(w.root_form)+'</code></a>').join(', ')+'</td>'+(pres?'<td>'+six(r.presente)+'</td>':'')+(pret?'<td>'+six(r.preterito)+'</td>':'')+'</tr>').join('')||'<tr><td colspan="'+nc+'" class="meta-extra">Sin resultados.</td></tr>';
   }
   copy.addEventListener('click',()=>{if(!cur)return;const t=cur.rows.filter(r=>!r.ws.length).map(r=>r.concepto+' ('+r.en+')').join('\n');navigator.clipboard.writeText(t).then(()=>{copy.textContent='Copiado';setTimeout(()=>copy.textContent='Copiar pendientes',1500)})});
   window.addEventListener('hashchange',select);

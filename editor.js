@@ -1415,7 +1415,7 @@
       var opt = function (w) { return w.form + '  ·  ' + w.gloss + '  [' + w.id + ']'; };
       var dl = datalist(idx.words.map(opt));
       var fC = textInput(it.concepto, { required: true }), fE = textInput(it.en);
-      var fF = textInput(it.forma || '', { class: 'ce-mono', placeholder: 'Solo si aún no hay vocablo' }), fP = textInput((it.presente || []).join(', '), { class: 'ce-mono', placeholder: '1sg, 2sg, 3sg, 1pl, 2pl, 3pl' });
+      var fF = textInput(it.forma || '', { class: 'ce-mono', placeholder: 'Solo si aún no hay vocablo' }), fP = textInput((it.presente || []).join(', '), { class: 'ce-mono', placeholder: '1sg, 2sg, 3sg, 1pl, 2pl, 3pl' }), fT = textInput((it.preterito || []).join(', '), { class: 'ce-mono', placeholder: '1sg, 2sg, 3sg, 1pl, 2pl, 3pl' });
       var rowsBox = el('div', { style: 'display:grid;gap:6px' });
       function addRow(id) {
         var inp = textInput(id && byId[id] ? opt(byId[id]) : (id || ''), { list: dl, placeholder: 'Escribe la forma o la glosa y elige de la lista', class: 'ce-mono' });
@@ -1430,7 +1430,8 @@
         el('div', { class: 'ce-field' }, [el('span', { text: 'Traducción: vocablos enlazados' }), rowsBox,
           el('div', {}, [btn('+ Otro vocablo', function () { addRow('').focus(); })]),
           el('small', { text: 'Solo vocablos que ya existen en el léxico. Déjalo vacío si aún no hay traducción.' + (auto.length && !ids.length ? ' Ahora se muestra por coincidencia de glosa: ' + auto.map(function (w) { return w.form; }).join(', ') + '. Enlázalo para fijarlo.' : '') })]),
-        el('div', { class: 'ce-row' }, [field('Forma propuesta (sin vocablo)', fF), field('Presente (6 formas, separadas por comas; opcional)', fP)])
+        el('div', { class: 'ce-row' }, [field('Forma propuesta (sin vocablo)', fF), field('Presente (6 formas, separadas por comas; opcional)', fP)]),
+        el('div', { class: 'ce-row' }, [field('Pretérito (6 formas, separadas por comas; opcional)', fT)])
       ];
       dialog(isNew ? 'Nuevo concepto en «' + l.titulo + '»' : 'Editar concepto ' + n + ' de «' + l.titulo + '»', body, {
         onDelete: isNew ? null : function () {
@@ -1456,6 +1457,8 @@
           });
           var en = fE.value.trim(), forma = fF.value.trim();
           var pres = fP.value.trim() ? fP.value.split(',').map(function (x) { return x.trim(); }) : [];
+          var pret = fT.value.trim() ? fT.value.split(',').map(function (x) { return x.trim(); }) : [];
+          if (pret.length && pret.length !== 6) fail('El pretérito debe tener 6 formas separadas por comas (deja vacía la casilla que no conozcas).');
           if (pres.length && pres.length !== 6) fail('El presente debe tener 6 formas separadas por comas (deja vacía la casilla que no conozcas: «a, , c, …»).');
           return transact(function (ctx) {
             return ctx.read('listas/index.json').then(function (cur) {
@@ -1467,6 +1470,7 @@
               x.concepto = c; x.en = en; setItemIds(x, out);
               if (forma) x.forma = forma; else delete x.forma;
               if (pres.length) x.presente = pres; else delete x.presente;
+              if (pret.length) x.preterito = pret; else delete x.preterito;
               if (!isNew && JSON.stringify(x) === before) fail('No hay cambios que guardar.');
               return { files: { 'listas/index.json': cur }, message: 'Listas: ' + (isNew ? 'añadir ' : 'editar ') + c + ' (' + cl.titulo + ')', after: reload };
             });
