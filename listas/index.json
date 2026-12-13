@@ -4403,13 +4403,14 @@
             "creon"
           ],
           "preterito": [
-            "creẑi",
-            "creẑisti",
-            "creẑid",
-            "creẑimos",
-            "creẑistis",
-            "creẑiron"
-          ]
+            "crei",
+            "creisti",
+            "creud",
+            "creimos",
+            "creistis",
+            "creiron"
+          ],
+          "participio": "creito"
         },
         {
           "n": 26,
