@@ -4110,7 +4110,7 @@
           "concepto": "lucir, brillar",
           "en": "to shine",
           "vocablo_ids": [],
-          "forma": "lujre",
+          "forma": "luire",
           "presente": [
             "luĉo",
             "luis",
@@ -4125,7 +4125,7 @@
           "concepto": "dañar, perjudicar",
           "en": "to harm",
           "vocablo_ids": [],
-          "forma": "nojre",
+          "forma": "noire",
           "presente": [
             "noĉo",
             "nois",
@@ -4140,7 +4140,7 @@
           "concepto": "cocer",
           "en": "to cook",
           "vocablo_ids": [],
-          "forma": "cojre",
+          "forma": "coire",
           "presente": [
             "côgo",
             "cois",
@@ -4155,7 +4155,7 @@
           "concepto": "conducir, llevar",
           "en": "to lead",
           "vocablo_ids": [],
-          "forma": "dujre",
+          "forma": "duire",
           "presente": [
             "dugo",
             "duis",
@@ -4233,10 +4233,10 @@
           "forma": "claure",
           "presente": [
             "clôjo",
-            "clôjs",
-            "clôjt",
-            "clôjmos",
-            "clôjtz",
+            "clôis",
+            "clôit",
+            "clôimos",
+            "clôitz",
             "clôjon"
           ]
         },
@@ -4263,10 +4263,10 @@
           "forma": "plaure",
           "presente": [
             "plôjo",
-            "plôjs",
-            "plôjt",
-            "plôjmos",
-            "plôjtz",
+            "plôis",
+            "plôit",
+            "plôimos",
+            "plôitz",
             "plôjon"
           ]
         },
@@ -4355,10 +4355,10 @@
           "forma": "gaure",
           "presente": [
             "gôjo",
-            "gôjs",
-            "gôjt",
-            "gôjmos",
-            "gôjtz",
+            "gôis",
+            "gôit",
+            "gôimos",
+            "gôitz",
             "gôjon"
           ]
         },
@@ -4562,13 +4562,13 @@
           "concepto": "oír",
           "en": "to hear",
           "vocablo_ids": [],
-          "forma": "ôjre",
+          "forma": "ôire",
           "presente": [
             "ôjo",
-            "ôjs",
-            "ôjt",
-            "ôjmos",
-            "ôjtz",
+            "ôis",
+            "ôit",
+            "ôimos",
+            "ôitz",
             "ôjon"
           ]
         }
